@@ -1006,7 +1006,7 @@ On: </p>
 <a id="__codelineno-6-30" name="__codelineno-6-30"></a><span class="w">    </span><span class="n">arc</span><span class="p">(</span><span class="mi">150</span><span class="p">,</span><span class="w"> </span><span class="mi">135</span><span class="p">,</span><span class="w"> </span><span class="mi">40</span><span class="p">,</span><span class="w"> </span><span class="mi">30</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">PI</span><span class="p">);</span>
 </code></pre></div></td></tr></table></div>
 Aquest codi mostra el següent dibuix</p>
-<p><img alt="Activitat 505" src="assets/Tema5/Activitat505.png"/></p>
+<p><img alt="Activitat 505" src="../assets/Tema6/Activitat604.png"/></p>
 <p>Separa el codi en mètodes, has d'afegir els mètodes dibuixaCara, dibuixaUlls i dibuixaBoca seguint els prototips que et mostre a continuació.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1">1</a></span>
 <span class="normal"><a href="#__codelineno-7-2">2</a></span>
@@ -1992,20 +1992,20 @@ Aquest codi mostra el següent dibuix</p>
 <a id="__codelineno-18-2" name="__codelineno-18-2"></a><span class="n">Demo</span><span class="w"> </span><span class="n">ob2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Demo</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span><span class="w"> </span><span class="mi">22</span><span class="p">);</span>
 <a id="__codelineno-18-3" name="__codelineno-18-3"></a><span class="n">Demo</span><span class="w"> </span><span class="n">ob3</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Demo</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mi">1</span><span class="p">);</span>
 </code></pre></div></td></tr></table></div>
-<center>![Pas 1](assets/Tema5/Explicacio1.png)</center>
+<center>![Pas 1](assets/Tema6/Explicacio1.png)</center>
 <p><strong>2. Segon:</strong> En declarar el mètode equalTo, definim el paràmetre obj, de tipus Demo. Aquest paràmetre rebrà una còpia de la referència de l'objecte que es proporcione com a argument en cada crida.</p>
-<center>![Pas 2](assets/Tema5/Explicacio2.png)</center>
+<center>![Pas 2](assets/Tema6/Explicacio2.png)</center>
 <p><strong>3. Tercer:</strong> Quan executem ob1.equalTo(ob2), es copia el valor de la referència continguda en ob2 al paràmetre obj. Per tant, tant ob2 com obj permeten accedir al mateix objecte.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-19-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"ob1 == ob2: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ob1</span><span class="p">.</span><span class="na">equalTo</span><span class="p">(</span><span class="n">ob2</span><span class="p">));</span>
 </code></pre></div></td></tr></table></div>
-<center>![Pas 3](assets/Tema5/Explicacio3.png)</center>
+<center>![Pas 3](assets/Tema6/Explicacio3.png)</center>
 <p><strong>4. Quart:</strong> Ara com podem observar, es crida al mètode equalTo sobre 'ob1' i 'obj' fa referència a 'ob2'. Donat que els valors 'a' i 'b' són els mateixos per ambdues referències, aleshores si la condició és veritat, tornarà <strong>true</strong>.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-20-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1"></a><span class="k">if</span><span class="p">(</span><span class="n">obj</span><span class="p">.</span><span class="na">a</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">obj</span><span class="p">.</span><span class="na">b</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">b</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <p><strong>5. Cinquè:</strong> De nou 'obj' es reassignarà a 'ob3' quan s'executa la següent sentència com s'ha fet al pas tercer.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-21-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1"></a><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">"ob1 == ob3: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ob1</span><span class="p">.</span><span class="na">equalTo</span><span class="p">(</span><span class="n">ob3</span><span class="p">));</span>
 </code></pre></div></td></tr></table></div>
-<center>![Pas 4](assets/Tema5/Explicacio4.png)</center>
+<center>![Pas 4](assets/Tema6/Explicacio4.png)</center>
 <p><strong>6. Sisè:</strong> Ara, com podem observar, el mètode equalTo es crida en 'ob1', i 'obj' fa referència a 'ob3'. Com que els valors 'a' i 'b' no són els mateixos per a les dues referències, aleshores torna false.</p>
 <h2 id="metodes-amb-i-sense-valor-de-retorn">Mètodes amb i sense valor de retorn</h2>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-22-1"> 1</a></span>
@@ -2357,7 +2357,7 @@ Aquest codi mostra el següent dibuix</p>
 <div class="tabbed-block">
 <p>Amplia el programa anterior per a dibuixar les tres cares que es mostren en la imatge. Cada cara tindrà una forma exterior diferent, però compartirà els mateixos mètodes per a dibuixar els ulls i la boca.</p>
 <p>Modifica el programa perquè draw() s'encarregue de coordinar el dibuix de les tres cares, cridant els mètodes corresponents i passant-los les coordenades de cada cara.</p>
-<p><center><img alt="Activitat 512" src="assets/Tema5/Activitat611.png"/></center></p>
+<p><center><img alt="Activitat 512" src="../assets/Tema6/Activitat612.png"/></center></p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-24-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-24-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-24-3"> 3</a></span>
@@ -2523,7 +2523,7 @@ Aquest codi mostra el següent dibuix</p>
 <a id="__codelineno-25-9" name="__codelineno-25-9"></a><span class="w">    </span><span class="c1">// Codi per dibuixar la peça de dominó amb la puntuació que es passa per paràmetre.</span>
 <a id="__codelineno-25-10" name="__codelineno-25-10"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<p><center><img alt="Activitat 8" src="assets/Tema5/Activitat613.png"/></center></p>
+<p><center><img alt="Activitat 8" src="../assets/Tema6/Activitat613.png"/></center></p>
 <p><strong>Restricció:</strong> has d'utilitzar bucles per a dibuixar els punts de cada meitat de la peça. No pots dibuixar cada punt mitjançant una crida independent a ellipse().</p>
 </div>
 <div class="tabbed-block">
@@ -2810,7 +2810,7 @@ Aquest codi mostra el següent dibuix</p>
 <p>Com el llenguatge Java és un llenguatge orientat a objectes, l'API de Java proveeix d'un conjunt de classes utilitàries per a efectuar tota mena de tasques necessàries dins d'un programa.</p>
 <p>L'API Java està organitzada en paquets lògics, on cada paquet conté un conjunt de classes relacionades semànticament.</p>
 <center>
-<img alt="API de Java" src="../assets/Tema4/API-Java.jpg"/>
+<img alt="API de Java" src="../assets/Tema6/API-Java.jpg"/>
 </center>
 <h2 id="la-api-de-processing-ide">La API de Processing IDE</h2>
 <p>Com ja varem explicar als temes anteriors, Processing IDE és un entorn de desenvolupament dissenyat per l'experimentació artística des d'un punt de vista tecnològic, per tant, la API de Processing o les llibreries de Processsing IDE són una amalgama de funcions de dibuix, múltimèdia i altres. Algunes d'aquestes funcions les podeu veure a la següent taula o també podeu accedir directament al <a href="https://processing.org/reference/">Manual de referència de Processing IDE</a></p>

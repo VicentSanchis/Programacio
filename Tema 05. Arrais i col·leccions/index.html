@@ -557,7 +557,7 @@
 <span class="normal"><a href="#__codelineno-6-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1"></a><span class="kt">int</span><span class="w"> </span><span class="n">primerNumero</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">números</span><span class="w"> </span><span class="o">[</span><span class="mi">0</span><span class="o">]</span><span class="p">;</span><span class="w"> </span><span class="c1">// primerNumero valdria 2</span>
 <a id="__codelineno-6-2" name="__codelineno-6-2"></a><span class="n">números</span><span class="w"> </span><span class="o">[</span><span class="mi">0</span><span class="o">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">12</span><span class="p">;</span><span class="w">  </span><span class="c1">// Canviem el  primer numero de l’arrai</span>
 </code></pre></div></td></tr></table></div>
-<p>I abans de passar al següent apartat introduirem l'atribut <strong>lenght</strong> dels arrais. En principi com que la declaració i creació dels arrais es fa de forma manual, en tot moment sabem quina és la longitud dels arrais que anem creant però no cal oblidar que també podem accedir a aquesta característica de la segÜent forma:</p>
+<p>I abans de passar al següent apartat introduirem l'atribut <strong>length</strong> dels arrais. En principi com que la declaració i creació dels arrais es fa de forma manual, en tot moment sabem quina és la longitud dels arrais que anem creant però no cal oblidar que també podem accedir a aquesta característica de la segÜent forma:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1">1</a></span>
 <span class="normal"><a href="#__codelineno-7-2">2</a></span>
 <span class="normal"><a href="#__codelineno-7-3">3</a></span>
@@ -565,7 +565,7 @@
 <span class="normal"><a href="#__codelineno-7-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1"></a><span class="kt">int</span><span class="w"> </span><span class="o">[]</span><span class="w"> </span><span class="n">numeros</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="o">[</span><span class="mi">10</span><span class="o">]</span><span class="p">;</span>
 <a id="__codelineno-7-2" name="__codelineno-7-2"></a><span class="n">println</span><span class="p">(</span><span class="n">numeros</span><span class="p">.</span><span class="na">length</span><span class="p">);</span>
 <a id="__codelineno-7-3" name="__codelineno-7-3"></a>
-<a id="__codelineno-7-4" name="__codelineno-7-4"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">numeros</span><span class="p">.</span><span class="na">lenght</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">++</span><span class="p">)</span><span class="w"> </span>
+<a id="__codelineno-7-4" name="__codelineno-7-4"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">numeros</span><span class="p">.</span><span class="na">length</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">++</span><span class="p">)</span><span class="w"> </span>
 <a id="__codelineno-7-5" name="__codelineno-7-5"></a><span class="w">	</span><span class="n">println</span><span class="p">(</span><span class="n">numeros</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="p">);</span>
 </code></pre></div></td></tr></table></div>
 <h3 id="recorrer-un-arrai">Recórrer un arrai</h3>
@@ -594,7 +594,7 @@
 <a id="__codelineno-8-2" name="__codelineno-8-2"></a>
 <a id="__codelineno-8-3" name="__codelineno-8-3"></a><span class="c1">// Bucle for</span>
 <a id="__codelineno-8-4" name="__codelineno-8-4"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-8-5" name="__codelineno-8-5"></a><span class="w">	</span><span class="n">prinlnt</span><span class="p">(</span><span class="n">numeros</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="p">);</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5"></a><span class="w">	</span><span class="n">println</span><span class="p">(</span><span class="n">numeros</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="p">);</span>
 <a id="__codelineno-8-6" name="__codelineno-8-6"></a><span class="p">}</span>
 <a id="__codelineno-8-7" name="__codelineno-8-7"></a>
 <a id="__codelineno-8-8" name="__codelineno-8-8"></a><span class="c1">// Amb un bucle while</span>
@@ -1101,7 +1101,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <a id="__codelineno-20-2" name="__codelineno-20-2"></a><span class="w">	</span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">j</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">matriu</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="p">.</span><span class="na">length</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="w"> </span><span class="o">++</span><span class="p">)</span>
 <a id="__codelineno-20-3" name="__codelineno-20-3"></a><span class="w">		</span><span class="n">println</span><span class="p">(</span><span class="n">matriuEnters</span><span class="o">[</span><span class="n">i</span><span class="o">][</span><span class="n">i</span><span class="o">]</span><span class="p">);</span>
 </code></pre></div></td></tr></table></div>
-<p>Igual que varem fer amb els arrais d'una dimensió, farem una traça per consoldiar coneixements i abans de passar a activitats amb més entitat.</p>
+<p>Igual que varem fer amb els arrais d'una dimensió, farem una traça per consolidar coneixements i abans de passar a activitats amb més entitat.</p>
 <details class="question">
 <summary>Activitat 504. Representació gràfica, estadístiques i anàlisi de matrius</summary>
 <div class="tabbed-set tabbed-alternate" data-tabs="4:3"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio"/><input id="__tabbed_4_2" name="__tabbed_4" type="radio"/><input id="__tabbed_4_3" name="__tabbed_4" type="radio"/><div class="tabbed-labels"><label for="__tabbed_4_1">Enunciat</label><label for="__tabbed_4_2">Rúbrica</label><label for="__tabbed_4_3">Solució</label></div>
@@ -1159,7 +1159,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <tr>
 <td><strong>Traça i ús de println()</strong></td>
 <td>Utilitza println() eficaçment per reflectir els valors de i, j, l'element matriu[i][j] consultat i la finalització dels bucles.</td>
-<td>Realitza la traça i depuració amb algun detall menor omés.</td>
+<td>Realitza la traça i depuració amb algun detall menor omès.</td>
 <td>La traça és molt incompleta o confusa quant als índexs.</td>
 <td>Utilitza missatges de depuració inadequats.</td>
 <td>No realitza cap traça.</td>
@@ -1450,7 +1450,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <a id="__codelineno-34-41" name="__codelineno-34-41"></a><span class="w">		</span><span class="p">}</span>
 <a id="__codelineno-34-42" name="__codelineno-34-42"></a><span class="w">	</span><span class="p">}</span>
 <a id="__codelineno-34-43" name="__codelineno-34-43"></a><span class="w">	</span>
-<a id="__codelineno-34-44" name="__codelineno-34-44"></a><span class="w">	</span><span class="c1">// Quarta fase: interncanviem dues files de submatrius </span>
+<a id="__codelineno-34-44" name="__codelineno-34-44"></a><span class="w">	</span><span class="c1">// Quarta fase: intercanviem dues files de submatrius </span>
 <a id="__codelineno-34-45" name="__codelineno-34-45"></a><span class="w">	</span><span class="kt">int</span><span class="w"> </span><span class="n">sm1</span><span class="p">,</span><span class="w"> </span><span class="n">sm2</span><span class="p">;</span>
 <a id="__codelineno-34-46" name="__codelineno-34-46"></a><span class="w">	</span><span class="k">do</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-34-47" name="__codelineno-34-47"></a><span class="w">		</span><span class="n">sm1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">random</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">3</span><span class="p">);</span>
@@ -1721,7 +1721,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <p><code>Map</code> forma part del Collections Framework, però no és una subinterfície de <code>Collection</code>. Té una estructura basada en parelles <strong>clau-valor</strong>.</p>
 </div>
 <h3 id="quina-colleccio-utilitzarem">Quina col·lecció utilitzarem?</h3>
-<p>No existeix una col·lecció que siga la millor per a totes les situacions. La decisió depén de les operacions que necessitem fer.</p>
+<p>No existeix una col·lecció que siga la millor per a totes les situacions. La decisió depèn de les operacions que necessitem fer.</p>
 <table>
 <thead>
 <tr>
@@ -1754,9 +1754,9 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <div class="tabbed-set tabbed-alternate" data-tabs="6:3"><input checked="checked" id="__tabbed_6_1" name="__tabbed_6" type="radio"/><input id="__tabbed_6_2" name="__tabbed_6" type="radio"/><input id="__tabbed_6_3" name="__tabbed_6" type="radio"/><div class="tabbed-labels"><label for="__tabbed_6_1">Enunciat</label><label for="__tabbed_6_2">Rúbrica</label><label for="__tabbed_6_3">Solució</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<p>Fins ara has treballat a fons amb vectors i matrius (arrays) i acabes de conéixer les principals famílies del Collections Framework en Java (List, Set, Queue, Map). En programació real, triar l'estructura de dades correcta és una de les decisions més importants per garantir l'eficiència i la neteja del codi.</p>
+<p>Fins ara has treballat a fons amb vectors i matrius (arrays) i acabes de coneixer les principals famílies del Collections Framework en Java (List, Set, Queue, Map). En programació real, triar l'estructura de dades correcta és una de les decisions més importants per garantir l'eficiència i la neteja del codi.</p>
 <p>En aquesta activitat hauràs d'analitzar diferents situacions reals i decidir quina estructura s'adapta millor a cada escenari.</p>
-<p>**Part 1. Análisi de casos pràctics"
+<p>**Part 1. Analisi de casos pràctics"
 Per a cadascun dels següents casos, respon de manera raonada:
 1. La quantitat d'elements és fixa o pot variar?
 2. Necessitem accedir als elements mitjançant una posició/índex?
@@ -1898,7 +1898,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 </ul>
 </div>
 <p>En l'apartat anterior hem vist que les col·leccions permeten gestionar conjunts d'elements de manera més flexible que els arrais. Ara estudiarem una de les col·leccions més utilitzades de Java: <code>ArrayList</code>.</p>
-<p>Un <code>ArrayList</code> és una implementació de la interfície <code>List</code> que permet emmagatzemar una seqüència d'elements i modificar-ne la grandària durant l'execució del programa. A diferència d'un arrai, no cal conéixer per endavant quants elements tindrà la llista.</p>
+<p>Un <code>ArrayList</code> és una implementació de la interfície <code>List</code> que permet emmagatzemar una seqüència d'elements i modificar-ne la grandària durant l'execució del programa. A diferència d'un arrai, no cal conèixer per endavant quants elements tindrà la llista.</p>
 <h3 id="crear-un-arraylist">Crear un ArrayList</h3>
 <p>Per utilitzar <code>ArrayList</code> hem d'importar la classe del paquet <code>java.util</code>:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-47-1">1</a></span>
@@ -1972,7 +1972,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <p><strong>Pregunta:</strong> Quina diferència observes entre afegir un element al final i inserir-lo en una posició determinada?</p>
 </details>
 <h3 id="consultar-la-grandaria">Consultar la grandària</h3>
-<p>En un array utilitzàvem la propietat <code>length</code> mentre que en un <code>ArrayList</code> utlitzem el mètode <code>size()</code>:</p>
+<p>En un array utilitzàvem la propietat <code>length</code> mentre que en un <code>ArrayList</code> utilitzem el mètode <code>size()</code>:</p>
 <div class="highlight"><pre><span></span><code><a href="#__codelineno-55-1" id="__codelineno-55-1" name="__codelineno-55-1"></a><span class="n">numeros</span><span class="p">.</span><span class="na">length</span>
 <a href="#__codelineno-55-2" id="__codelineno-55-2" name="__codelineno-55-2"></a><span class="n">noms</span><span class="p">.</span><span class="na">size</span><span class="p">()</span>
 <a href="#__codelineno-55-3" id="__codelineno-55-3" name="__codelineno-55-3"></a>
@@ -2565,7 +2565,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <tr>
 <td><strong>Justificació i elecció de l'estructura</strong></td>
 <td>Justifica amb precisió per què s'utilitza un ArrayList en lloc d'un array tradicional, analitzant correctament la grandària variable i les operacions.</td>
-<td>Justifica correctament l'elecció amb algun petit detall menor omés.</td>
+<td>Justifica correctament l'elecció amb algun petit detall menor omès.</td>
 <td>La justificació és molt bàsica o presenta alguna confusió menor sobre les estructures.</td>
 <td>La justificació és incorrecta o no distingeix entre array i col·lecció.</td>
 <td>No justifica res.</td>
@@ -2591,7 +2591,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Permet afegir, mostrar, buscar, eliminar i ordenar correctament les puntuacions (amb sort()).</td>
 <td>Realitza les operacions principals correctament amb algun error menor.</td>
 <td>Algunes operacions funcionen però presenten fallades importants.</td>
-<td>Operacions majoirtàriament incorrectes.</td>
+<td>Operacions majoritàriament incorrectes.</td>
 <td>No gestiona les dades.</td>
 </tr>
 <tr>
@@ -4031,7 +4031,7 @@ Per exemple:</p>
 <tr>
 <td><strong>Comprensió de les característiques de cada estructura</strong></td>
 <td>Diferencia clarament les llistes ordenades, els conjunts sense duplicats i les associacions entre claus i valors.</td>
-<td>Comprén les diferències principals, amb alguna imprecisió menor.</td>
+<td>Comprèn les diferències principals, amb alguna imprecisió menor.</td>
 <td>Identifica algunes característiques, però confon parcialment les estructures.</td>
 <td>Mostra una comprensió molt limitada de les característiques de les estructures.</td>
 <td>No demostra comprendre les característiques de les estructures.</td>
@@ -4407,7 +4407,7 @@ Per exemple:</p>
 <a href="#__codelineno-216-3" id="__codelineno-216-3" name="__codelineno-216-3"></a>Maria
 <a href="#__codelineno-216-4" id="__codelineno-216-4" name="__codelineno-216-4"></a>Pau
 </code></pre></div>
-<p>L'ordre natural depén del tipus d'element. En tipus com <code>Integer</code> o <code>String</code>, Java ja disposa d'un criteri d'ordenació natural. Per a un <code>TreeSet</code> sense <code>Comparator</code>, els elements han de ser comparables entre ells.</p>
+<p>L'ordre natural depèn del tipus d'element. En tipus com <code>Integer</code> o <code>String</code>, Java ja disposa d'un criteri d'ordenació natural. Per a un <code>TreeSet</code> sense <code>Comparator</code>, els elements han de ser comparables entre ells.</p>
 <h3 id="afegir-i-eliminar-elements">Afegir i eliminar elements</h3>
 <p>Els mètodes bàsics són molt semblants als de <code>HashSet</code>:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-217-1">1</a></span>
@@ -5043,7 +5043,7 @@ Per exemple:</p>
 <li>Gestionar una cua de persones que esperen.</li>
 <li>Guardar les paraules d'un text sense repeticions i ordenades.</li>
 <li>Gestionar una pila d'accions que es poden desfer.</li>
-<li>Guardar una llista de tasques on poden aparéixer tasques repetides.</li>
+<li>Guardar una llista de tasques on poden apareixer tasques repetides.</li>
 <li>Associar cada jugador amb la seua puntuació.</li>
 <li>Gestionar una estructura on necessitem inserir i eliminar elements pels dos extrems.</li>
 </ol>
@@ -5072,7 +5072,7 @@ Per exemple:</p>
 </tr>
 <tr>
 <td><strong>Diferenciació entre conjunts i llistes</strong></td>
-<td>Distingueix amb total claredat quan cal utilitzar col·leccions lineals amb elements repetits o ordenats per posició enfront de conjunts sense duplicats.</td>
+<td>Distingeix amb total claredat quan cal utilitzar col·leccions lineals amb elements repetits o ordenats per posició enfront de conjunts sense duplicats.</td>
 <td>Distingeix correctament la majoria de vegades, amb alguna imprecisió menor.</td>
 <td>Confon ocasionalment l'ús de llistes i conjunts segons les necessitats de la situació.</td>
 <td>Mostra una confusió generalitzada entre llistes i conjunts.</td>
@@ -5354,7 +5354,7 @@ Per exemple:</p>
 <h4 id="hashset_1">HashSet</h4>
 <div class="highlight"><pre><span></span><code><a href="#__codelineno-267-1" id="__codelineno-267-1" name="__codelineno-267-1"></a>Elements únics
 <a href="#__codelineno-267-2" id="__codelineno-267-2" name="__codelineno-267-2"></a>        +
-<a href="#__codelineno-267-3" id="__codelineno-267-3" name="__codelineno-267-3"></a>No depén d'un ordre determinat
+<a href="#__codelineno-267-3" id="__codelineno-267-3" name="__codelineno-267-3"></a>No depèn d'un ordre determinat
 </code></pre></div>
 <h4 id="treeset_1">TreeSet</h4>
 <div class="highlight"><pre><span></span><code><a href="#__codelineno-268-1" id="__codelineno-268-1" name="__codelineno-268-1"></a>Elements únics
@@ -5385,7 +5385,7 @@ Per exemple:</p>
 <a href="#__codelineno-270-14" id="__codelineno-270-14" name="__codelineno-270-14"></a>        ↓
 <a href="#__codelineno-270-15" id="__codelineno-270-15" name="__codelineno-270-15"></a>    HashMap
 </code></pre></div>
-<p>No existeix una col·lecció que siga «la millor» en tots els casos. L'estructura adequada depén de les operacions que necessitem fer amb les dades.</p>
+<p>No existeix una col·lecció que siga «la millor» en tots els casos. L'estructura adequada depèn de les operacions que necessitem fer amb les dades.</p>
 <h2 id="recorrer-colleccions">Recórrer col·leccions</h2>
 <div class="admonition success">
 <p class="admonition-title">Criteris d'avaluació associats</p>
@@ -5396,7 +5396,7 @@ Per exemple:</p>
 </ul>
 </div>
 <p>Una vegada coneixem les principals col·leccions de Java, necessitem saber com podem <strong>recórrer els elements que contenen</strong> per consultar-los, mostrar-los o modificar-los.</p>
-<p>La manera de recórrer una col·lecció depén del tipus de col·lecció i de l'operació que vulguem realitzar. Les formes més habituals són:</p>
+<p>La manera de recórrer una col·lecció depèn del tipus de col·lecció i de l'operació que vulguem realitzar. Les formes més habituals són:</p>
 <ul>
 <li>el bucle <code>for</code> tradicional;</li>
 <li>el bucle <code>for-each</code>;</li>
@@ -5405,7 +5405,7 @@ Per exemple:</p>
 <p>En aquest apartat veurem aquestes tres possibilitats i quan és convenient utilitzar cadascuna.</p>
 <h3 id="recorrer-una-list-amb-for">Recórrer una <code>List</code> amb <code>for</code></h3>
 <p>Quan treballem amb una <code>List</code>, com ara un <code>ArrayList</code>, podem utilitzar un bucle <code>for</code> tradicional i accedir als elements mitjançant la seua posició.</p>
-<p>A diferència dels arrays, les col·leccions utilitzen el mètode <code>size()</code> per conéixer el nombre d'elements.</p>
+<p>A diferència dels arrays, les col·leccions utilitzen el mètode <code>size()</code> per conèixer el nombre d'elements.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-271-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-271-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-271-3"> 3</a></span>
@@ -5433,7 +5433,7 @@ Per exemple:</p>
 <li><code>noms.get(i)</code> permet obtindre l'element que ocupa aquella posició.</li>
 </ul>
 <p>Aquesta forma de recorregut és especialment útil quan <strong>necessitem conéixer la posició de cada element</strong>.</p>
-<div class="admonition infor">
+<div class="admonition info">
 <p class="admonition-title">length vs size</p>
 <p>En els arrays utilitzem <code>length</code>, mentre que en les col·leccions utilitzem habitualment <code>size()</code>.</p>
 </div>
@@ -5456,7 +5456,7 @@ Per exemple:</p>
 </tbody>
 </table>
 <h3 id="recorrer-una-colleccio-amb-for-each">Recórrer una col·lecció amb <code>for-each</code></h3>
-<p>Quan no necessitem conéixer la posició dels elements, podem utilitzar el bucle <code>for-each</code>.</p>
+<p>Quan no necessitem conèixer la posició dels elements, podem utilitzar el bucle <code>for-each</code>.</p>
 <p>Per exemple:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-272-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-272-2"> 2</a></span>
@@ -5812,7 +5812,7 @@ Per exemple:</p>
 </tr>
 <tr>
 <td><strong>Gestió de l'Iterator</strong></td>
-<td>Implementa perfectament l'Iterator i comprén la necessitat d'emprar-lo per modificar col·leccions de manera segura.</td>
+<td>Implementa perfectament l'Iterator i comprèn la necessitat d'emprar-lo per modificar col·leccions de manera segura.</td>
 <td>Utilitza l'iterador correctament amb alguna imprecisió menor en la lògica.</td>
 <td>Fa intents d'emprar l'iterador però no aconsegueix evitar l'error de modificació concurrent.</td>
 <td>L'ús de l'iterador és erroni.</td>
@@ -6101,7 +6101,7 @@ Per exemple:</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="17:3"><input checked="checked" id="__tabbed_17_1" name="__tabbed_17" type="radio"/><input id="__tabbed_17_2" name="__tabbed_17" type="radio"/><input id="__tabbed_17_3" name="__tabbed_17" type="radio"/><div class="tabbed-labels"><label for="__tabbed_17_1">Enunciat</label><label for="__tabbed_17_2">Rúbrica</label><label for="__tabbed_17_3">Solució</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<p>L'objectiu d'aquesta activitat és comprendre per què van aparéixer els genèrics a Java i aplicar-los de manera pràctica per garantir la seguretat de tipus en les col·leccions (ArrayList, HashSet i HashMap). </p>
+<p>L'objectiu d'aquesta activitat és comprendre per què van aparèixer els genèrics a Java i aplicar-los de manera pràctica per garantir la seguretat de tipus en les col·leccions (ArrayList, HashSet i HashMap). </p>
 <p><strong>Part 1: Anàlisi — Abans i després dels genèrics</strong></p>
 <p>Analitza el següent fragment de codi escrit sense tipus genèrics:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-312-1">1</a></span>
@@ -6474,7 +6474,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <tr>
 <td><strong>Comprensió de la seguretat de tipus (<em>Type Safety</em>)</strong></td>
 <td>Mostra un domini profund de com el compilador de Java garanteix la seguretat de tipus gràcies als genèrics i bloqueja incompatibilitats en temps de compilació.</td>
-<td>Comprén la seguretat de tipus correctament, amb algun matís breu o millorable.</td>
+<td>Comprèn la seguretat de tipus correctament, amb algun matís breu o millorable.</td>
 <td>Mostra una comprensió incompleta o confusa de per què saltarien aquests errors al compilar.</td>
 <td>Ofereix una justificació errònia sobre la comprovació de tipus.</td>
 <td>No explica res sobre la seguretat de tipus.</td>
@@ -6602,7 +6602,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <p>indica una o més lletres majúscules consecutives.</p>
 <div class="highlight"><pre><span></span><code><a href="#__codelineno-320-1" id="__codelineno-320-1" name="__codelineno-320-1"></a>(DAW|DAM)
 </code></pre></div>
-<p>indica que ha d'aparéixer <code>DAW</code> o <code>DAM</code>.</p>
+<p>indica que ha d'aparèixer <code>DAW</code> o <code>DAM</code>.</p>
 <h4 id="classes-de-caracters-predefinides">Classes de caràcters predefinides</h4>
 <p>Les expressions regulars també proporcionen algunes classes de caràcters habituals:</p>
 <table>
@@ -6892,7 +6892,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <tr>
 <td><strong>Precisió formal i sintaxi</strong></td>
 <td>Presenta les expressions regulars amb una sintaxi formalment impecable i llesta per ser utilitzada en mètodes de Java (com <code>matches()</code>).</td>
-<td>Presenta la sintaxi correcta en general, amb algun petit error tipogràfic o de barres invertegudes.</td>
+<td>Presenta la sintaxi correcta en general, amb algun petit error tipogràfic.</td>
 <td>El format o la sintaxi presenten errors d'escrits que dificulten la seva validació.</td>
 <td>La sintaxi és completament errònia.</td>
 <td>No presenta expressions vàlides.</td>

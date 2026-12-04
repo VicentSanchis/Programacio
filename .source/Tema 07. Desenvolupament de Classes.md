@@ -21,7 +21,7 @@ Una vegada hem vista la sintaxi de Java, l'ús (instanciació) d'objectes i  com
 ## Radiografia d'una classe Java
 
 !!! success "Criteris d'avaluació associats"
-    - [x] RA4.1. S'ha reconegut la sintaxi, estructura i components típis d'una classe.
+    - [x] RA4.1. S'ha reconegut la sintaxi, estructura i components típics d'una classe.
 
 Una **classe és la definició d’un objecte**, és l’element que descriu els components d’un objecte de forma general. Diem que hem creat un objecte quan donem valors i utilitzem els components definits a la classe. Dit d'una altra forma, una classe és el model o plantilla que defineix com seran els objectes que en derivem. És a dir, estableix què saben (atributs) i què poden fer (mètodes). Els objectes són, doncs, instàncies concretes d’una classe.
 
@@ -57,7 +57,7 @@ A l'esquema anterior hem definit una classe amb nom **Cotxe** que té dos **atri
 Però estudiem un exemple més concret. Per tal de veure com és el desenvolupament de classes en programació orientada a objectes, quina és la seua sintaxi, estructura i components típics, el que farem serà un xicotet projecte amb un **sistema de partícules** en forma de volcà com mostra la imatge:
 
 <center>
-    <img style="border:1px solid #EEE;" width="50%" src="../assets/Tema6/Volcano1.gif" alt="Sistema de partícules">
+    <img style="border:1px solid #EEE;" width="50%" src="../assets/Tema7/Volcano1.gif" alt="Sistema de partícules">
 </center>
 
 Un **sistema de partícules** és una tècnica de programació gràfica utilitzada per simular fenòmens formats per molts  elements petits i independents (anomenats partícules) que, en conjunt, generen un efecte visual complex.
@@ -103,7 +103,7 @@ A partir d’ara, quan hajam de resoldre un problema hem de començar a **pensar
         | **Ús del vocabulari POO** | Utilitza correctament i amb precisió termes com classe, atribut, mètode | Utilitza el vocabulari bàsic amb algun error menor | Ús molt limitat o incorrecte del vocabulari | No utilitza vocabulari propi de la POO | No hi ha res al respecte | **20%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>
         ```mermaid
             classDiagram
@@ -212,13 +212,13 @@ Aquest codi és el que conté el punt d'entrada principal a l'aplicació és el 
 Una vegada ja tenim el nostre projecte creat s'afegirien les classes necessàries. En el nostre cas tindrem una unica classe que es diu **Particula**. Aquesta acció resultarà en un nou fitxer dins del projecte que s'acaba de crear. Per tal de crear aquesta classe realitza les següents accions:
 
 <center>
-    <img src="../assets/Tema6/CrearClasse1.png" width="60%">
+    <img src="../assets/Tema7/CrearClasse1.png" width="60%">
 </center>
 
 Si es fa clic amb el ratolí el que es marca a la imatge anterior ens apareixeran les següents opcions: "Nova pestanya", "Reanomena", "Elimina", "Pestanya Anterior", "Pestanya següent" ... Hem d'escollir l'opció **Nova Pestanya** i al diàleg que apareixerà li posarem **Particula.java**, el nom de la classe que volem crear. El resultat final serà que el nostre editor del Processing IDE tindrà dues pestanyes: el main que hem anomenat SistemaParticules i la classe Particula.java. 
 
 <center>
-    <img src="../assets/Tema6/CrearClasse2.png" width="60%">
+    <img src="../assets/Tema7/CrearClasse2.png" width="60%">
 </center>
 
 !!! danger "Compte amb l'extensió de la classe Partícula"
@@ -226,7 +226,7 @@ Si es fa clic amb el ratolí el que es marca a la imatge anterior ens apareixera
     
     Veiem-ho amb més detall. Processing IDE usa un tipus de classe que fa ús dels PApplets (o Applets de Processing IDE) per poder dibuixar per exemple amb les funcions de dibuix que ens ofereix l'API de Processing IDE. Per tant té algunes limitacions.
 
-    El problema que tenim és que si la nostra classe Particula és .pde no podrem treballar amb mètodes i atributs estàtics sense convertir tota la classe en estàtica cosa no que no seria viable. Però si l'opció que escollim finalment és guardar la nostra particual com a "Particula.java" ens trobarem en que ja no podem usar mètodes de dibuix de Processing IDE. 
+    El problema que tenim és que si la nostra classe Particula és .pde no podrem treballar amb mètodes i atributs estàtics sense convertir tota la classe en estàtica cosa no que no seria viable. Però si l'opció que escollim finalment és guardar la nostra partícula com a "Particula.java" ens trobarem en que ja no podem usar mètodes de dibuix de Processing IDE. 
 
     Convertir la classe Particula.pde a Particula.java. Sí que podem posar atributs i mètodes estàtics però no poden fer ús de les funcionalitat de la llibreria de Processing IDE com les de dibuix, per tant el mètode mostrar ja no funcionaria.
 
@@ -260,24 +260,24 @@ Al nostre cas la nostra classe inicial en Java podria ser la següent:
     === "Enunciat"
         Crea un projecte amb Processing IDE com s'ha explicat en aquest apartat amb nom **"SistemaParticules"**. Aquest projecte ha de tindre dos fitxers: el principal o main de l'entorn de desenvolupament i un altre que contindrà la futura classe **"Particula.java"**  que havies dissenyat a l'activitat anterior. 
 
-        Per tal de no repetir el mateix resultat del volcà que farem com a exemple el resultat que obtindreu serà una pluja. Les particules en el vostre cas seran gotes de pluja que cauen des des totes les posicions de l'eix y superior en diferents direccions, velocitats i tamanys.
+        Per tal de no repetir el mateix resultat del volcà que farem com a exemple el resultat que obtindreu serà una pluja. Les particules en el vostre cas seran gotes de pluja que cauen des des totes les posicions de l'eix y superior en diferents direccions, velocitats i grandàries.
 
     === "Rúbrica"
         | Ítem d'avaluació                                | 4 (Excel·lent)                                                                 | 3 (Adequat)                                          | 2 (Bàsic)                       | 1 (Insuficient)               | 0 (No assolit)      | Pes     |
         | ----------------------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------------- | ------------------------------- | ----------------------------- | ------------------- | ------- |
         | **Creació del projecte** | Projecte creat correctament en Processing IDE amb el nom indicat | Projecte creat amb algun detall menor incorrecte | Projecte creat però no segueix completament les indicacions | Projecte incorrecte | No hs'ha creat cap projecte | **10%** |
         | **Estructura de fitxers** | Conté exactament SistemaParticules.pde i Particula.java | Conté els fitxers amb alguna incorrecció menor | Falta algun fitxer o hi ha fitxers incorrectes | Estructura incorrecta | No hi ha estructura de projecte | **15%** |
-        | **Definició inicial de la classe Particula** | La classe està creada i reflecteix fidelment el disseny de l’activitat 601 | La classe està creada però amb petites incoherències | Classe incompleta o poc coherent amb el disseny | Classe incorrecta | No existeix la classe | **15%** |
+        | **Definició inicial de la classe Particula** | La classe està creada i reflecteix fidelment el disseny de l’activitat 701 | La classe està creada però amb petites incoherències | Classe incompleta o poc coherent amb el disseny | Classe incorrecta | No existeix la classe | **15%** |
         | **Separació entre main i classe** | Separació clara de responsabilitats | Separació correcta amb confusions puntuals | Confusions freqüents | Tot el codi està barrejat | No es diferencia cap responsabilitat | **20%** |
         | **Estil del codi** | Codi net, ben indentat i amb noms correctes | Estil generalment correcte | Estil irregular | Estil incorrecte | Codi il·legible o inexistent | **15%** |
         | **Comentaris** | Javadoc correcte en classe i mètodes i combinat amb comentaris pel codi | Javadoc incomplet però present. Només principal i mètodes | Només a la classe però no al main o a l'inrevés | Comentaris poc útils | No hi ha comentaris | **15%** |
         | **Coherència amb el sistema de partícules (pluja)** | Sistema clarament orientat a gotes de pluja | Idea de pluja recognoscible | Plantejament confús | No s’entén el sistema | No hi ha cap intent de sistema | **15%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act602.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act602.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -304,7 +304,7 @@ Però com pot veure aquesta definició de classe és un poc pobra i falten encar
 
 ### Atributs
 
-Els atributs en **Programació Orientada a Objectes** l'atribut d'una classe és (salvant les distàncies) en programació orientada a objectes com una variable en programació procedimental.  Per tant ja podem intuir que definir atributs a una classe en java és com declarar, en certa manera, una variable en programació estructurada clàssica. Recordeu que una varible en java es fa de la següent forma:
+Els atributs en **Programació Orientada a Objectes** l'atribut d'una classe és (salvant les distàncies) en programació orientada a objectes com una variable en programació procedimental.  Per tant ja podem intuir que definir atributs a una classe en java és com declarar, en certa manera, una variable en programació estructurada clàssica. Recordeu que una variable en java es fa de la següent forma:
 
 ```java linenums="1"
     // Declaració d'una variable en Java
@@ -330,7 +330,7 @@ Una vegada decidits els tipus de dades que s'associaran a les propietats de la n
         PVector direccio;    // Direcció en la que s'està movent la partícula (normalitzat)
         PVector vel;         // Vector de velocitat
         float   velocitat;   // Velocitat escalar (magnitud) de la partícula
-        int     pinta;       // Color amb que es pinta la partìcula (format ARGB 0xFFFFFFF)
+        int     pinta;       // Color amb que es pinta la partícula (format ARGB 0xFFFFFFF)
         int     grandaria;   // Diametre de la partícula (al volcà seran cercles)
     }
 ```
@@ -357,10 +357,10 @@ Una vegada decidits els tipus de dades que s'associaran a les propietats de la n
         | **Justificació del disseny** | Explica clarament per què cada atribut és important | Justifica la majoria | Justificació mínima | Justificació confusa | No hi ha justificació | **10%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act603.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act603.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -452,10 +452,10 @@ A la nostra classe **Particula** el constructor quedaria de la següent manera:
         | **Comentaris** | Javadoc correcte en classe i mètodes i combinat amb comentaris pel codi | Javadoc incomplet però present. Només principal i mètodes | Només a la classe però no al main o a l'inrevés | Comentaris poc útils | No hi ha comentaris | **10%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act604.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act604.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -480,11 +480,11 @@ Encara que segurament ja ho hauràs fet per comprovar que els mètodes de les cl
 !!! info "Definició d'instanciar"
     Mecanisme mitjançat el qual el programador (usuari d'una llibreria de classes) pot crear objectes d'una classe concreta usant algun dels seus constructors. 
 
-Instanciar un objecte d'una classe (aka: crear un objecte a partir d'una classe) és relativament simple i molt semblant a quan declaravem variables amb els tipus bàsics de java. Per exemple, si voliem declarar una variable 'contador' de tipus entera ho feiem així:
+Instanciar un objecte d'una classe (aka: crear un objecte a partir d'una classe) és relativament simple i molt semblant a quan declaravem variables amb els tipus bàsics de java. Per exemple, si voliem declarar una variable 'comptador' de tipus entera ho feiem així:
 
 ```java linenums="1"
-    int contador;
-    contador = 0;
+    int comptador;
+    comptador = 0;
 ```
 
 El procés per crear objectes a partir d'una classe (instanciar) és molt semblant però en lloc d'usar tipus bàsics utilitzem el nom de la classe. Mira l'exemple següent on declarem dos objectes p1 i p2 de la classe Particula i els instanciem amb els dos constructors a les línies següent:
@@ -507,12 +507,12 @@ Però si et fixes bé p1 i p2 no són les úniques instàncies. Quantes creacion
 - **dir** objecte de la classe PVector.
 - **p2** objecte de la classe Particula.
 
-!!! warning "Identficadors significatius"
+!!! warning "Identificadors significatius"
     Recorda que és molt important que tries bé els identificadors dels elements que formen part dels teus projectes, ja que ajuden a poder seguir i llegir millor el codi desenvolupat.
 
 ??? question "Activitat 705. Les gotes de pluja"
     === "Enunciat"
-        Al final al teu sistema de partícules de la pluja el que acabaràs instanciant són gotes de pluja. Crea almenys cinc gotes de pluja diferents entre elles utilitzant els constructors de la classe Particula. Encara que no es mostren de moment les parícules per pantalla, hauries d'aconseguir que foren diferents entre elles. Quan més automatizada tinques la diferència entre gotes millor.
+        Al final al teu sistema de partícules de la pluja el que acabaràs instanciant són gotes de pluja. Crea almenys cinc gotes de pluja diferents entre elles utilitzant els constructors de la classe Particula. Encara que no es mostren de moment les partícules per pantalla, hauries d'aconseguir que foren diferents entre elles. Quan més automatitzada tingues la diferència entre gotes millor.
 
     === "Rúbrica"
         | Ítem d'avaluació                                | 4 (Excel·lent)                                                                 | 3 (Adequat)                                          | 2 (Bàsic)                       | 1 (Insuficient)               | 0 (No assolit)      | Pes     |
@@ -525,10 +525,10 @@ Però si et fixes bé p1 i p2 no són les úniques instàncies. Quantes creacion
         | **Organització del codi** | Codi clar, ordenat i fàcil de seguir | Alguna errada menor | Codi poc clar | Codi desordenat | Codi inintel·ligible | **10%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act605.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act605.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -585,7 +585,7 @@ String canviaNom (String strNom) {
     === "Rúbrica"
         | Ítem d'avaluació                                | 4 (Excel·lent)                                                                 | 3 (Adequat)                                          | 2 (Bàsic)                       | 1 (Insuficient)               | 0 (No assolit)      | Pes     |
         | ----------------------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------------- | ------------------------------- | ----------------------------- | ------------------- | ------- |
-        | **Definció del mètode diguesHola** | Mètode ben definit, amb signatura correcta i clara | Definició correcta amb algun detall menor | Definició parcial | Definició incorrecta | No existeix | **15%** |
+        | **Definició del mètode diguesHola** | Mètode ben definit, amb signatura correcta i clara | Definició correcta amb algun detall menor | Definició parcial | Definició incorrecta | No existeix | **15%** |
         | **Ús correcte de this.toString()** | Ús correcte i ben integrat en el mètode | Ús correcte però poc justificat | Ús superficial | Ús incorrecte | No s’utilitza | **10%** |
         | **Valor de retorn del mètode** | Retorna correctament un String amb el missatge complet | Retorna un String funcional | Retorn incomplet | Retorn incorrecte | No retorna res | **20%** |
         | **Separació lògica (retornar vs imprimir)** | El mètode només retorna i el println està fora | Separació correcta amb alguna confusió menor | Separació poc clara | Barreja lògica i E/S | No hi ha separació | **20%** |
@@ -594,10 +594,10 @@ String canviaNom (String strNom) {
         | **Estil i legibilitat del codi** | Codi clar, ben indentat i nomenclatura correcta | Algunes errades lleus | Diverses errades | Codi confús | Codi inintel·ligible | **10%** |
 
     === "Solucio"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act606.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act606.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -692,10 +692,10 @@ void draw () {
         | **Estil, legibilitat del codi i documentació** | Codi clar, ben indentat i nomenclatura correcta | Algunes errades lleus | Diverses errades | Codi confús | Codi inintel·ligible | **10%** |
 
     === "Solucio"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act607.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act607.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -748,10 +748,10 @@ Com has pogut observar, les partícules que has creat no es mouen, estan estàti
         | **Documentació i comentaris** | El mètode està ben documentat amb Javadoc i comentaris clars que expliquen la lògica. | Documentació correcta però millorable. | Documentació mínima. | Documentació pobra o confusa. | Sense comentaris ni documentació. | **5%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act608.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema/act608.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -880,10 +880,10 @@ public class Particula {
         | **Documentació i comentaris** | El mètode està ben documentat amb Javadoc i comentaris clars que expliquen la lògica. | Documentació correcta però millorable. | Documentació mínima. | Documentació pobra o confusa. | Sense comentaris ni documentació. | **5%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act609.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act609.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -899,16 +899,16 @@ public class Particula {
 
 ### Get i Sets
 Com ja hauràs pogut advertir ara els atributs al ser privats no són accessibles des de fora. Per això estan els **gets** i **sets**
-Avantatge fonamental l'assignació de valors als atributs està controlada pel programador i no per l'ususari evitant un munt de possibles problemes. 
+Avantatge fonamental l'assignació de valors als atributs està controlada pel programador i no per l'usuari evitant un munt de possibles problemes. 
 
-Imagina que l'atribut velocitat de la nostra partícula del sistema (float) és pública, això permetria a qualsevol usuari del nostre sistema de partìcules fer algo així:
+Imagina que l'atribut velocitat de la nostra partícula del sistema (float) és pública, això permetria a qualsevol usuari del nostre sistema de partícules fer algo així:
 
 ```java linenums="1"
     Particula p = new Particula();
     p.vel = 10f;
 ```
 
-La qual cosa aparentment no estaria mal i funcionaria de forma correcta, però que passaria si l'ususari/programador del nostre sistema de partícules escrivira un codi com el següent:
+La qual cosa aparentment no estaria mal i funcionaria de forma correcta, però que passaria si l'usuari/programador del nostre sistema de partícules escrivira un codi com el següent:
 
 ```java linenums="1"
     Particula p = new Particula();
@@ -937,9 +937,9 @@ public class Particula {
 }
 ```
 
-D'aquesta forma ens assegurem que tot ususari de la nostra particula del sistema de particules no podrà assignar mai una velocitat superior a 15 ni inferior a 0 a els elements del sistema.
+D'aquesta forma ens assegurem que tot usuari de la nostra particula del sistema de particules no podrà assignar mai una velocitat superior a 15 ni inferior a 0 a els elements del sistema.
 
-Els sets per contra, serveixen per tal que només aquells valors dels atributs que el programador desitje siguen accessibles des de fora de la classe.
+Els sets per contra, serveixen per tal que només aquells valors dels atributs que el programador desitge siguen accessibles des de fora de la classe.
 
 Un altre avantatge que ens donen els gets i sets és la possibilitat d'usar **excepcions** al codi de comprovació. Mira el codi següent:
 
@@ -981,10 +981,10 @@ Aquest tipus d'excepció, **IllegalArgumentException** té l'avantatge que si el
         | **Documentació i comentaris** | Documentació clara del funcionament dels getters/setters i del setColor. | Documentació correcta però millorable. | Documentació mínima. | Documentació pobra. | Sense documentació. | **10%** |
 
     === "Solucio"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act610.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act610.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1005,7 +1005,7 @@ Aquest tipus d'excepció, **IllegalArgumentException** té l'avantatge que si el
 En el desenvolupament d’aplicacions orientades a objectes hi ha situacions en què determinades dades o comportaments no pertanyen a cap objecte concret, sinó que són comuns a tot el sistema. En aquests casos, Java permet definir atributs i mètodes estàtics, associats a la classe i no a les seues instàncies. Veurem tres exemples d'ús d'atributs i mètodes estàtics: un comptador global, un mètode factory i una classe estàtica.
 
 ### Comptador global de partícules
-Un ús molt comú que se li sol donar als atributs estàtics són els **comptadors globals** o les **Factory o granges**. Si per exemple al nostre sistema de partícules vullgurem portar un comptador amb totes les partícules que ha expulsat el volcà, podriem usar un atribut estàtic. Esta vegada sí a la mateixa classe partícula. I hauriem de modificar els constructors per tal que incrementen aquesta mena de variable estàtica global cada vegada que es crea una partícula.
+Un ús molt comú que se li sol donar als atributs estàtics són els **comptadors globals** o les **Factory o granges**. Si per exemple al nostre sistema de partícules volguerem portar un comptador amb totes les partícules que ha expulsat el volcà, podriem usar un atribut estàtic. Esta vegada sí a la mateixa classe partícula. I hauriem de modificar els constructors per tal que incrementen aquesta mena de variable estàtica global cada vegada que es crea una partícula.
 
 ```java linenums="1"
 public class Particula {
@@ -1060,10 +1060,10 @@ En el sistema de partícules desenvolupat en aquest tema, les lleis de la físic
         | **Documentació i comentaris**                   | Atribut estàtic, constructor i mètode estan ben documentats.                   | Documentació correcta però millorable.               | Documentació mínima.            | Documentació pobra.           | Sense documentació. | **10%** |
 
     === "Solucio"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act611.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act611.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1120,7 +1120,7 @@ Particula p1 = Particula.crearParticula (origen);
 
         Per a facilitar la creació de partícules i centralitzar la seua configuració, utilitzarem el patró de disseny Factory Method.
 
-        Utlitza aquest mètode des de l'aplicació principal.
+        Utilitza aquest mètode des de l'aplicació principal.
 
     === "Rúbrica"
         | Ítem d’avaluació                            | 4 (Excel·lent)                                                                          | 3 (Adequat)                                           | 2 (Bàsic)                       | 1 (Insuficient)                        | 0 (No assolit)         | Pes     |
@@ -1133,10 +1133,10 @@ Particula p1 = Particula.crearParticula (origen);
         | **Documentació i comentaris**               | Mètode fàbrica i decisions ben documentades.                                            | Documentació correcta però millorable.                | Documentació mínima.            | Documentació pobra.                    | Sense documentació.    | **10%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act612.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act612.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1208,7 +1208,7 @@ public void actualitzar () {
 }
 ```
 
-Com es pot obaservar si compareu el mètode actualitzar modificat amb el mètode anterior, ara és molt més simple i fàcil de llegir a primera vista. En aquest cas la classe estàtica ens serveix per ocultar **(Principi d'ocultació - POO)** el funcionament intern de diversos càlculs físics que no necessàriament tenen a veure amb la classe Partícula. És a dir, a l'usuari de les classes els importa com fan els mètodes sino què fan els mètodes.
+Com es pot observar si compareu el mètode actualitzar modificat amb el mètode anterior, ara és molt més simple i fàcil de llegir a primera vista. En aquest cas la classe estàtica ens serveix per ocultar **(Principi d'ocultació - POO)** el funcionament intern de diversos càlculs físics que no necessàriament tenen a veure amb la classe Partícula. És a dir, a l'usuari de les classes els importa com fan els mètodes sino què fan els mètodes.
 
 ??? question "Activitat 713. Adapta la classe Fisica2D"
     === "Enunciat"
@@ -1219,7 +1219,7 @@ Com es pot obaservar si compareu el mètode actualitzar modificat amb el mètode
         3. Afegeix nous atributs i/o mètodes estàtics que permeten representar adequadament el comportament físic de la pluja.
         4. Utilitza els nous mètodes estàtics de Fisica2D dins de la teua classe ParticulaPluja (o equivalent).
 
-        **Requsits mínmis**
+        **Requisits mínims**
 
         - Un atribut estàtic que represente la gravetat adequada per a la pluja
         - Un mètode estàtic que retorne la força de la gravetat aplicada a una partícula de pluja.
@@ -1236,10 +1236,10 @@ Com es pot obaservar si compareu el mètode actualitzar modificat amb el mètode
         | **Documentació i comentaris**                           | Atributs i mètodes estàtics ben documentats i explicats.                                       | Documentació correcta però millorable.           | Documentació mínima.             | Documentació pobra.       | Sense documentació.                       | **10%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act613.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act613.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1267,7 +1267,7 @@ Una classe heretada és una classe que reutilitza el codi d'una altra. En alguns
 
 En lloc de repetir codi, podem crear una classe base i una classe heretada que reutilitze aquest comportament
 
-Des d'un punt de vista general, una classe B que herete d'una classe A en java es definiria usant la paraula reservada de java **extends** de la segÜeng manera:
+Des d'un punt de vista general, una classe B que herete d'una classe A en java es definiria usant la paraula reservada de java **extends** de la següent manera:
 
 ```java linenums="1"
 public class B extends {
@@ -1285,7 +1285,7 @@ En el nostre projecte, totes les partícules:
 
 Per això hem creat una classe general anomenada **Partícula**, que conté els atributs i mètodes (comportament) comuns a totes les partícules.  A partir d'aquesta classe, podem crear partícules més específiques, com ara partícules de lava, gotes de pluja, paperets de confeti, etc.
 
-Com que el nostre projecte de sistema de partícules intenta simular les partícules de lava expulsades per un volcà, a partir de la classe Partícula que ja tenim creada i que contenirà els atributs i comportaments comuns a totes les particules, crearem una particula de lava que herete de la partícula general i una altra partícula fum que també herete de la classe partícula però que tinga un comportament i aparença diferent.
+Com que el nostre projecte de sistema de partícules intenta simular les partícules de lava expulsades per un volcà, a partir de la classe Partícula que ja tenim creada i que contindrà els atributs i comportaments comuns a totes les particules, crearem una particula de lava que herete de la partícula general i una altra partícula fum que també herete de la classe partícula però que tinga un comportament i aparença diferent.
 
 ```java linenums="1"
 public class Lava extends Particula {
@@ -1321,7 +1321,7 @@ p1.mostrar(this);
 p2.mostrar (this);
 ```
 
-Tot i que les classes **Lava** i **Fum** són classes diferents a **Particula**, es pot utlitzar com aquesta dins del sistema, això és possible perquè:
+Tot i que les classes **Lava** i **Fum** són classes diferents a **Particula**, es pot utilitzar com aquesta dins del sistema, això és possible perquè:
 
 - Una instància de Lava o de Fum són també una instància de Partícula
 - Pot utilitzar tots els mètodes definits a la classe base.
@@ -1341,11 +1341,11 @@ En aquest tema **no aprofundirem en per què això funciona**, sino que simpleme
         A partir de la classe Particula, crea dues classes que hereten de particula **Gota** i **Granís** que representen una gota de pluja i un granís de gel respectivament. Les noves classes hauran de:
 
         - Heretar de partícula.
-        - Inicialitzar la posició i la velocitat inicials cap avall (les gotes i el granisol cauen).
+        - Inicialitzar la posició i la velocitat inicials cap avall (les gotes i el granissol cauen).
         - Assignar un color adequat per a una gota de pluja i per al granís.
         - Utilitzar els mètodes heretats sense modificar-los.
         
-        No està permés:
+        No està permès:
 
         - Sobreescriure mètodes.
         - Utilitzar super
@@ -1362,10 +1362,10 @@ En aquest tema **no aprofundirem en per què això funciona**, sino que simpleme
         | **Compliment de les restriccions**           | Respecta totes les restriccions indicades               | No usa `super`, no sobreescriu, no crea jerarquies                     | Una errada menor                                | Diverses errades           | Incompleix clarament        | Ignora les restriccions | **10%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act614.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act614.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1390,17 +1390,17 @@ Una interfície:
 
 - No conté atributs
 - No implementa mètodes
-- Nomes defineix mètodes que una classe haurà d'implementar
+- Només defineix mètodes que una classe haurà d'implementar
 
 !!! info "És una manera de dir"
-    Qualsevol classe que implemente aquesta interfície promet que tindrà aquestos mètodes.
+    Qualsevol classe que implemente aquesta interfície promet que tindrà aquests mètodes.
 
 ### Per a què serveixen les interfícies
 Les interfícies permeten:
 
 - Definir comportaments comuns.
 - Agrupar classes diferents sota una mateixa funcionalitat.
-- Treballar amb ojbectes sense coneixer la seua classe concreta.
+- Treballar amb objectes sense coneixer la seua classe concreta.
 
 En aquest tema, les utilitzarem **com a contracte de comportament**, no com a eina avançada de disseny.
 
@@ -1419,7 +1419,7 @@ Això és un comportament comú, independentment de si son:
 
 Podem representar aquest comportament mitjançant una interfície.
 
-### Defniició de la interfície Actualitzable
+### Definició de la interfície Actualitzable
 
 ```java linenums="1"
 public interface Actualitzable {
@@ -1428,7 +1428,7 @@ public interface Actualitzable {
 }
 ```
 
-Aquesta intefície indica que qualsevol classe que la implemente:
+Aquesta interfície indica que qualsevol classe que la implemente:
 
 - Ha de tindre un mètode actualitzar()
 - Ha de tindre un mètode mostrar(PApplet app)
@@ -1436,7 +1436,7 @@ Aquesta intefície indica que qualsevol classe que la implemente:
 No diu com s'ha d'implementar.
 
 ### Implementació de la interfície de la classe Partícula
-La classeheretada Partícula ja disposa d'aquestos mètodes, per tant po implementar la interfície:
+La classe heretada Partícula ja disposa d'aquests mètodes, per tant po implementar la interfície:
 
 ```java linenums="1"
 public class Particula implements Actualitzable {
@@ -1481,7 +1481,7 @@ Gràcies a la interfície, ara podem treballar amb qualsevol objecte que siga Ac
         - Comprova que les classes heretades (`Lava`, `Gota`) continuen funcionant correctament.
         - Crea una col·lecció d’objectes `Actualitzable` i utilitza-la per actualitzar i dibuixar el sistema de partícules.
 
-        **No està permés:**
+        **No està permès:**
 
         - Afegir mètodes nous a la interfície.
         - Modificar el comportament de les classes heretades.
@@ -1498,10 +1498,10 @@ Gràcies a la interfície, ara podem treballar amb qualsevol objecte que siga Ac
         | **Compliment de les restriccions**                    | Respecta totes les restriccions indicades    | No afegeix mètodes, no modifica comportament, no usa conceptes avançats | Una errada menor                           | Diverses errades      | Incompleix clarament     | Ignora les restriccions     | **10%** |
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act614.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act614.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1595,10 +1595,10 @@ Observa que no ens importa quin tipus de particula és, totes es tracten com a p
 
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act614.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act614.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1632,7 +1632,7 @@ El nostre projecte ja conté diverses classes amb responsabilitats clares:
 - **Lava:** tipus concret de partícula.
 - **Gota:** tipus concret de partícula.
 - **Fisica2D:** càlculs físics.
-- **Actualizable:** comportament comú.
+- **Actualitzable:** comportament comú.
 
 **Organització del projecte**
 
@@ -1653,7 +1653,7 @@ Reorganitza el teu projecte perquè:
 		C --> E[☕ Gota.java]
         C --> H[☕ Fum.java]
 		A --> F[☕ Fisica2D.java]     
-        A --> G[🔌 Actualitzablle.java]
+        A --> G[🔌 Actualitzable.java]
 ```
 </center>
 
@@ -1686,7 +1686,7 @@ Reorganitza el teu projecte perquè:
 
 
     === "Solució"
-        {% if mostrar_solucions_tema6 %}
+        {% if mostrar_solucions_tema7 %}
         Ací la solució del problema
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.

@@ -12,7 +12,7 @@ Abans de començar a parlar de classes i de com les podem desenvolupar en un lle
 
 Anem a entrar en un món que es basa en la màxima: **"Divideix i venceràs"**. Si fem una analogia amb l'estratègia bèl·lica, podriem dir que en aquells casos que l'enemic és molt gran per a les nostres possibilitats, seria interessant poder, d'alguna forma, dividir-lo en trossos més xicotets de tal forma que el podem afrontar.
 
-En conclusió, quan un programa comença a créixer, resulta cda vegada més difícil entendre'l, mantindre'l i modificar-lo. Una manera d'afrontar aquest problema és dividirl-lo en parts més menudes, cadascuna de les quals s'encarrega d'una tasca concreta.
+En conclusió, quan un programa comença a créixer, resulta cda vegada més difícil entendre'l, mantindre'l i modificar-lo. Una manera d'afrontar aquest problema és dividir-lo en parts més menudes, cadascuna de les quals s'encarrega d'una tasca concreta.
 
 Aquesta manera d'organitzar el codi s'anomena programació modular i es basa en la idea de «divideix i venceràs»: dividir un problema complex en problemes més senzills que puguem resoldre per separat.
     
@@ -38,7 +38,7 @@ Si bé un mòdul es pot entendre com una part d'un programa en qualsevol de les 
 ### Avantatges
   - El codi resultant és més net i fàcil d'entendre.
   - Facilita la detecció i correcció d'errors.
-  - Permet reutiltzar parts del programa.
+  - Permet reutilitzar parts del programa.
   - Facilita el treball en equip, ja que diferents persones poden treballar en parts diferents.
   - Facilita el manteniment i l'ampliació del programa.
 
@@ -91,7 +91,7 @@ Veiem i expliquem que significa cadascun dels elements que formen el codi anteri
     - **modificador:** static o final
     - **tipusRetorn:** int, boolean, float o qualsevol tipus predefinit per l'usuari. void si no retorna res.
     - **nomMetode:** cadena alfanumèrica significativa que indique el que fa el mètode.
-    - **nomParametre:** paràmetres que se li passen al mètode. Aquestos paràmetres funcionaran com variables locals al mètode.
+    - **nomParametre:** paràmetres que se li passen al mètode. Aquests paràmetres funcionaran com variables locals al mètode.
     - **Cos:** Conjunt d'instruccions que executa el mètode.
     - **return:** retorna un valor del tipus indicat a la capçalera del mètode i finalitza l'execució del mètode.
     - Si el tipus de retorn del mètode és void, return no ha de retornar res.
@@ -128,7 +128,7 @@ Un mètode pot executar instruccions sense retornar cap valor (void) o pot calcu
         - dibuixarBolesNegres.
         - dibuixarBolesBlanques.
 
-        Aquestos mètodes, al tractar-se de mètodes auxiliars, es deurien posar just a continuació del mètode draw.
+        Aquests mètodes, al tractar-se de mètodes auxiliars, es deurien posar just a continuació del mètode draw.
 
         Al codi teniu també el **prototip** del mètode dibuixarTaula() com a exemple.
 
@@ -169,7 +169,7 @@ Un mètode pot executar instruccions sense retornar cap valor (void) o pot calcu
     === "Rúbrica"
         | Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
 		|---|---|---|---|---|---|
-        | Compliment de l’enunciat | El programa compleix exactament l’enunciat: el draw() només conté crides als mètodes indicats i el resultat visual és correcte. | El resultat és correcte però queda alguna instrucció de dibuix fora dels mètodes o algun detall menor. | Modularitza parcialment el codi, però no segueix completament l’estructura demanada. | ntenta modularitzar però no compleix els requisits mínims. | No compleix l’enunciat. |
+        | Compliment de l’enunciat | El programa compleix exactament l’enunciat: el draw() només conté crides als mètodes indicats i el resultat visual és correcte. | El resultat és correcte però queda alguna instrucció de dibuix fora dels mètodes o algun detall menor. | Modularitza parcialment el codi, però no segueix completament l’estructura demanada. | Intenta modularitzar però no compleix els requisits mínims. | No compleix l’enunciat. |
         | Definició i ús correcte de mètodes | Defineix correctament tots els mètodes demanats i els utilitza de forma clara i coherent. | Mètodes correctes però amb algun error menor (nom, ordre o redundància). | Mètodes incomplets o mal definits. | Ús incorrecte dels mètodes. | No defineix mètodes. | 
         | Organització del codi. Modularització. | Cada mètode fa exactament la funció que li pertoca (taula, boles per color). | Bona modularització però amb alguna barreja de responsabilitats. | Organització confusa o poc clara. | Modularització artificial o incorrecta. | Codi totalment desorganitzat. | 
         | Comentaris i documentació. | Comentari de documentació inicial i comentaris clars en cada mètode. | Comentaris correctes però incomplets. | Pocs comentaris o poc útils. | Comentaris molt pobres. | No hi ha comentaris. | 
@@ -186,15 +186,15 @@ Un mètode pot executar instruccions sense retornar cap valor (void) o pot calcu
         {% endif %}
     
 ### Declaració i crida
-Hem vist ja la gran part tècnica de com funcionen els mètodes en Java pel que fa a la part de sintaxis i les diferents paraules claus que s'utilitzen. En altres paraules, ja sabem construir mètodes tant des del **punt de vista tècnic** (com és construeixen), com des del **punt de vista semàntic** (què signifiquen) però, com fem ús d'aquestos mètodes?
+Hem vist ja la gran part tècnica de com funcionen els mètodes en Java pel que fa a la part de sintaxis i les diferents paraules claus que s'utilitzen. En altres paraules, ja sabem construir mètodes tant des del **punt de vista tècnic** (com és construeixen), com des del **punt de vista semàntic** (què signifiquen) però, com fem ús d'aquests mètodes?
 
 Primer cal que distingim entre la declaració d'un mètode i la crida a aquest.
 
   - **Declaració d'un mètode:** definició del mètode on s'inclou tant la capçalera (interfície o prototip) i el cos (codi del mètode).
   - **Crida a un mètode:** ús del mètode per mitjà d'una crida a aquest utilitzant el prototip i els paràmetres en cas de tenir-los.
-  - **Prototip, interfície o signatura:** la signatura d'un mètode és la combinació de nom, tipus de paràmetres, nom d'aquestos i ordre.
+  - **Prototip, interfície o signatura:** la signatura d'un mètode és la combinació de nom, tipus de paràmetres, nom d'aquests i ordre.
 
-Per tal d'utilitzar un mètode en Java hem de **cridar** a aquest. Un mètode en Java es crida utilitzant el nom del mètode i entre parentesi s'han de passar els paràmetres que s'indica a la declaració del mètode. Aquestos paràmetres que es passen han de coincidir en número, si la declaració del mètode té 3 paràmetres s'hauran de passar tres paràmetres, i també han de coincidir en el títol.  Però millor vegem un exemple:
+Per tal d'utilitzar un mètode en Java hem de **cridar** a aquest. Un mètode en Java es crida utilitzant el nom del mètode i entre parentesi s'han de passar els paràmetres que s'indica a la declaració del mètode. Aquests paràmetres que es passen han de coincidir en número, si la declaració del mètode té 3 paràmetres s'hauran de passar tres paràmetres, i també han de coincidir en el títol.  Però millor vegem un exemple:
 
 ```java linenums="1"
 
@@ -508,7 +508,7 @@ void dibuixaCor (int posX, int posY, int tam, int col) {
   circle(c1x, c1y, tam+3);
   circle(c2x, c2y, tam+3); 
   
-  // Finalment dibuixem dos linies adicionals al triangle per que quede bé.
+  // Finalment dibuixem dos linies addicionals al triangle per que quede bé.
   stroke(255,0,0);
   strokeWeight(7);
   line(posX-tam+6, posY-tam/2+20, posX, posY+tam-5);
@@ -541,7 +541,7 @@ void setup () {
 
 void draw () {
     int a = (int)random(-1000,1000);
-    aboslut (a);
+    absolut (a);
 }
 
 void absolut (int num) {
@@ -603,7 +603,7 @@ Finalment dir que els arguments poden ser **literals**, que corresponguen amb el
         {% if mostrar_solucions_tema6 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act606.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema6/act605.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Encara no disponible
         {% endif %}
@@ -615,7 +615,7 @@ En alguns llenguatges de programació existeixen diferents mecanismes, com ara e
 
 En Java, tots els arguments es passen per valor. Això significa que el mètode rep una còpia del valor de cada argument.
 
-El comportament depén del tipus de dada:
+El comportament depèn del tipus de dada:
 - **Tipus primitius:** es copia el valor de la variable. Els canvis que fem sobre el paràmetre no modifiquen la variable original.
 - **Objectes:** es copia el valor de la referència a l'objecte. El mètode pot modificar l'estat de l'objecte original, però no pot canviar la referència que conserva la variable original.
 
@@ -726,7 +726,7 @@ Fixa't en el següent codi:
         {% if mostrar_solucions_tema5 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act604.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema6/act607.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Encara no disponible
         {% endif %}
@@ -1050,7 +1050,7 @@ El valor retornat es pot guardar en una variable, utilitzar en una expressió o 
 
 ??? question "Activitat 611. Paràmetres coordenades"
     === "Enunciat"
-        Modifica el codi de l'activitat 605 per tal que tant el codi que dibuixa els ulls com el codi que dibuixa la boca, estiguen en dos mètodes: dibuixaUlls i dibuixaBoca. A aquestes funcions se'ls passarà com a paràmetres les coordenades x i y i a partir d'aquestos ha de dibuixar els ulls i la boca on corresponga.
+        Modifica el codi de l'activitat 605 per tal que tant el codi que dibuixa els ulls com el codi que dibuixa la boca, estiguen en dos mètodes: dibuixaUlls i dibuixaBoca. A aquestes funcions se'ls passarà com a paràmetres les coordenades x i y i a partir d'aquests ha de dibuixar els ulls i la boca on corresponga.
 
         ```java linenums="1"
             // Prototips de les funcions
@@ -1075,7 +1075,7 @@ El valor retornat es pot guardar en una variable, utilitzar en una expressió o 
         {% if mostrar_solucions_tema5 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema6/act604.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema6/act611.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Encara no disponible
         {% endif %}
@@ -1323,7 +1323,7 @@ L'API Java està organitzada en paquets lògics, on cada paquet conté un conjun
 </center>
 
 ## La API de Processing IDE
-Com ja varem explicar als temes anteriors, Processing IDE és un entorn de desenvolupament dissenyat per l'experimentació artística des d'un punt de vista tecnològic, per tant, la API de Processing o les llibreries de Processsing IDE són una amalgama de funcions de dibuix, múltimèdia i altres. Algunes d'aquestes funcions les podeu veure a la següent taula o també podeu accedir directament al [Manual de referència de Processing IDE](https://processing.org/reference/)
+Com ja varem explicar als temes anteriors, Processing IDE és un entorn de desenvolupament dissenyat per l'experimentació artística des d'un punt de vista tecnològic, per tant, la API de Processing o les llibreries de Processing IDE són una amalgama de funcions de dibuix, multimèdia i altres. Algunes d'aquestes funcions les podeu veure a la següent taula o també podeu accedir directament al [Manual de referència de Processing IDE](https://processing.org/reference/)
 
 
 | Prototip                         | Descripció                                                                 | Exemple d'ús                             |

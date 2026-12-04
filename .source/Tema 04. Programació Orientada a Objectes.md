@@ -65,7 +65,7 @@ Aquesta propietat fa referència a la forma en la que els elements en programaci
 
 La modularitat permet **dividir una aplicació en parts.** Aquestes parts han de ser tan independents com puguen de la resta de mòduls així com també de l’aplicació principal. El motiu pel qual els mòduls han de ser el més independents possibles de l’aplicació és perquè així es podran reutilitzar en altres aplicacions més endavant.
 
-Tots i cadascun d'aquestos elements seran definits en fitxers diferents.
+Tots i cadascun d'aquests elements seran definits en fitxers diferents.
 
 ### Jerarquia i herència
 La **jerarquia** és la propietat de la programació orientada a objectes respecte de la relació o ordre existent entre les distintes classes i objectes. El mecanisme principal per tal d’ordenar les classes als nostres projectes és l’herència. Podem parlar d’herència entre classes quan elements d’una classe (superclasse) son heretats per una altra o inclòs els seus mètodes poden ser sobrecarregats.
@@ -231,7 +231,7 @@ Observa el codi a continuació:
 		point(v1.x, v1.y);
 		point(v2.x, v2.y);
 
-		// Dibuixem una línia que els uneixca
+		// Dibuixem una línia que els unisca
 		stroke(0);
 		strokeWeight(2);
 		line(v1.x, v1.y, v2.x, v2.y);
@@ -239,7 +239,7 @@ Observa el codi a continuació:
 
 	// Declaració d'altres funcions. Opcional
 
-	// Esedeveniments
+	// Esdeveniments
 	void mouseClicked  () {}
 	void mouseReleased () {}
 	void mousePressed  () {}
@@ -321,7 +321,7 @@ L'API de Processing IDE disposa de diversos objectes que ens poden ajudar a mill
 - PFont
 - etc..
 
-Ara es tracta que basan-te en el que hem vist amb la classe PVector, investigues com funcionen la resta d'objectes abans esmentats i fages ús d'ells. Tin en compte que es pot combinar l'ús de diverses classes d'objectes.
+Ara es tracta que basant-te en el que hem vist amb la classe PVector, investigues com funcionen la resta d'objectes abans esmentats i fages ús d'ells. Tin en compte que es pot combinar l'ús de diverses classes d'objectes.
 
 ??? question "Activitat 403. PVector & PImage"
 	=== "Enunciat"
@@ -331,8 +331,8 @@ Ara es tracta que basan-te en el que hem vist amb la classe PVector, investigues
         | Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
         |---|---|---|---|---|---|
         | Instancia correctament la classe Pvector | Instancia diversos Pvector correctament | Instancia un objecte Pvector | Declara però no instancia el Pvector | Instancia de forma incorrecta | Apartat no realitzat |
-		| Instancia correctament la classe Pimage | Instancia diversos PImage correctament | Instancia un objecte PIMage | Declara però no instancia el Pimage | Instancia de forma incorrecta | Apartat no realitzat |
-		| Combina els dos objectes de forma correcta | Combina els vectors amb les images perfectament | Comgina un vector amb una image | No combina correctament els vectors | Utilitza un altre mecanisme sense fer cas als vectors | Apartat no realitzat |
+		| Instancia correctament la classe PImage | Instancia diversos PImage correctament | Instancia un objecte PIMage | Declara però no instancia el PImage | Instancia de forma incorrecta | Apartat no realitzat |
+		| Combina els dos objectes de forma correcta | Combina els vectors amb les images perfectament | Combina un vector amb una image | No combina correctament els vectors | Utilitza un altre mecanisme sense fer cas als vectors | Apartat no realitzat |
 		| Assigna la posició en la qual es mostrarà la imatge d'alguna manera | Utilitza diversos mètodes per assignar posició | Utilitza un mètode per assignar la posició | La posició no sembla canviar | No hi ha cap mecanisme | Apartat no realitzat |
 		| Comentaris, claredat i format del codi (.pde) | Codi estructurat, amb comentaris explicatius, seccions clares, i fitxer lliurat correctament en format .pde. | Codi llegible però amb comentaris escassos o poc clars. | Codi poc estructurat o sense comentaris útils. | Codi desordenat o amb format incorrecte. | Apartat no realitzat |
 
@@ -432,7 +432,7 @@ Per tal de veure les aplicacions pràctiques del que hem explicat en els punts a
 				Quadrat: canvia3D()
 				Quadrat: activaOpcions()
 				Quadrat: clicSobre()
-				Quadrat: incialitzaColors()
+				Quadrat: inicialitzaColors()
 				Quadrat: dibuixaCub3D ()
 				Triangle: left
 				Triangle: right
@@ -572,7 +572,7 @@ Com pots observar la part més complicada de l'activitat anterior has sigut conf
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act405.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-			No disponbile
+			Encara no disponible
 		{% endif %}
 
 Ara ha arribat el moment de combinar diferents classes d'objectes en un mateix projecte i comprovar tot el que hem aprés fins ara. Preparats?
@@ -586,8 +586,8 @@ Ara ha arribat el moment de combinar diferents classes d'objectes en un mateix p
         |---|---|---|---|---|---|
         | Instal·lació i ús correcte de la llibreria Dibuixem.jar | Llibreria ben instal·lada i importada. Cap error de compilació. El programa s’executa correctament. | Instal·lació correcta amb algun advertiment o pas dubtós. | Llibreria instal·lada però amb problemes menors (no sempre funciona). | No aconsegueix importar o fer servir la llibreria. | Apartat no realitzat |
 		| Creació i instanciació de les tres figures geomètriques (cercle, rectangle i triangle) | Les tres figures estan correctament instanciades, visibles i ben posicionades segons la imatge del model. | Les tres figures estan creades però hi ha petites errades d’alineació o dimensions. | Falta alguna figura o està creada incorrectament. | No es mostren les figures o el codi és incomplet. | Apartat no realitzat |
-		| Creació i instanciació dels Pvector | Crea un objecte Pvector per a cada figura i les instancia amb les posicions de cadascuna de les figures. | Crea els tres Pvectors però no els inicialitza usant el constructor. | Crea els tres Pvectors però no els inicialitza al setup | No crea Pvectors o falten Pvectors o no estan inicialitzats. | Apartat no realitzat |
-		| Ús dels Pvectors com a paràmetres. | Usa correctament els tres Pvectors per a inicialitzar les figures. | Utilitza parcialment els Pvectors per a inicialitzar les figures. | Ús parcial | No s’utilitzen mètodes de la llibreria o es confon la seva finalitat. | Apartat no realitzat |
+		| Creació i instanciació dels Pvector | Crea un objecte Pvector per a cada figura i les instancia amb les posicions de cadascuna de les figures. | Crea els tres PVectors però no els inicialitza usant el constructor. | Crea els tres PVectors però no els inicialitza al setup | No crea PVectors o falten PVectors o no estan inicialitzats. | Apartat no realitzat |
+		| Ús dels PVectors com a paràmetres. | Usa correctament els tres PVectors per a inicialitzar les figures. | Utilitza parcialment els PVectors per a inicialitzar les figures. | Ús parcial | No s’utilitzen mètodes de la llibreria o es confon la seva finalitat. | Apartat no realitzat |
 		| Qualitat del codi i bones pràctiques (camelCase, comentaris, claredat) | Identificadors significatius i en camelCase, comentaris de documentació i de línia ben col·locats, codi net i llegible. | Bona estructura general amb algun detall menor a millorar (indentació o falta d’algun comentari). | Codi funcional però amb identificadors genèrics o sense comentaris clars. | Codi desordenat, sense comentaris o amb noms inadequats. | Apartat no realitzat |
 		| Presentació i execució del projecte (.pde funcional) | Lliura correctament el fitxer .pde, s’executa sense errors i mostra clarament les tres figures amb els seus colors. | Fitxer lliurat i funcional amb petits detalls visuals o de format. | Programa incomplet o amb errors ocasionals d’execució. | No s’executa o no es lliura el fitxer .pde. | Apartat no realitzat |
 
@@ -597,7 +597,7 @@ Ara ha arribat el moment de combinar diferents classes d'objectes en un mateix p
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act406.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-			No disponbile
+			Encara no disponible
 		{% endif %}
 
 Si has realitzat de forma correcta les activitats anteriors i has interactuat amb el resultat, hauràs pogut observar com al fer clic sobre una de les figures apareix un xicotet control en el que es pot canviar el color, la grandària i el format (3D o 2D) de la figura etc... Revisa la documentació de la llibreria Dibuixem i fes la següent activitat.
@@ -609,7 +609,7 @@ Si has realitzat de forma correcta les activitats anteriors i has interactuat am
 		Has d'utilitzar **com a mínim dues instàncies** de cada tipus de figura, i has de fer-les diferents entre elles. Pots variar:
 
 		- "La seua posició en pantalla"
-		- "El seu tamany (mitjançant el constructor o el tauler de controls)"
+		- "La seua grandària (mitjançant el constructor o el tauler de controls)"
 		- "El color"
 		- "Si es mostren en 2D o en 3D"
 		- Si tenen o no el tauler de control activat"
@@ -631,19 +631,18 @@ Si has realitzat de forma correcta les activitats anteriors i has interactuat am
         |---|---|---|---|---|---|
         | Creació i instanciació de les sis figures geomètriques (cercle, rectangle i triangle) | Les sis figures estan correctament instanciades, visibles i ben posicionades segons la imatge del model. | Les tres figures estan creades però hi ha petites errades d’alineació o dimensions. | Falta alguna figura o està creada incorrectament. | No es mostren les figures o el codi és incomplet. | Apartat no realitzat. |
 		| Com es mostren les figures. | Cada figura es mostra d'una forma diferent (color, 3D, posició, grandaria, controls..) | Les figures es creen però no explota al màxim les possibilitats de display. | Canvia estat de les figures però són totes molt semblants. | No canvia cap característica. | Apartat no realitzat. |
-		| Creació, instanciació i ús dels Pvector | Crea un objecte Pvector per a cada figura i les instancia amb les posicions de cadascuna de les figures. | Crea els sis Pvectors però no els inicialitza usant el constructor. |  Crea els sis Pvectors però no els inicialitza al setup | No crea Pvectors o falten Pvectors o no estan inicialitzats. | Apartat no realitzat. |
-		| interacció amb les figures. | Es pot interactuar amb les figures: movent-les, canviat característiques (controls). | Només és poden usar els controls o moure la figura. | No hi ha molta interacció. | No hi ha interacció ninguna. | Apartat no realitzat. |
+		| Creació, instanciació i ús dels Pvector | Crea un objecte Pvector per a cada figura i les instancia amb les posicions de cadascuna de les figures. | Crea els sis PVectors però no els inicialitza usant el constructor. |  Crea els sis PVectors però no els inicialitza al setup | No crea PVectors o falten PVectors o no estan inicialitzats. | Apartat no realitzat. |
+		| interacció amb les figures. | Es pot interactuar amb les figures: movent-les, canviat característiques (controls). | Només és poden usar els controls o moure la figura. | No hi ha molta interacció. | No hi ha cap tipus d'interacció. | Apartat no realitzat. |
 		| Qualitat del codi i bones pràctiques (camelCase, comentaris, claredat) | Identificadors significatius i en camelCase, comentaris de documentació i de línia ben col·locats, codi net i llegible. | Bona estructura general amb algun detall menor a millorar (indentació o falta d’algun comentari). | Codi funcional però amb identificadors genèrics o sense comentaris clars. | Codi desordenat, sense comentaris o amb noms inadequats. | Apartat no realitzat. |
 		| Presentació i execució del projecte (.pde funcional) | Lliura correctament el fitxer .pde, s’executa sense errors i mostra clarament les tres figures amb els seus colors. | Fitxer lliurat i funcional amb petits detalls visuals o de format. | Programa incomplet o amb errors ocasionals d’execució. | No s’executa o no es lliura el fitxer .pde. | Apartat no realitzat. |
 	
-
 	=== "Solucio"
 		{% if mostrar_solucions_tema4 %}
 		<center>📦 **Fitxer ZIP amb la solució completa**</center>
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act407.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponbile
+		Encara no disponible
 		{% endif %}
 
 ??? question "Activitat 408. Reseteja les figures"
@@ -669,7 +668,7 @@ Si has realitzat de forma correcta les activitats anteriors i has interactuat am
     	<center>[📥   Descarrega la solució](./assets/Tema4/act408.zip){ .md-button .md-button--secondary }</center>
 
 		{% else %}
-		No disponbile
+		Encara no disponible
 		{% endif %}
 	
 ## Propietats i mètodes estàtics
@@ -710,7 +709,7 @@ Aquesta estructura també s'utilitza per a altres casos com:
 	=== "Enunciat"
 		La classe Figura de la llibreria Dibuixem disposa d'una sèrie de mètodes estàtics: un que ens diu el total de figures creades i un altre que crea una figura de forma aleatòria. 
 		
-		En aquesta activitat has d'aconseguir que es creen 10 figures aleatòries i que aquestes figures fagen ús de tote les seues funcionalitats igual que a les activitats anteriors, en altres paraules, que quan es faja clic sobre alguna de les figures creades aleatòriament, aparega el tauler d'opcions i siguen  manipulables.
+		En aquesta activitat has d'aconseguir que es creen 10 figures aleatòries i que aquestes figures facen ús de tote les seues funcionalitats igual que a les activitats anteriors, en altres paraules, que quan es faja clic sobre alguna de les figures creades aleatòriament, aparega el tauler d'opcions i siguen  manipulables.
 
 		Per exemple pots fer que a l'inici de l'aplicació la pantalla aparega buida i cada vegada que premes la tecla barra d'espai, aparega una figura nova i així fins a que estiguen les 10 figures sobre la pantalla.
 
@@ -734,7 +733,7 @@ Aquesta estructura també s'utilitza per a altres casos com:
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act409.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponbile
+		Encara no disponible
 		{% endif %}
 
 ??? question "Activitat 410. Combinació amb altres llibreries"
@@ -785,7 +784,7 @@ Aquesta estructura també s'utilitza per a altres casos com:
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act410.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-			No disponbile
+			Encara no disponible
 		{% endif %}
 	
 

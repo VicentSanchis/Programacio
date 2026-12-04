@@ -136,13 +136,13 @@ int primerNumero = números [0]; // primerNumero valdria 2
 números [0] = 12;  // Canviem el  primer numero de l’arrai
 ```
 
-I abans de passar al següent apartat introduirem l'atribut **lenght** dels arrais. En principi com que la declaració i creació dels arrais es fa de forma manual, en tot moment sabem quina és la longitud dels arrais que anem creant però no cal oblidar que també podem accedir a aquesta característica de la segÜent forma:
+I abans de passar al següent apartat introduirem l'atribut **length** dels arrais. En principi com que la declaració i creació dels arrais es fa de forma manual, en tot moment sabem quina és la longitud dels arrais que anem creant però no cal oblidar que també podem accedir a aquesta característica de la segÜent forma:
 
 ```java linenums="1"
 int [] numeros = new int [10];
 println(numeros.length);
 
-for (int i = 0; i < numeros.lenght; i ++) 
+for (int i = 0; i < numeros.length; i ++) 
 	println(numeros[i]);
 ```
 
@@ -154,7 +154,7 @@ int [] numeros = new int [10];
 
 // Bucle for
 for (int i=0; i < 10; i++) {
-	prinlnt(numeros[i]);
+	println(numeros[i]);
 }
 
 // Amb un bucle while
@@ -435,7 +435,7 @@ for (int i=0; i < matriu.length; i ++)
 		println(matriuEnters[i][i]);
 ```
 
-Igual que varem fer amb els arrais d'una dimensió, farem una traça per consoldiar coneixements i abans de passar a activitats amb més entitat.
+Igual que varem fer amb els arrais d'una dimensió, farem una traça per consolidar coneixements i abans de passar a activitats amb més entitat.
 
 ??? question "Activitat 504. Representació gràfica, estadístiques i anàlisi de matrius"
 	=== "Enunciat"
@@ -460,7 +460,7 @@ Igual que varem fer amb els arrais d'una dimensió, farem una traça per consold
 		| **Estructura i recorregut de la matriu** | Declara, inicialitza i recorre correctament la matriu mitjançant bucles imbricats adequats, sense errors de límits. | Recorre correctament la matriu amb algun petit error menor en els índexs. | Recorre la matriu de manera parcial o confon els límits de files i columnes. | El recorregut de la matriu és incorrecte. | No recorre la matriu. |
 		| **Representació gràfica** | Representa la matriu de manera clara, elegant i coherent al llenç (usant quadrats, colors dinàmics, posicions ben calculades). | Representa la matriu correctament, amb algun aspecte visual o estètic millorable. | La representació permet veure la graella però presenta errors de posició o colors poc clars. | La representació gràfica és incorrecta o confusa. | No representa la matriu gràficament. |
 		| **Càlculs estadístics i de columnes** | Calcula amb precisió la suma total, el màxim, els parells i la suma independent de cada columna. | Calcula la majoria d'estadístiques amb algun error menor en alguna columna o tipus de dada. | Calcula només una part de les operacions sol·licitades. | Els càlculs realitzats són majoritàriament incorrectes. | No calcula cap estadística. |
-		| **Traça i ús de println()** | Utilitza println() eficaçment per reflectir els valors de i, j, l'element matriu[i][j] consultat i la finalització dels bucles. | Realitza la traça i depuració amb algun detall menor omés. | La traça és molt incompleta o confusa quant als índexs. | Utilitza missatges de depuració inadequats. | No realitza cap traça. |
+		| **Traça i ús de println()** | Utilitza println() eficaçment per reflectir els valors de i, j, l'element matriu[i][j] consultat i la finalització dels bucles. | Realitza la traça i depuració amb algun detall menor omès. | La traça és molt incompleta o confusa quant als índexs. | Utilitza missatges de depuració inadequats. | No realitza cap traça. |
 		| **Comentaris i qualitat del codi (.pde)** | Codi net, ben estructurat, indentat i amb un comentari de documentació formal i conclusions clares. | Codi net i llegible, amb comentaris suficients però conclusions simples. | Codi desordenat o amb escassos comentaris explicatius. | Codi molt desordenat i difícil de seguir. | Codi incomplet o sense comentaris. |
 
 	=== "Solució"
@@ -699,7 +699,7 @@ D'aquesta manera, els bucles s'adapten a la grandària real de l'array.
 				}
 			}
 			
-			// Quarta fase: interncanviem dues files de submatrius 
+			// Quarta fase: intercanviem dues files de submatrius 
 			int sm1, sm2;
 			do {
 				sm1 = (int)random(0,3);
@@ -929,7 +929,7 @@ Podem utilitzar la clau per localitzar el valor associat. Una implementació mol
 
 ### Quina col·lecció utilitzarem?
 
-No existeix una col·lecció que siga la millor per a totes les situacions. La decisió depén de les operacions que necessitem fer.
+No existeix una col·lecció que siga la millor per a totes les situacions. La decisió depèn de les operacions que necessitem fer.
 
 | Necessitat                                  | Estructura |
 | ------------------------------------------- | ---------- |
@@ -942,11 +942,11 @@ En aquest tema començarem per les `List` i, concretament, per `ArrayList`. A pa
 
 ??? question "Activitat 506. Array o col·lecció? Decidint l'estructura de dades adequada"
 	=== "Enunciat"
-		Fins ara has treballat a fons amb vectors i matrius (arrays) i acabes de conéixer les principals famílies del Collections Framework en Java (List, Set, Queue, Map). En programació real, triar l'estructura de dades correcta és una de les decisions més importants per garantir l'eficiència i la neteja del codi.
+		Fins ara has treballat a fons amb vectors i matrius (arrays) i acabes de coneixer les principals famílies del Collections Framework en Java (List, Set, Queue, Map). En programació real, triar l'estructura de dades correcta és una de les decisions més importants per garantir l'eficiència i la neteja del codi.
 
 		En aquesta activitat hauràs d'analitzar diferents situacions reals i decidir quina estructura s'adapta millor a cada escenari.
 
-		**Part 1. Análisi de casos pràctics"
+		**Part 1. Analisi de casos pràctics"
 		Per a cadascun dels següents casos, respon de manera raonada:
 		1. La quantitat d'elements és fixa o pot variar?
 		2. Necessitem accedir als elements mitjançant una posició/índex?
@@ -1003,7 +1003,7 @@ En aquest tema començarem per les `List` i, concretament, per `ArrayList`. A pa
 		**Part 2: Reflexió teòrica final**
 
     	- Diferència principal entre un Array natiu i una Collection de Java:
-    	Un array té una longitud fixa des del moment en què es crea, pot emmagatzemar tipus primitius directament i accedeix als elements per índex numèric de manera molt directa. Una Collection (com List, Set o Map) té mida dinàmica (creix i decreix segons cal), treballa amb objectes i oferiex diferents models d'organització i operacions d'alt nivell.
+    	Un array té una longitud fixa des del moment en què es crea, pot emmagatzemar tipus primitius directament i accedeix als elements per índex numèric de manera molt directa. Una Collection (com List, Set o Map) té mida dinàmica (creix i decreix segons cal), treballa amb objectes i ofereix diferents models d'organització i operacions d'alt nivell.
 
     	- Per què Java no té una única col·lecció universal per a tots els casos:
     	Perquè cada problema té requisits diferents (evitar duplicats, mantindre l'ordre d'inserció o un ordre natural, accedir per clau, inserir/eliminar pels extrems o buscar ràpid) i cada estructura optimitza unes operacions a costa d'altres (temps, memòria, ordenació). Una estructura única per a tot seria menys eficient o més complexa d'usar en la majoria d'escenaris.
@@ -1022,7 +1022,7 @@ En aquest tema començarem per les `List` i, concretament, per `ArrayList`. A pa
 
 En l'apartat anterior hem vist que les col·leccions permeten gestionar conjunts d'elements de manera més flexible que els arrais. Ara estudiarem una de les col·leccions més utilitzades de Java: `ArrayList`.
 
-Un `ArrayList` és una implementació de la interfície `List` que permet emmagatzemar una seqüència d'elements i modificar-ne la grandària durant l'execució del programa. A diferència d'un arrai, no cal conéixer per endavant quants elements tindrà la llista.
+Un `ArrayList` és una implementació de la interfície `List` que permet emmagatzemar una seqüència d'elements i modificar-ne la grandària durant l'execució del programa. A diferència d'un arrai, no cal conèixer per endavant quants elements tindrà la llista.
 
 ### Crear un ArrayList
 
@@ -1114,7 +1114,7 @@ Quan inserim un element en una posició, els elements que hi havia a partir d'aq
 	**Pregunta:** Quina diferència observes entre afegir un element al final i inserir-lo en una posició determinada?
 
 ### Consultar la grandària
-En un array utilitzàvem la propietat `length` mentre que en un `ArrayList` utlitzem el mètode `size()`:
+En un array utilitzàvem la propietat `length` mentre que en un `ArrayList` utilitzem el mètode `size()`:
 
 ```java
 numeros.length
@@ -1614,10 +1614,10 @@ Ara que coneixem `ArrayList`, podem comparar-lo amb els arrays.
 	=== "Rúbrica"
 		| Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
 		|---|---|---|---|---|---|
-		| **Justificació i elecció de l'estructura** | Justifica amb precisió per què s'utilitza un ArrayList en lloc d'un array tradicional, analitzant correctament la grandària variable i les operacions. | Justifica correctament l'elecció amb algun petit detall menor omés. | La justificació és molt bàsica o presenta alguna confusió menor sobre les estructures. | La justificació és incorrecta o no distingeix entre array i col·lecció. | No justifica res. |
+		| **Justificació i elecció de l'estructura** | Justifica amb precisió per què s'utilitza un ArrayList en lloc d'un array tradicional, analitzant correctament la grandària variable i les operacions. | Justifica correctament l'elecció amb algun petit detall menor omès. | La justificació és molt bàsica o presenta alguna confusió menor sobre les estructures. | La justificació és incorrecta o no distingeix entre array i col·lecció. | No justifica res. |
 		| **Creació i ús de ArrayList<Integer>** | Declara i utilitza correctament l'ArrayList<Integer> gestionant de forma impecable els elements enters. | Utilitza correctament l'ArrayList, amb algun petit error menor que no afecta el funcionament. | Utilitza l'estructura però presenta errors en la declaració o tipus. | L'ús de la col·lecció és incorrecte. | No utilitza ArrayList. |
 		| **Menú i modularització per mètodes** | Implementa un menú complet i estructurat exclusivament mitjançant mètodes independents i ben modularitzats. | Implementa el menú correctament amb una modularització acceptable. | Utilitza algun mètode però concentra massa codi al flux principal. | Organització molt deficient sense mètodes. | No implementa menú ni mètodes. |
-		| **Gestió de dades i operacions CRUD** | Permet afegir, mostrar, buscar, eliminar i ordenar correctament les puntuacions (amb sort()). | Realitza les operacions principals correctament amb algun error menor. | Algunes operacions funcionen però presenten fallades importants. | Operacions majoirtàriament incorrectes. | No gestiona les dades. |
+		| **Gestió de dades i operacions CRUD** | Permet afegir, mostrar, buscar, eliminar i ordenar correctament les puntuacions (amb sort()). | Realitza les operacions principals correctament amb algun error menor. | Algunes operacions funcionen però presenten fallades importants. | Operacions majoritàriament incorrectes. | No gestiona les dades. |
 		| **Control de casos límit i validacions** |  Controla de manera robusta la llista buida, elements negatius, elements inexistents i opcions de menú invàlides.| Controla la majoria de casos límit amb alguna excepció menor. | Controla només part dels errors de validació. | Validació molt pobre o inexistent. | No contempla cap control d'errors. |
 		
 	=== "Solució"
@@ -3065,7 +3065,7 @@ HashMap<String, String> productes;
 		| Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
 		|---|---|---|---|---|---|
 		| **Elecció de l'estructura de dades** | Selecciona correctament `ArrayList`, `HashSet` o `HashMap` en els huit casos, d'acord amb les necessitats de cada situació. | Selecciona correctament l'estructura en set casos. | Selecciona correctament l'estructura en cinc o sis casos. | Selecciona correctament l'estructura en un, dos, tres o quatre casos. | No selecciona cap estructura adequada o no respon. |
-		| **Comprensió de les característiques de cada estructura** | Diferencia clarament les llistes ordenades, els conjunts sense duplicats i les associacions entre claus i valors. | Comprén les diferències principals, amb alguna imprecisió menor. | Identifica algunes característiques, però confon parcialment les estructures. | Mostra una comprensió molt limitada de les característiques de les estructures. | No demostra comprendre les característiques de les estructures. |
+		| **Comprensió de les característiques de cada estructura** | Diferencia clarament les llistes ordenades, els conjunts sense duplicats i les associacions entre claus i valors. | Comprèn les diferències principals, amb alguna imprecisió menor. | Identifica algunes característiques, però confon parcialment les estructures. | Mostra una comprensió molt limitada de les característiques de les estructures. | No demostra comprendre les característiques de les estructures. |
 		| **Justificació de les respostes** | Justifica tots els casos relacionant l'estructura triada amb les necessitats de guardar, ordenar, evitar repeticions o associar dades. | Justifica adequadament la majoria dels casos, amb alguna explicació poc precisa. | Justifica alguns casos, però les explicacions són incompletes o massa generals. | Dona justificacions mínimes, incorrectes o que no expliquen l'elecció. | No justifica les respostes. |
 		| **Identificació de claus i valors en `HashMap`** | Identifica correctament quina dada actua com a clau i quina com a valor en els casos d'associació, com ara DNI i nom, matrícula i nota, o nom d'usuari i dades associades. | Identifica correctament les claus i els valors en la majoria dels casos. | Identifica algunes claus i valors, però presenta confusions. | Confón habitualment les claus i els valors o no explica l'associació. | No identifica les claus ni els valors. |
 		| **Precisió i claredat de les respostes** | Presenta les huit respostes de manera ordenada, clara i amb terminologia adequada. | Les respostes són comprensibles, amb alguna imprecisió menor. | La presentació és irregular o algunes respostes són ambigües. | Les respostes són difícils d'entendre o estan desordenades. | No presenta respostes comprensibles. |
@@ -3407,7 +3407,7 @@ Maria
 Pau
 ```
 
-L'ordre natural depén del tipus d'element. En tipus com `Integer` o `String`, Java ja disposa d'un criteri d'ordenació natural. Per a un `TreeSet` sense `Comparator`, els elements han de ser comparables entre ells.
+L'ordre natural depèn del tipus d'element. En tipus com `Integer` o `String`, Java ja disposa d'un criteri d'ordenació natural. Per a un `TreeSet` sense `Comparator`, els elements han de ser comparables entre ells.
 
 ### Afegir i eliminar elements
 
@@ -4063,7 +4063,7 @@ Recorda que `HashMap` és diferent de les altres perquè no implementa `Collecti
 		5. Gestionar una cua de persones que esperen.
 		6. Guardar les paraules d'un text sense repeticions i ordenades.
 		7. Gestionar una pila d'accions que es poden desfer.
-		8. Guardar una llista de tasques on poden aparéixer tasques repetides.
+		8. Guardar una llista de tasques on poden apareixer tasques repetides.
 		9. Associar cada jugador amb la seua puntuació.
 		10. Gestionar una estructura on necessitem inserir i eliminar elements pels dos extrems.
 
@@ -4073,7 +4073,7 @@ Recorda que `HashMap` és diferent de les altres perquè no implementa `Collecti
 		| Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
 		|---|---|---|---|---|---|
 		| **Elecció de l'estructura de dades** | Selecciona correctament l'estructura (`ArrayList`, `LinkedList`, `HashSet`, `TreeSet` o `HashMap`) en els deu casos d'acord amb la seua eficiència i característiques. | Selecciona correctament l'estructura en vuit o nou casos. | Selecciona correctament l'estructura entre sis i set casos. | Selecciona correctament l'estructura en cinc casos o menys. | No selecciona cap estructura adequada o no respon. |
-		| **Diferenciació entre conjunts i llistes** | Distingueix amb total claredat quan cal utilitzar col·leccions lineals amb elements repetits o ordenats per posició enfront de conjunts sense duplicats. | Distingeix correctament la majoria de vegades, amb alguna imprecisió menor. | Confon ocasionalment l'ús de llistes i conjunts segons les necessitats de la situació. | Mostra una confusió generalitzada entre llistes i conjunts. | No distingeix entre estructures lineals i conjunts. |
+		| **Diferenciació entre conjunts i llistes** | Distingeix amb total claredat quan cal utilitzar col·leccions lineals amb elements repetits o ordenats per posició enfront de conjunts sense duplicats. | Distingeix correctament la majoria de vegades, amb alguna imprecisió menor. | Confon ocasionalment l'ús de llistes i conjunts segons les necessitats de la situació. | Mostra una confusió generalitzada entre llistes i conjunts. | No distingeix entre estructures lineals i conjunts. |
 		| **Diferenciació entre elements ordenats i no ordenats** | Identifica a la perfecció quan s'exigeix un ordre específic (com `TreeSet`) en comparació amb conjunts o mapes no ordenats (`HashSet`, `HashMap`). | Identifica l'ordenació adequadament en la majoria de casos. | Té dubtes o confon l'ús d'estructures ordenades (`TreeSet`) amb les no ordenades. | No té en compte el requisit d'ordenació en cap dels casos pertinents. | No comprèn el concepte d'ordenació d'elements. |
 		| **Ús de mapes i cues/piles** | Assigna amb precisió els mapes per a associacions clau-valor i les estructures adequades per a cues, piles o insercions per extrems (`LinkedList`). | Assigna correctament mapes i cues/piles en la majoria dels casos. | Presenta errades en la distinció entre mapes i altres estructures lineals especials. | Confon greument l'ús de mapes o estructures de tipus FIFO/LIFO. | No identifica l'ús de mapes ni estructures especials. |
 		| **Justificació de les respostes** | Justifica de manera concisa (1-2 frases) tots els casos relacionant l'estructura triada amb les propietats tècniques necessàries. | Justifica adequadament la majoria dels casos amb explicacions breus i correctes. | Les justificacions són incompletes, massa generals o poc precises. | Dona justificacions mínimes o incorrectes que no avalen l'elecció. | No justifica les respostes. |
@@ -4294,7 +4294,7 @@ Queue / Deque
 ```text
 Elements únics
         +
-No depén d'un ordre determinat
+No depèn d'un ordre determinat
 ```
 
 #### TreeSet
@@ -4335,7 +4335,7 @@ Necessite relacionar una clau amb una dada?
     HashMap
 ```
 
-No existeix una col·lecció que siga «la millor» en tots els casos. L'estructura adequada depén de les operacions que necessitem fer amb les dades.
+No existeix una col·lecció que siga «la millor» en tots els casos. L'estructura adequada depèn de les operacions que necessitem fer amb les dades.
 
 ## Recórrer col·leccions
 
@@ -4346,7 +4346,7 @@ No existeix una col·lecció que siga «la millor» en tots els casos. L'estruct
 
 Una vegada coneixem les principals col·leccions de Java, necessitem saber com podem **recórrer els elements que contenen** per consultar-los, mostrar-los o modificar-los.
 
-La manera de recórrer una col·lecció depén del tipus de col·lecció i de l'operació que vulguem realitzar. Les formes més habituals són:
+La manera de recórrer una col·lecció depèn del tipus de col·lecció i de l'operació que vulguem realitzar. Les formes més habituals són:
 
 * el bucle `for` tradicional;
 * el bucle `for-each`;
@@ -4357,7 +4357,7 @@ En aquest apartat veurem aquestes tres possibilitats i quan és convenient utili
 ### Recórrer una `List` amb `for`
 Quan treballem amb una `List`, com ara un `ArrayList`, podem utilitzar un bucle `for` tradicional i accedir als elements mitjançant la seua posició.
 
-A diferència dels arrays, les col·leccions utilitzen el mètode `size()` per conéixer el nombre d'elements.
+A diferència dels arrays, les col·leccions utilitzen el mètode `size()` per conèixer el nombre d'elements.
 
 ```java linenums="1"
 ArrayList<String> noms = new ArrayList<String>();
@@ -4380,7 +4380,7 @@ En aquest cas:
 
 Aquesta forma de recorregut és especialment útil quan **necessitem conéixer la posició de cada element**.
 
-!!! infor "length vs size"
+!!! info "length vs size"
 	En els arrays utilitzem `length`, mentre que en les col·leccions utilitzem habitualment `size()`.
 
 | Estructura  | Nombre d'elements |
@@ -4390,7 +4390,7 @@ Aquesta forma de recorregut és especialment útil quan **necessitem conéixer l
 
 
 ### Recórrer una col·lecció amb `for-each`
-Quan no necessitem conéixer la posició dels elements, podem utilitzar el bucle `for-each`.
+Quan no necessitem conèixer la posició dels elements, podem utilitzar el bucle `for-each`.
 
 Per exemple:
 
@@ -4680,7 +4680,7 @@ L'objectiu no és memoritzar diferents formes de fer el mateix, sinó **saber tr
 		| Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
 		|---|---|---|---|---|---|
 		| **Ús del bucle for-each** | Aplica amb total correcció el bucle for-each per processar col·leccions lineals de manera neta. | Utilitza correctament el for-each, amb algun detall menor. | Utilitza el bucle però presenta errades en el tipus de dades o el recorregut. | El recorregut amb for-each és incorrecte. | No l'utilitza. |
-		| **Gestió de l'Iterator** | Implementa perfectament l'Iterator i comprén la necessitat d'emprar-lo per modificar col·leccions de manera segura. | Utilitza l'iterador correctament amb alguna imprecisió menor en la lògica. | Fa intents d'emprar l'iterador però no aconsegueix evitar l'error de modificació concurrent. | L'ús de l'iterador és erroni. | No l'utilitza. |
+		| **Gestió de l'Iterator** | Implementa perfectament l'Iterator i comprèn la necessitat d'emprar-lo per modificar col·leccions de manera segura. | Utilitza l'iterador correctament amb alguna imprecisió menor en la lògica. | Fa intents d'emprar l'iterador però no aconsegueix evitar l'error de modificació concurrent. | L'ús de l'iterador és erroni. | No l'utilitza. |
 		| **Recorregut de Mapes (keySet / entrySet)** | Recorre eficaçment els mapes aprofitant tant keySet() com entrySet() segons convinga. | Recorre els mapes correctament amb una de les dues opcions. | Presenta dificultats en el recorregut de parelles clau-valor. | El recorregut del mapa és incorrecte. | No recorre mapes. |
 		| **Qualitat i estructura del codi** | Codi net, modularitzat, ben indentat i amb comentaris explicatius útils. | Codi correcte i llegible, amb aspectes menors millorables. | Codi poc organitzat o difícil de seguir. | Codi molt desordenat o amb errors greus. | Codi no funcional. |
 				
@@ -5016,7 +5016,7 @@ Els principals avantatges són:
 
 ??? question "Activitat 517. Del casting als genèrics en col·leccions"
 	=== "Enunciat"
-		L'objectiu d'aquesta activitat és comprendre per què van aparéixer els genèrics a Java i aplicar-los de manera pràctica per garantir la seguretat de tipus en les col·leccions (ArrayList, HashSet i HashMap). 
+		L'objectiu d'aquesta activitat és comprendre per què van aparèixer els genèrics a Java i aplicar-los de manera pràctica per garantir la seguretat de tipus en les col·leccions (ArrayList, HashSet i HashMap). 
 		
 		**Part 1: Anàlisi — Abans i després dels genèrics**
 		
@@ -5202,7 +5202,7 @@ Una vegada finalitzat el programa, respon les preguntes següents:
 		|---|---|---|---|---|---|
 		| **Localització i explicació dels errors** | Identifica amb total precisió tots els errors del codi (assignació de `String` a `Integer`, addició d'un `int` a un `ArrayList<String>`, i tipus incorrectes de clau/valor al `HashMap`) i explica encertadament quin tipus esperava Java en cada cas. | Localitza la majoria dels errors i explica els tipus esperats correctament, amb alguna petita imprecisió menor. | Identifica només alguns errors o no explica amb claredat quin tipus esperava el compilador. | Dona una explicació molt superficial o errònia dels errors de tipus. | No localitza els errors ni explica res. |
 		| **Correcció del codi** | Reescriu el programa de manera impecable corregint tots els errors de tipus genèric i assegurant la compilació correcta sense advertències. | Proposa un codi corregit adequadament, amb alguna petita imperfecció menor en la sintaxi. | Intenta corregir el programa però manté algun error de tipus o de sintaxi. | El codi corregit continua presentant errors greus de compilació. | No presenta el programa corregit. |
-		| **Comprensió de la seguretat de tipus (*Type Safety*)** | Mostra un domini profund de com el compilador de Java garanteix la seguretat de tipus gràcies als genèrics i bloqueja incompatibilitats en temps de compilació. | Comprén la seguretat de tipus correctament, amb algun matís breu o millorable. | Mostra una comprensió incompleta o confusa de per què saltarien aquests errors al compilar. | Ofereix una justificació errònia sobre la comprovació de tipus. | No explica res sobre la seguretat de tipus. |
+		| **Comprensió de la seguretat de tipus (*Type Safety*)** | Mostra un domini profund de com el compilador de Java garanteix la seguretat de tipus gràcies als genèrics i bloqueja incompatibilitats en temps de compilació. | Comprèn la seguretat de tipus correctament, amb algun matís breu o millorable. | Mostra una comprensió incompleta o confusa de per què saltarien aquests errors al compilar. | Ofereix una justificació errònia sobre la comprovació de tipus. | No explica res sobre la seguretat de tipus. |
 		| **Precisió en els tipus de dades** | Distingeix amb claredat absoluta entre tipus primitius, classes *wrapper* (`Integer`) i tipus d'objectes (`String`). | Utilitza i distingeix els tipus de dades correctament, amb algun petit error menor de vocabulari. | Presenta confusió ocasional entre els tipus de dades bàsics i les col·leccions. | Utilitza un vocabulari o tipus incorrectes de manera sistemàtica. | No mostra cap domini dels tipus de dades. |
 		| **Claredat i estructura de la resposta** | Presenta les explicacions i el codi corregit de forma ordenada, clara i amb una estructura de text molt fàcil de llegir. | Presenta les respostes de manera correcta, tot i que podria millorar l'organització visual. | L'estructura de la resposta és una mica desordenada o difícil de seguir. | Les respostes són desordenades i poc comprensibles. | No presenta respostes comprensibles. |
 		
@@ -5288,7 +5288,7 @@ indica una o més lletres majúscules consecutives.
 (DAW|DAM)
 ```
 
-indica que ha d'aparéixer `DAW` o `DAM`.
+indica que ha d'aparèixer `DAW` o `DAM`.
 
 #### Classes de caràcters predefinides
 
@@ -5547,7 +5547,7 @@ Aquest exemple és més interessant per a l'alumnat que un patró complex de cor
 		| **Utilització de quantificadors i classes** | Domina i aplica de forma impecable els quantificadors exactes (`{n}`), rangs (`{min,max}`), i classes de caràcters (`\d`, `[a-z]`, `[A-Z]`). | Utilitza els quantificadors i classes adequadament, amb alguna imprecisió puntual. | Té problemes per acotar quantitats o seleccionar correctament els conjunts de caràcters. | Utilitza els quantificadors i classes de manera totalment incorrecta. | No empra quantificadors ni classes de caràcters. |
 		| **Gestió d'àncores i alternatives** | Utilitza encertadament les àncores d'inici/final de cadena o paraula (com `^`, `$`, `\b`) així com l'operador d'alternativa (`\|`) en els casos que ho requereixen. | Aplica les àncores i alternatives correctament, amb algun petit error menor en la sintaxi. | Presenta confusió en l'ús d'àncores o en l'operador d'alternativa. | Utilitza les àncores i alternatives de forma errònia. | No utilitza àncores ni alternatives. |
 		| **Justificació i desglossament de l'expressió** | Desglossa i explica amb total claredat quina part de cada expressió regular representa cada element del format sol·licitat. | Explica el desglossament de manera correcta en la majoria dels casos, amb alguna explicació poc precisa. | Les explicacions dels components de les expressions són incompletes o massa generals. | Dona explicacions mínimes o que no corresponen a l'expressió. | No desglossa ni explica les expressions. |
-		| **Precisió formal i sintaxi** | Presenta les expressions regulars amb una sintaxi formalment impecable i llesta per ser utilitzada en mètodes de Java (com `matches()`). | Presenta la sintaxi correcta en general, amb algun petit error tipogràfic o de barres invertegudes. | El format o la sintaxi presenten errors d'escrits que dificulten la seva validació. | La sintaxi és completament errònia. | No presenta expressions vàlides. |
+		| **Precisió formal i sintaxi** | Presenta les expressions regulars amb una sintaxi formalment impecable i llesta per ser utilitzada en mètodes de Java (com `matches()`). | Presenta la sintaxi correcta en general, amb algun petit error tipogràfic. | El format o la sintaxi presenten errors d'escrits que dificulten la seva validació. | La sintaxi és completament errònia. | No presenta expressions vàlides. |
 		
 	=== "Solució"
 		{% if mostrar_solucions_tema5 %}

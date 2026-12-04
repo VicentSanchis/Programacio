@@ -423,7 +423,7 @@ Es considera documentació **des dels requeriments inicials al manual d'usuari**
 
         La idea és digitalitzar la típica llibreta de la nevera on s'apunten els productes que falten per comprar: aliments, productes de neteja, higiene, etc.
 
-        Quan l'usuari obri l'aplicació hauria d'aparéixer una pantalla amb les diferents llistes de compra disponibles. En seleccionar una llista, s'haurien de mostrar els productes pendents de comprar i permetre:
+        Quan l'usuari obri l'aplicació hauria d'aparèixer una pantalla amb les diferents llistes de compra disponibles. En seleccionar una llista, s'haurien de mostrar els productes pendents de comprar i permetre:
 
         - Afegir productes
         - Esborrar productes
@@ -451,7 +451,7 @@ Es considera documentació **des dels requeriments inicials al manual d'usuari**
 
         - Quina part t'ha resultat més complicada
         - Per què és important planificar abans de programar
-        - Quins problemes podrien aparéixer si no es fa una bona fase d'anàlisi
+        - Quins problemes podrien aparèixer si no es fa una bona fase d'anàlisi
 
         La presentació del document és important. Es recomana incloure portada, índex i cuidar la formatació del text i les imatges.
 
@@ -461,7 +461,7 @@ Es considera documentació **des dels requeriments inicials al manual d'usuari**
     === "Rúbrica"
         | Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
         |---|---|---|---|---|---|
-        | Comprensió del problema plantejat | Interpreta perfectament el funcionament de l'aplicació i les seues necessitats. | Comprén correctament el problema amb alguna imprecisió menor. | La comprensió és parcial o incompleta. | Interpreta incorrectament gran part del problema. | No es comprén el problema plantejat. |
+        | Comprensió del problema plantejat | Interpreta perfectament el funcionament de l'aplicació i les seues necessitats. | Comprèn correctament el problema amb alguna imprecisió menor. | La comprensió és parcial o incompleta. | Interpreta incorrectament gran part del problema. | No es comprèn el problema plantejat. |
         | Definició dels requeriments | Defineix 5 o més requeriments clars, útils i ben redactats. | Defineix els requeriments correctament encara que millorables. | Alguns requeriments són poc clars o incomplets. | Els requeriments són incorrectes o inadequats. | No hi ha requeriments o són incoherents. |
         | Qualitat dels requeriments | Els requeriments són realistes, coherents i útils per al projecte. | La major part dels requeriments són adequats. | Alguns requeriments tenen poca utilitat o coherència. | Els requeriments són poc útils o contradictoris. | Els requeriments no tenen sentit. |
         | Disseny de l'algorisme | L'algorisme està molt ben estructurat, ordenat i és fàcil de seguir. | L'algorisme és correcte amb alguns aspectes millorables. | L'algorisme és parcialment correcte o poc clar. | L'algorisme és incorrecte o molt confús. | No hi ha algorisme o és incoherent. |
@@ -508,6 +508,7 @@ Un dels objectius declarats de Processing és actuar com a eina perquè artistes
 
 #### Com instal·lar Processing IDE
 Instal·lar Processing IDE és relativament senzill independentment de la plataforma o sistema operatiu en el que es vullga instal·lar. A continuació s'exposarà com fer-ho a Linux i a Windows.
+
 
 !!! danger "Tens el JDK instal·lat?"
     Assegura't que tens instal·lada la versió d'OpenJDK 17 abans d'instal·lar cap IDE per programar amb Java. Ho pots saber executant el comandament <pre style="background-color:#FFFFCC;white-space: pre; display: inline;">java -version</pre> al terminal.
@@ -735,7 +736,7 @@ El codi anterior és un generador de personatges RPG (Role-Playing Game) que si 
 #### Crear un projecte en Visual Studio Code
  Segueix els següents passos per crear un projecte a Visual Studio Code
 
-- Obre la paleta (Ctrl+Majús+P) i tria Java: Create Project.
+- Obre la paleta (Ctrl+Majus+P) i tria Java: Create Project.
 
 <center>
     <img src="../assets/Tema1/JavaCreateProject.png" />
@@ -820,7 +821,7 @@ Com ja haviem introduit abans, uns dels grans avantatges de Visual Studio Code �
     <img width="70%" src="../assets/Tema1/ProcessingVSCodeExtension.png" />
 </center>
 
-1. Ves a la pestanya Extensions **(Ctrl+Majús+X)**
+1. Ves a la pestanya Extensions **(Ctrl+Majus+X)**
 2. Busca l'extensió **Processing**
 3. Instal·la-la
 

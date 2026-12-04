@@ -396,7 +396,7 @@
 <div class="admonition success">
 <p class="admonition-title">Criteris d'avaluació associats</p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA4.1. S'ha reconegut la sintaxi, estructura i components típis d'una classe.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA4.1. S'ha reconegut la sintaxi, estructura i components típics d'una classe.</li>
 </ul>
 </div>
 <p>Una <strong>classe és la definició d’un objecte</strong>, és l’element que descriu els components d’un objecte de forma general. Diem que hem creat un objecte quan donem valors i utilitzem els components definits a la classe. Dit d'una altra forma, una classe és el model o plantilla que defineix com seran els objectes que en derivem. És a dir, estableix què saben (atributs) i què poden fer (mètodes). Els objectes són, doncs, instàncies concretes d’una classe.</p>
@@ -427,7 +427,7 @@
 <p>A l'esquema anterior hem definit una classe amb nom <strong>Cotxe</strong> que té dos <strong>atributs</strong>: color i velocitat; un <strong>constructor</strong>: Cotxe i tres <strong>mètodes</strong>: arrancar, accelerar i frenar.</p>
 <p>Però estudiem un exemple més concret. Per tal de veure com és el desenvolupament de classes en programació orientada a objectes, quina és la seua sintaxi, estructura i components típics, el que farem serà un xicotet projecte amb un <strong>sistema de partícules</strong> en forma de volcà com mostra la imatge:</p>
 <center>
-<img alt="Sistema de partícules" src="../assets/Tema6/Volcano1.gif" style="border:1px solid #EEE;" width="50%"/>
+<img alt="Sistema de partícules" src="../assets/Tema7/Volcano1.gif" style="border:1px solid #EEE;" width="50%"/>
 </center>
 <p>Un <strong>sistema de partícules</strong> és una tècnica de programació gràfica utilitzada per simular fenòmens formats per molts  elements petits i independents (anomenats partícules) que, en conjunt, generen un efecte visual complex.</p>
 <p>Cada <strong>partícula</strong> és un objecte amb propietats pròpies (posició, velocitat, color, vida, etc.) que determinen <strong>l'estat</strong> de l'objecte i regles de funcionament general (com es mou, com es dissipa, com canvia al llarg del temps) que determinen el <strong>comportament</strong> de la classe.</p>
@@ -615,17 +615,17 @@
 <p>Aquest codi és el que conté el punt d'entrada principal a l'aplicació és el que donarà nom al projecte, per tant tindrà el mateix nom que la carpeta que el conté. Crea el teu projecte de particules i guarda'l amb el nom <strong>SistemaParticules</strong>.</p>
 <p>Una vegada ja tenim el nostre projecte creat s'afegirien les classes necessàries. En el nostre cas tindrem una unica classe que es diu <strong>Particula</strong>. Aquesta acció resultarà en un nou fitxer dins del projecte que s'acaba de crear. Per tal de crear aquesta classe realitza les següents accions:</p>
 <center>
-<img src="../assets/Tema6/CrearClasse1.png" width="60%"/>
+<img src="../assets/Tema7/CrearClasse1.png" width="60%"/>
 </center>
 <p>Si es fa clic amb el ratolí el que es marca a la imatge anterior ens apareixeran les següents opcions: "Nova pestanya", "Reanomena", "Elimina", "Pestanya Anterior", "Pestanya següent" ... Hem d'escollir l'opció <strong>Nova Pestanya</strong> i al diàleg que apareixerà li posarem <strong>Particula.java</strong>, el nom de la classe que volem crear. El resultat final serà que el nostre editor del Processing IDE tindrà dues pestanyes: el main que hem anomenat SistemaParticules i la classe Particula.java. </p>
 <center>
-<img src="../assets/Tema6/CrearClasse2.png" width="60%"/>
+<img src="../assets/Tema7/CrearClasse2.png" width="60%"/>
 </center>
 <div class="admonition danger">
 <p class="admonition-title">Compte amb l'extensió de la classe Partícula</p>
 <p>Fixa't que el nom de la classe partícula té extensió java i no pde. Això és molt important.</p>
 <p>Veiem-ho amb més detall. Processing IDE usa un tipus de classe que fa ús dels PApplets (o Applets de Processing IDE) per poder dibuixar per exemple amb les funcions de dibuix que ens ofereix l'API de Processing IDE. Per tant té algunes limitacions.</p>
-<p>El problema que tenim és que si la nostra classe Particula és .pde no podrem treballar amb mètodes i atributs estàtics sense convertir tota la classe en estàtica cosa no que no seria viable. Però si l'opció que escollim finalment és guardar la nostra particual com a "Particula.java" ens trobarem en que ja no podem usar mètodes de dibuix de Processing IDE. </p>
+<p>El problema que tenim és que si la nostra classe Particula és .pde no podrem treballar amb mètodes i atributs estàtics sense convertir tota la classe en estàtica cosa no que no seria viable. Però si l'opció que escollim finalment és guardar la nostra partícula com a "Particula.java" ens trobarem en que ja no podem usar mètodes de dibuix de Processing IDE. </p>
 <p>Convertir la classe Particula.pde a Particula.java. Sí que podem posar atributs i mètodes estàtics però no poden fer ús de les funcionalitat de la llibreria de Processing IDE com les de dibuix, per tant el mètode mostrar ja no funcionaria.</p>
 <p>Pareix ser que hem arribat a un carreró sense eixida, però encara ens queda una última opció que és passar-li l'sketch (PApplet) a la classe partícula quan ho necessitem.</p>
 </div>
@@ -665,7 +665,7 @@
 <div class="tabbed-content">
 <div class="tabbed-block">
 <p>Crea un projecte amb Processing IDE com s'ha explicat en aquest apartat amb nom <strong>"SistemaParticules"</strong>. Aquest projecte ha de tindre dos fitxers: el principal o main de l'entorn de desenvolupament i un altre que contindrà la futura classe <strong>"Particula.java"</strong>  que havies dissenyat a l'activitat anterior. </p>
-<p>Per tal de no repetir el mateix resultat del volcà que farem com a exemple el resultat que obtindreu serà una pluja. Les particules en el vostre cas seran gotes de pluja que cauen des des totes les posicions de l'eix y superior en diferents direccions, velocitats i tamanys.</p>
+<p>Per tal de no repetir el mateix resultat del volcà que farem com a exemple el resultat que obtindreu serà una pluja. Les particules en el vostre cas seran gotes de pluja que cauen des des totes les posicions de l'eix y superior en diferents direccions, velocitats i grandàries.</p>
 </div>
 <div class="tabbed-block">
 <table>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td><strong>Definició inicial de la classe Particula</strong></td>
-<td>La classe està creada i reflecteix fidelment el disseny de l’activitat 601</td>
+<td>La classe està creada i reflecteix fidelment el disseny de l’activitat 701</td>
 <td>La classe està creada però amb petites incoherències</td>
 <td>Classe incompleta o poc coherent amb el disseny</td>
 <td>Classe incorrecta</td>
@@ -774,7 +774,7 @@
 <p>Els <strong>metodes</strong> són els procediments o funcions que <strong>condicionen el comportament</strong> dels objectes de la classe.</p>
 </div>
 <h3 id="atributs">Atributs</h3>
-<p>Els atributs en <strong>Programació Orientada a Objectes</strong> l'atribut d'una classe és (salvant les distàncies) en programació orientada a objectes com una variable en programació procedimental.  Per tant ja podem intuir que definir atributs a una classe en java és com declarar, en certa manera, una variable en programació estructurada clàssica. Recordeu que una varible en java es fa de la següent forma:</p>
+<p>Els atributs en <strong>Programació Orientada a Objectes</strong> l'atribut d'una classe és (salvant les distàncies) en programació orientada a objectes com una variable en programació procedimental.  Per tant ja podem intuir que definir atributs a una classe en java és com declarar, en certa manera, una variable en programació estructurada clàssica. Recordeu que una variable en java es fa de la següent forma:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
 <span class="normal"><a href="#__codelineno-3-2">2</a></span>
 <span class="normal"><a href="#__codelineno-3-3">3</a></span>
@@ -808,7 +808,7 @@
 <a id="__codelineno-4-6" name="__codelineno-4-6"></a><span class="w">        </span><span class="n">PVector</span><span class="w"> </span><span class="n">direccio</span><span class="p">;</span><span class="w">    </span><span class="c1">// Direcció en la que s'està movent la partícula (normalitzat)</span>
 <a id="__codelineno-4-7" name="__codelineno-4-7"></a><span class="w">        </span><span class="n">PVector</span><span class="w"> </span><span class="n">vel</span><span class="p">;</span><span class="w">         </span><span class="c1">// Vector de velocitat</span>
 <a id="__codelineno-4-8" name="__codelineno-4-8"></a><span class="w">        </span><span class="kt">float</span><span class="w">   </span><span class="n">velocitat</span><span class="p">;</span><span class="w">   </span><span class="c1">// Velocitat escalar (magnitud) de la partícula</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9"></a><span class="w">        </span><span class="kt">int</span><span class="w">     </span><span class="n">pinta</span><span class="p">;</span><span class="w">       </span><span class="c1">// Color amb que es pinta la partìcula (format ARGB 0xFFFFFFF)</span>
+<a id="__codelineno-4-9" name="__codelineno-4-9"></a><span class="w">        </span><span class="kt">int</span><span class="w">     </span><span class="n">pinta</span><span class="p">;</span><span class="w">       </span><span class="c1">// Color amb que es pinta la partícula (format ARGB 0xFFFFFFF)</span>
 <a id="__codelineno-4-10" name="__codelineno-4-10"></a><span class="w">        </span><span class="kt">int</span><span class="w">     </span><span class="n">grandaria</span><span class="p">;</span><span class="w">   </span><span class="c1">// Diametre de la partícula (al volcà seran cercles)</span>
 <a id="__codelineno-4-11" name="__codelineno-4-11"></a><span class="w">    </span><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
@@ -1108,10 +1108,10 @@
 <p class="admonition-title">Definició d'instanciar</p>
 <p>Mecanisme mitjançat el qual el programador (usuari d'una llibreria de classes) pot crear objectes d'una classe concreta usant algun dels seus constructors. </p>
 </div>
-<p>Instanciar un objecte d'una classe (aka: crear un objecte a partir d'una classe) és relativament simple i molt semblant a quan declaravem variables amb els tipus bàsics de java. Per exemple, si voliem declarar una variable 'contador' de tipus entera ho feiem així:</p>
+<p>Instanciar un objecte d'una classe (aka: crear un objecte a partir d'una classe) és relativament simple i molt semblant a quan declaravem variables amb els tipus bàsics de java. Per exemple, si voliem declarar una variable 'comptador' de tipus entera ho feiem així:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1">1</a></span>
-<span class="normal"><a href="#__codelineno-6-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">contador</span><span class="p">;</span>
-<a id="__codelineno-6-2" name="__codelineno-6-2"></a><span class="w">    </span><span class="n">contador</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="normal"><a href="#__codelineno-6-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1"></a><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">comptador</span><span class="p">;</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2"></a><span class="w">    </span><span class="n">comptador</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
 </code></pre></div></td></tr></table></div>
 <p>El procés per crear objectes a partir d'una classe (instanciar) és molt semblant però en lloc d'usar tipus bàsics utilitzem el nom de la classe. Mira l'exemple següent on declarem dos objectes p1 i p2 de la classe Particula i els instanciem amb els dos constructors a les línies següent:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1">1</a></span>
@@ -1138,7 +1138,7 @@
 <li><strong>p2</strong> objecte de la classe Particula.</li>
 </ul>
 <div class="admonition warning">
-<p class="admonition-title">Identficadors significatius</p>
+<p class="admonition-title">Identificadors significatius</p>
 <p>Recorda que és molt important que tries bé els identificadors dels elements que formen part dels teus projectes, ja que ajuden a poder seguir i llegir millor el codi desenvolupat.</p>
 </div>
 <details class="question">
@@ -1146,7 +1146,7 @@
 <div class="tabbed-set tabbed-alternate" data-tabs="5:3"><input checked="checked" id="__tabbed_5_1" name="__tabbed_5" type="radio"/><input id="__tabbed_5_2" name="__tabbed_5" type="radio"/><input id="__tabbed_5_3" name="__tabbed_5" type="radio"/><div class="tabbed-labels"><label for="__tabbed_5_1">Enunciat</label><label for="__tabbed_5_2">Rúbrica</label><label for="__tabbed_5_3">Solució</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<p>Al final al teu sistema de partícules de la pluja el que acabaràs instanciant són gotes de pluja. Crea almenys cinc gotes de pluja diferents entre elles utilitzant els constructors de la classe Particula. Encara que no es mostren de moment les parícules per pantalla, hauries d'aconseguir que foren diferents entre elles. Quan més automatizada tinques la diferència entre gotes millor.</p>
+<p>Al final al teu sistema de partícules de la pluja el que acabaràs instanciant són gotes de pluja. Crea almenys cinc gotes de pluja diferents entre elles utilitzant els constructors de la classe Particula. Encara que no es mostren de moment les partícules per pantalla, hauries d'aconseguir que foren diferents entre elles. Quan més automatitzada tingues la diferència entre gotes millor.</p>
 </div>
 <div class="tabbed-block">
 <table>
@@ -1294,7 +1294,7 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Definció del mètode diguesHola</strong></td>
+<td><strong>Definició del mètode diguesHola</strong></td>
 <td>Mètode ben definit, amb signatura correcta i clara</td>
 <td>Definició correcta amb algun detall menor</td>
 <td>Definició parcial</td>
@@ -1950,13 +1950,13 @@
 </details>
 <h3 id="get-i-sets">Get i Sets</h3>
 <p>Com ja hauràs pogut advertir ara els atributs al ser privats no són accessibles des de fora. Per això estan els <strong>gets</strong> i <strong>sets</strong>
-Avantatge fonamental l'assignació de valors als atributs està controlada pel programador i no per l'ususari evitant un munt de possibles problemes. </p>
-<p>Imagina que l'atribut velocitat de la nostra partícula del sistema (float) és pública, això permetria a qualsevol usuari del nostre sistema de partìcules fer algo així:</p>
+Avantatge fonamental l'assignació de valors als atributs està controlada pel programador i no per l'usuari evitant un munt de possibles problemes. </p>
+<p>Imagina que l'atribut velocitat de la nostra partícula del sistema (float) és pública, això permetria a qualsevol usuari del nostre sistema de partícules fer algo així:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-14-1">1</a></span>
 <span class="normal"><a href="#__codelineno-14-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1"></a><span class="w">    </span><span class="n">Particula</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Particula</span><span class="p">();</span>
 <a id="__codelineno-14-2" name="__codelineno-14-2"></a><span class="w">    </span><span class="n">p</span><span class="p">.</span><span class="na">vel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10</span><span class="n">f</span><span class="p">;</span>
 </code></pre></div></td></tr></table></div>
-<p>La qual cosa aparentment no estaria mal i funcionaria de forma correcta, però que passaria si l'ususari/programador del nostre sistema de partícules escrivira un codi com el següent:</p>
+<p>La qual cosa aparentment no estaria mal i funcionaria de forma correcta, però que passaria si l'usuari/programador del nostre sistema de partícules escrivira un codi com el següent:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-15-1">1</a></span>
 <span class="normal"><a href="#__codelineno-15-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1"></a><span class="w">    </span><span class="n">Particula</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Particula</span><span class="p">();</span>
 <a id="__codelineno-15-2" name="__codelineno-15-2"></a><span class="w">    </span><span class="n">p</span><span class="p">.</span><span class="na">vel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10000</span><span class="n">f</span><span class="p">;</span>
@@ -1993,8 +1993,8 @@ Avantatge fonamental l'assignació de valors als atributs està controlada pel p
 <a id="__codelineno-16-14" name="__codelineno-16-14"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-16-15" name="__codelineno-16-15"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<p>D'aquesta forma ens assegurem que tot ususari de la nostra particula del sistema de particules no podrà assignar mai una velocitat superior a 15 ni inferior a 0 a els elements del sistema.</p>
-<p>Els sets per contra, serveixen per tal que només aquells valors dels atributs que el programador desitje siguen accessibles des de fora de la classe.</p>
+<p>D'aquesta forma ens assegurem que tot usuari de la nostra particula del sistema de particules no podrà assignar mai una velocitat superior a 15 ni inferior a 0 a els elements del sistema.</p>
+<p>Els sets per contra, serveixen per tal que només aquells valors dels atributs que el programador desitge siguen accessibles des de fora de la classe.</p>
 <p>Un altre avantatge que ens donen els gets i sets és la possibilitat d'usar <strong>excepcions</strong> al codi de comprovació. Mira el codi següent:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-17-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-17-2"> 2</a></span>
@@ -2127,7 +2127,7 @@ Avantatge fonamental l'assignació de valors als atributs està controlada pel p
 </div>
 <p>En el desenvolupament d’aplicacions orientades a objectes hi ha situacions en què determinades dades o comportaments no pertanyen a cap objecte concret, sinó que són comuns a tot el sistema. En aquests casos, Java permet definir atributs i mètodes estàtics, associats a la classe i no a les seues instàncies. Veurem tres exemples d'ús d'atributs i mètodes estàtics: un comptador global, un mètode factory i una classe estàtica.</p>
 <h3 id="comptador-global-de-particules">Comptador global de partícules</h3>
-<p>Un ús molt comú que se li sol donar als atributs estàtics són els <strong>comptadors globals</strong> o les <strong>Factory o granges</strong>. Si per exemple al nostre sistema de partícules vullgurem portar un comptador amb totes les partícules que ha expulsat el volcà, podriem usar un atribut estàtic. Esta vegada sí a la mateixa classe partícula. I hauriem de modificar els constructors per tal que incrementen aquesta mena de variable estàtica global cada vegada que es crea una partícula.</p>
+<p>Un ús molt comú que se li sol donar als atributs estàtics són els <strong>comptadors globals</strong> o les <strong>Factory o granges</strong>. Si per exemple al nostre sistema de partícules volguerem portar un comptador amb totes les partícules que ha expulsat el volcà, podriem usar un atribut estàtic. Esta vegada sí a la mateixa classe partícula. I hauriem de modificar els constructors per tal que incrementen aquesta mena de variable estàtica global cada vegada que es crea una partícula.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-18-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-18-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-18-3"> 3</a></span>
@@ -2305,7 +2305,7 @@ Fins ara, la creació d’una partícula podria fer-se així:</p>
 <p>En el projecte del tema 6 hem desenvolupat un sistema de partícules que simula un volcà.</p>
 <p>A partir d’aquest exemple, cada alumne haurà de desenvolupar un sistema de partícules propi que simule la pluja, reutilitzant la classe Particula i els coneixements sobre mètodes i atributs estàtics.</p>
 <p>Per a facilitar la creació de partícules i centralitzar la seua configuració, utilitzarem el patró de disseny Factory Method.</p>
-<p>Utlitza aquest mètode des de l'aplicació principal.</p>
+<p>Utilitza aquest mètode des de l'aplicació principal.</p>
 </div>
 <div class="tabbed-block">
 <table>
@@ -2470,7 +2470,7 @@ Fins ara, la creació d’una partícula podria fer-se així:</p>
 <a id="__codelineno-25-6" name="__codelineno-25-6"></a><span class="w">    </span><span class="n">posicio</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="n">vel</span><span class="p">);</span>
 <a id="__codelineno-25-7" name="__codelineno-25-7"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<p>Com es pot obaservar si compareu el mètode actualitzar modificat amb el mètode anterior, ara és molt més simple i fàcil de llegir a primera vista. En aquest cas la classe estàtica ens serveix per ocultar <strong>(Principi d'ocultació - POO)</strong> el funcionament intern de diversos càlculs físics que no necessàriament tenen a veure amb la classe Partícula. És a dir, a l'usuari de les classes els importa com fan els mètodes sino què fan els mètodes.</p>
+<p>Com es pot observar si compareu el mètode actualitzar modificat amb el mètode anterior, ara és molt més simple i fàcil de llegir a primera vista. En aquest cas la classe estàtica ens serveix per ocultar <strong>(Principi d'ocultació - POO)</strong> el funcionament intern de diversos càlculs físics que no necessàriament tenen a veure amb la classe Partícula. És a dir, a l'usuari de les classes els importa com fan els mètodes sino què fan els mètodes.</p>
 <details class="question">
 <summary>Activitat 713. Adapta la classe Fisica2D</summary>
 <div class="tabbed-set tabbed-alternate" data-tabs="13:3"><input checked="checked" id="__tabbed_13_1" name="__tabbed_13" type="radio"/><input id="__tabbed_13_2" name="__tabbed_13" type="radio"/><input id="__tabbed_13_3" name="__tabbed_13" type="radio"/><div class="tabbed-labels"><label for="__tabbed_13_1">Enunciat</label><label for="__tabbed_13_2">Rúbrica</label><label for="__tabbed_13_3">Solució</label></div>
@@ -2483,7 +2483,7 @@ Fins ara, la creació d’una partícula podria fer-se així:</p>
 <li>Afegeix nous atributs i/o mètodes estàtics que permeten representar adequadament el comportament físic de la pluja.</li>
 <li>Utilitza els nous mètodes estàtics de Fisica2D dins de la teua classe ParticulaPluja (o equivalent).</li>
 </ol>
-<p><strong>Requsits mínmis</strong></p>
+<p><strong>Requisits mínims</strong></p>
 <ul>
 <li>Un atribut estàtic que represente la gravetat adequada per a la pluja</li>
 <li>Un mètode estàtic que retorne la força de la gravetat aplicada a una partícula de pluja.</li>
@@ -2587,7 +2587,7 @@ En programació orientada a objectes, una classe heretada és una classe que reu
 - Els mateixos atributs
 - Els mateixos mètodes</p>
 <p>En lloc de repetir codi, podem crear una classe base i una classe heretada que reutilitze aquest comportament</p>
-<p>Des d'un punt de vista general, una classe B que herete d'una classe A en java es definiria usant la paraula reservada de java <strong>extends</strong> de la segÜeng manera:</p>
+<p>Des d'un punt de vista general, una classe B que herete d'una classe A en java es definiria usant la paraula reservada de java <strong>extends</strong> de la següent manera:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-26-1">1</a></span>
 <span class="normal"><a href="#__codelineno-26-2">2</a></span>
 <span class="normal"><a href="#__codelineno-26-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">B</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="p">{</span>
@@ -2602,7 +2602,7 @@ En programació orientada a objectes, una classe heretada és una classe que reu
 - Es mouen                 (comportament)
 - Es dibuixen per pantalla (comportament)</p>
 <p>Per això hem creat una classe general anomenada <strong>Partícula</strong>, que conté els atributs i mètodes (comportament) comuns a totes les partícules.  A partir d'aquesta classe, podem crear partícules més específiques, com ara partícules de lava, gotes de pluja, paperets de confeti, etc.</p>
-<p>Com que el nostre projecte de sistema de partícules intenta simular les partícules de lava expulsades per un volcà, a partir de la classe Partícula que ja tenim creada i que contenirà els atributs i comportaments comuns a totes les particules, crearem una particula de lava que herete de la partícula general i una altra partícula fum que també herete de la classe partícula però que tinga un comportament i aparença diferent.</p>
+<p>Com que el nostre projecte de sistema de partícules intenta simular les partícules de lava expulsades per un volcà, a partir de la classe Partícula que ja tenim creada i que contindrà els atributs i comportaments comuns a totes les particules, crearem una particula de lava que herete de la partícula general i una altra partícula fum que també herete de la classe partícula però que tinga un comportament i aparença diferent.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-27-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-27-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-27-3"> 3</a></span>
@@ -2656,7 +2656,7 @@ En programació orientada a objectes, una classe heretada és una classe que reu
 <a id="__codelineno-28-9" name="__codelineno-28-9"></a><span class="n">p1</span><span class="p">.</span><span class="na">mostrar</span><span class="p">(</span><span class="k">this</span><span class="p">);</span>
 <a id="__codelineno-28-10" name="__codelineno-28-10"></a><span class="n">p2</span><span class="p">.</span><span class="na">mostrar</span><span class="w"> </span><span class="p">(</span><span class="k">this</span><span class="p">);</span>
 </code></pre></div></td></tr></table></div>
-<p>Tot i que les classes <strong>Lava</strong> i <strong>Fum</strong> són classes diferents a <strong>Particula</strong>, es pot utlitzar com aquesta dins del sistema, això és possible perquè:</p>
+<p>Tot i que les classes <strong>Lava</strong> i <strong>Fum</strong> són classes diferents a <strong>Particula</strong>, es pot utilitzar com aquesta dins del sistema, això és possible perquè:</p>
 <ul>
 <li>Una instància de Lava o de Fum són també una instància de Partícula</li>
 <li>Pot utilitzar tots els mètodes definits a la classe base.</li>
@@ -2678,11 +2678,11 @@ En programació orientada a objectes, una classe heretada és una classe que reu
 <p>A partir de la classe Particula, crea dues classes que hereten de particula <strong>Gota</strong> i <strong>Granís</strong> que representen una gota de pluja i un granís de gel respectivament. Les noves classes hauran de:</p>
 <ul>
 <li>Heretar de partícula.</li>
-<li>Inicialitzar la posició i la velocitat inicials cap avall (les gotes i el granisol cauen).</li>
+<li>Inicialitzar la posició i la velocitat inicials cap avall (les gotes i el granissol cauen).</li>
 <li>Assignar un color adequat per a una gota de pluja i per al granís.</li>
 <li>Utilitzar els mètodes heretats sense modificar-los.</li>
 </ul>
-<p>No està permés:</p>
+<p>No està permès:</p>
 <ul>
 <li>Sobreescriure mètodes.</li>
 <li>Utilitzar super</li>
@@ -2793,18 +2793,18 @@ En programació orientada a objectes, una classe heretada és una classe que reu
 <ul>
 <li>No conté atributs</li>
 <li>No implementa mètodes</li>
-<li>Nomes defineix mètodes que una classe haurà d'implementar</li>
+<li>Només defineix mètodes que una classe haurà d'implementar</li>
 </ul>
 <div class="admonition info">
 <p class="admonition-title">És una manera de dir</p>
-<p>Qualsevol classe que implemente aquesta interfície promet que tindrà aquestos mètodes.</p>
+<p>Qualsevol classe que implemente aquesta interfície promet que tindrà aquests mètodes.</p>
 </div>
 <h3 id="per-a-que-serveixen-les-interficies">Per a què serveixen les interfícies</h3>
 <p>Les interfícies permeten:</p>
 <ul>
 <li>Definir comportaments comuns.</li>
 <li>Agrupar classes diferents sota una mateixa funcionalitat.</li>
-<li>Treballar amb ojbectes sense coneixer la seua classe concreta.</li>
+<li>Treballar amb objectes sense coneixer la seua classe concreta.</li>
 </ul>
 <p>En aquest tema, les utilitzarem <strong>com a contracte de comportament</strong>, no com a eina avançada de disseny.</p>
 <h3 id="interficies-en-el-sistema-de-particules">Interfícies en el sistema de partícules</h3>
@@ -2821,7 +2821,7 @@ En programació orientada a objectes, una classe heretada és una classe que reu
 <li>Qualsevol altre tipus de partícula</li>
 </ul>
 <p>Podem representar aquest comportament mitjançant una interfície.</p>
-<h3 id="defniicio-de-la-interficie-actualitzable">Defniició de la interfície Actualitzable</h3>
+<h3 id="definicio-de-la-interficie-actualitzable">Definició de la interfície Actualitzable</h3>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-29-1">1</a></span>
 <span class="normal"><a href="#__codelineno-29-2">2</a></span>
 <span class="normal"><a href="#__codelineno-29-3">3</a></span>
@@ -2830,14 +2830,14 @@ En programació orientada a objectes, una classe heretada és una classe que reu
 <a id="__codelineno-29-3" name="__codelineno-29-3"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">mostrar</span><span class="p">(</span><span class="n">PApplet</span><span class="w"> </span><span class="n">app</span><span class="p">);</span>
 <a id="__codelineno-29-4" name="__codelineno-29-4"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<p>Aquesta intefície indica que qualsevol classe que la implemente:</p>
+<p>Aquesta interfície indica que qualsevol classe que la implemente:</p>
 <ul>
 <li>Ha de tindre un mètode actualitzar()</li>
 <li>Ha de tindre un mètode mostrar(PApplet app)</li>
 </ul>
 <p>No diu com s'ha d'implementar.</p>
 <h3 id="implementacio-de-la-interficie-de-la-classe-particula">Implementació de la interfície de la classe Partícula</h3>
-<p>La classeheretada Partícula ja disposa d'aquestos mètodes, per tant po implementar la interfície:</p>
+<p>La classe heretada Partícula ja disposa d'aquests mètodes, per tant po implementar la interfície:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-30-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-30-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-30-3"> 3</a></span>
@@ -2896,7 +2896,7 @@ En programació orientada a objectes, una classe heretada és una classe que reu
 <li>Comprova que les classes heretades (<code>Lava</code>, <code>Gota</code>) continuen funcionant correctament.</li>
 <li>Crea una col·lecció d’objectes <code>Actualitzable</code> i utilitza-la per actualitzar i dibuixar el sistema de partícules.</li>
 </ul>
-<p><strong>No està permés:</strong></p>
+<p><strong>No està permès:</strong></p>
 <ul>
 <li>Afegir mètodes nous a la interfície.</li>
 <li>Modificar el comportament de les classes heretades.</li>
@@ -3178,7 +3178,7 @@ El nostre projecte ja conté diverses classes amb responsabilitats clares:</p>
 <li><strong>Lava:</strong> tipus concret de partícula.</li>
 <li><strong>Gota:</strong> tipus concret de partícula.</li>
 <li><strong>Fisica2D:</strong> càlculs físics.</li>
-<li><strong>Actualizable:</strong> comportament comú.</li>
+<li><strong>Actualitzable:</strong> comportament comú.</li>
 </ul>
 <p><strong>Organització del projecte</strong></p>
 <p>A continuació pots observar un exemple d'organització d'un projecte amb una llibreria de classes.</p>
@@ -3196,7 +3196,7 @@ El nostre projecte ja conté diverses classes amb responsabilitats clares:</p>
 		C --&gt; E[☕ Gota.java]
         C --&gt; H[☕ Fum.java]
 		A --&gt; F[☕ Fisica2D.java]     
-        A --&gt; G[🔌 Actualitzablle.java]
+        A --&gt; G[🔌 Actualitzable.java]
 </div>
 </center>
 <div class="admonition tip">

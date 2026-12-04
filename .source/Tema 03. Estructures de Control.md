@@ -117,7 +117,7 @@ void setup () {
     }
 ```
 
-Per finalitzar veure'm també un exemple de l'ús de les funcios de Processing IDE beginShape, endShape i vertex. Quan alguna de les figures que volem dibuixar no són una figura bàsica (cercle, triangle, rectangle, etc..) sino una figura lliure podem utilitzar les funcions abans esmentades. Però veja'm un exemple:
+Per finalitzar veure'm també un exemple de l'ús de les funcions de Processing IDE beginShape, endShape i vertex. Quan alguna de les figures que volem dibuixar no són una figura bàsica (cercle, triangle, rectangle, etc..) sino una figura lliure podem utilitzar les funcions abans esmentades. Però veja'm un exemple:
 
 
 ```java linenums="1"
@@ -147,7 +147,7 @@ void draw() {
 
 ??? question "Activitat 301. Dibuixa amb Processing IDE"
     === "Enunciat"
-        Si copies el següent codi a un esbós de Processing IDE i l'executes, veuràs que es mostra una pantalla de 320 píxels per 320 píxels amb fons blanc i després un punt, una línia, una elipse i un quadrat.
+        Si copies el següent codi a un esbós de Processing IDE i l'executes, veuràs que es mostra una pantalla de 320 píxels per 320 píxels amb fons blanc i després un punt, una línia, una el·lipse i un quadrat.
 
         ```java linenums="1"
         void setup () {
@@ -211,7 +211,7 @@ Ara que ja has vist algunes de les funcions que ens ofereix l'**API de Processin
 
             - Mínim 5 primitives diferents
             - Almenys 3 colors
-            - Composició recgnoscible
+            - Composició recognoscible
 
     === "Rúbrica"
         | Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
@@ -222,7 +222,7 @@ Ara que ja has vist algunes de les funcions que ens ofereix l'**API de Processin
         | Identificadors i convenció de noms  | Si hi ha variables (ex. coordenades, grandàries), utilitza camelCase; capçalera o constants en majúscules si cal, i segueix les convencions vistos a classe.  | Alguns identificadors no segueixen completament les convencions, però és coherent en general.  | Identificadors poc significatius o amb errors d’estil consistent.  | Identificadors confusos o incorrectes, sense atenció al estil.  | Apartat no realitzat  |
         | Comentaris i documentació  | Inclou un comentari de documentació al principi (/** … */) que explica el que dibuixa, a més d’explicacions dins del codi per parts clau.  | Comentari inicial + alguns comentaris interns, però no explica tot.  | Pocs comentaris, just el necessari per entendre alguna part.  | Sense comentaris o molt escassos, codi difícil d’entendre sense llegir tot.  | Apartat no realitzat  |
         | Funcionalitat i correcció  | El codi es compila, s’executa i el dibuix es veu correctament segons el que l’alumne ha definit. No hi ha errors visibles ni parts que no es mostren.  | S'executa i es veu la majoria del dibuix, pot haver-hi petites imprecisions.  | S'executa però hi ha errors gràfics, primitives que no es veuen o parts mal posicionades.  | No es dibuixa correctament, errors de compilació o execució.  | Apartat no realitzat  |
-        | Respecte de l’estructura seqüencial (no ús d’if, for, while, switch...)  | Tot el codi és 100% seqüencial, sense cap estructura alternativa o iterativa.  | Apareix algun if o estructura semblant però no afecta el dibuix principal.  | Ús parcial d’estructures que no pertoquen.  | El dibuix depén d’estructures de selecció o repetitives → trenca l’objectiu de l’activitat.  | Apartat no realitzat  |
+        | Respecte de l’estructura seqüencial (no ús d’if, for, while, switch...)  | Tot el codi és 100% seqüencial, sense cap estructura alternativa o iterativa.  | Apareix algun if o estructura semblant però no afecta el dibuix principal.  | Ús parcial d’estructures que no pertoquen.  | El dibuix depen d’estructures de selecció o repetitives → trenca l’objectiu de l’activitat.  | Apartat no realitzat  |
 
     === "Solució"
         {% if mostrar_solucions_tema3 %}
@@ -831,7 +831,7 @@ Un altre exemple més clar que diu el nom del mes a partir d'un número entre 1 
         | Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
         |---|---|---|---|---|---|
         | Compliment de l’enunciat | Molt bé, fet tot el que demana l'enunciat. | Compleix tot el que es demana però falta algun detall menor o hagués pogut estar fet de forma més eficient. | Ha fet part de l'activitat però no tota. | L’activitat no compleix els objectius mínims. | No compleix per a res l'enunciat proposat. |
-        | Ús de l'estructura switch | Les dues estructures switch són correctes | S'usen estructures switch amb lleugers errors | Alguna estructura switch no és correcta o té errades de cos. | Error greu o falta alguna estructura switch | No has afegit l'estructura switch adicional. |
+        | Ús de l'estructura switch | Les dues estructures switch són correctes | S'usen estructures switch amb lleugers errors | Alguna estructura switch no és correcta o té errades de cos. | Error greu o falta alguna estructura switch | No has afegit l'estructura switch addicional. |
         | Claredat del missatge mostrat amb la funció text | Els missatges són clars, coherents, ben escrits i representen bé cada cas possible. | Missatges correctes però millorables. | Missatges poc clars o que no concorden amb les condicions o esteticament millorable. | No mostra cap informació o la mostra pel terminal. | No mostra cap informació a cap lloc. Ni pel terminal. |
         | Comentaris de documentació + comentaris al codi | Té comentari de documentació al principi, comentaris útils als mètodes i comentaris explicatius dins del codi. | Comentaris correctes però incomplets. | Molt pocs comentaris o poc útils. | Els comentaris són molt pobres. | No has posat cap comentari de documentació. |
         | Estil i qualitat del codi (identació, camelCase, salts de línia) | Identació impecable, identificadors correctes, codi ordenat i simple. | Algunes errades menors però el codi és llegible. | Codi desordenat o amb errors d’estil visibles. | Codi mal organitzat, difícil de llegir o desalineat. | No segueixes cap de les convencions ni res acordat a classe. |
@@ -1411,7 +1411,7 @@ Conclusió
         |---|---|---|---|---|---|
         | Compliment de l’enunciat | Molt bé, el resultat final és com diu l'enunciat. | Compleix tot el que es demana però falta algun detall menor o hagués pogut estar fet de forma més eficient. | Ha fet part de l'activitat però no tota. | L’activitat no compleix els objectius mínims. | No compleix per a res l'enunciat proposat. |
         | Ús correcte dels bucles imbricats | Ús correcte de dos bucles for per generar la graella, amb index clars i coherents. | Has usat bé dels bucles imbricats amb alguna errada menor. | Els bucles existeixen però la graella no és clara o està mal construïda. | Ús incorrecte o confús dels bucles. | No utilitza bucles imbricats. |
-        | Ús de continue per ometre cercles | Utilitzes continue de forma clarar i correcta per ometre els cercles quan (x+y) és múltiple de 5 | Utilitzes continue, però la condició és correcta només parcialment o poc clara. | Omets cercles, però sense fer servir continue. | Ús incorrecte o confús del continue | No utlitzes continue. |
+        | Ús de continue per ometre cercles | Utilitzes continue de forma clara i correcta per ometre els cercles quan (x+y) és múltiple de 5 | Utilitzes continue, però la condició és correcta només parcialment o poc clara. | Omets cercles, però sense fer servir continue. | Ús incorrecte o confús del continue | No utilitzes continue. |
         | Ús del break per aturar el dibuix. | Utilitzes break correctament per aturar completament el dibuix quan s’arriba a la posició (7,7) (controlant adequadament bucles imbricats). | Utilitzes break, però l’aturada no és total o la lògica és poc clara. | Intentes aturar el dibuix amb altres mecanismes (flags, condicions), però no amb break. | ús incorrecte o confús del break | No utilitzes break |
         | Estil i qualitat del codi | Identació impecable, identificadors correctes, codi ordenat i simple. | Algunes errades menors però el codi és llegible. Algun salt de línia extra o espais innecessaris. | Codi desordenat o amb errors d’estil visibles i considerablement millorable. | Codi mal organitzat, difícil de llegir o desalineat. | No segueixes cap de les convencions ni res acordat a classe. |
         | Documentació i comentaris | Capçalera completa (autor, versió, data) i comentaris clars que expliquen la lògica sense redundàncies. | Comentaris suficients però amb excés o alguna imprecisió. | Comentaris escassos o poc útils. | Comentaris incorrectes o confusos. | Sense comentaris. |
@@ -1594,7 +1594,7 @@ Java permet la creació d’excepcions noves que deriven de la classe base Excep
         |---|---|---|---|---|---|
         | Compliment de l’enunciat  | Molt bé, el resultat final és com diu l'enunciat.  |  Compleix tot el que es demana però falta algun detall menor o hagués pogut estar fet de forma més eficient. | Ha fet part de l'activitat però no tota. | L’activitat no compleix els objectius mínims.  | No compleix per a res l'enunciat proposat.  |
         | Ús del mecanisme d'excepcions | Ús correcte i justificat de les excepcions sense errors lògics | Has usat bé les excepcions amb alguna errada menor. | L'ús de les excepcions té errades i no ho entens del tot. | Ús de les excepcions forçades o innecessàries. | No has usat excepcions. |
-        | Resultat final mostrat i millores | Perfecte has fet el que es demanava i li has afegit més valor estètic | Has millorat encara que siga poc el resultat inicial plantejat a l'enunciat. | El resultat és correcte però molt bàsic, sense cap millora ni cura estètica. | No acompleix els objectius míinims. | No mostra res o el que mostra no té res a veure. |
+        | Resultat final mostrat i millores | Perfecte has fet el que es demanava i li has afegit més valor estètic | Has millorat encara que siga poc el resultat inicial plantejat a l'enunciat. | El resultat és correcte però molt bàsic, sense cap millora ni cura estètica. | No acompleix els objectius mínims. | No mostra res o el que mostra no té res a veure. |
         | Comentaris | Té comentari de documentació al principi, comentaris útils als mètodes i comentaris explicatius dins del codi. | Comentaris correctes però incomplets. Falten comentaris de documentació. | Pocs comentaris o poc utils. | Els comentaris són molt pobres. | No hi ha cap tipus de comentari. |
         | Estil i qualitat del codi | Identació impecable, identificadors correctes, codi ordenat i simple. | Algunes errades menors però el codi és llegible. Algun salt de línia extra o espais innecessaris. | Codi desordenat o amb errors d’estil visibles i considerablement millorable. | Codi mal organitzat, difícil de llegir o desalineat. | No segueixes cap de les convencions ni res acordat a classe. |
         | Simplicitat del codi i semàntica | Codi ben reduït, directe i adequat a l’activitat. Cada instrucció està al lloc (semàntic) que li pertoca. | Algunes línies de codi innecessàries. | Massa codi per a una tasca simple o codi fora del lloc que es suposa ha d'estar. | Codi sobrecarregat, artificiós o confús. | Totalment ineficient. |
@@ -1645,7 +1645,7 @@ Una vegada hages provat el depurador de Processing IDE i tingues més o menys cl
     === "Enunciat"
         L'objectiu d'aquesta activitat és que utilitzeu el depurador (**debugger**) de Processing IDE.
         
-        Copia el següent codi a un projecte nou de Processing IDE i segueix les isntruccions.
+        Copia el següent codi a un projecte nou de Processing IDE i segueix les instruccions.
 
         ```java linenums="1"
             int a = 5;

@@ -346,7 +346,7 @@ Aquestes paraules reservades no poden utilitzar-se per cap altra cosa més, per 
         | Ítem d'avaluació | 4 - Excel·lent | 3 - Correcte | 2 - Parcial | 1 - Incorrecte | 0 - Inexistent o incoherent |
         |---|---|---|---|---|---|
         | Ha localitzat tots els identificadors que són paraules reservades | Els ha localitzat tots sense deixar-se'n cap | Els ha localitzat tots però també n'ha posat d'altres que no eren. | No els ha localitzat tots. | Ha localitzat pocs i no té clar el concepte. | Apartat no realitzat |
-        | Dels que no són paraules reservades, ha localitzat tots els identificdors de l'usuari | Els ha localitzat tots sense deixar-se'n cap | Els ha localitzat tots però també n'ha posat d'altres que no eren. | No els ha localitzat tots. | Ha localitzant pocs i no té clar el concepte. | Apartat no realitzat |
+        | Dels que no són paraules reservades, ha localitzat tots els identificadors de l'usuari | Els ha localitzat tots sense deixar-se'n cap | Els ha localitzat tots però també n'ha posat d'altres que no eren. | No els ha localitzat tots. | Ha localitzant pocs i no té clar el concepte. | Apartat no realitzat |
         | Ha localitzat tots els identificadors de l'API de Processing IDE | Els ha localitzat tots sense deixar-se'n cap | Els ha localitzat tots però també n'ha posat d'altres que no eren. | No els ha localitzat tots. | Ha localitzant pocs i no té clar el concepte. | Apartat no realitzat |
         | Ha raonat que és el que pensa que volen indicar | Ha posat raonament per a tots els identificadors | Ha posat raonament només per a una secció d'identificadors | Ha posat poc  | No ha posat res | Apartat no realitzat |
         | Ha localitzat els literals | Ha localitzat tots els literals | Ha localitzat tots els literals però també ha posat alguns que no eren. | Ha localitzat pocs literals | No ha tingut en compte els literals. | Apartat no realitzat |
@@ -371,7 +371,7 @@ Aquestes paraules reservades no poden utilitzar-se per cap altra cosa més, per 
         | posY            | Variable                    | Posició vertical       |
         | random          | Funció de Processing        | Generar aleatoris      |
         | dibuixaBoleta   | Funció creada per l'usuari  | Dibuixar una boleta    |
-        | delay           | Funció de Processing        | Retrassa l'execució    |
+        | delay           | Funció de Processing        | Retarda l'execució    |
         | x               | Paràmetre                   | Coordenada X           |
         | y               | Paràmetre                   | Coordenada Y           |
         | radi            | Paràmetre                   | Grandària boleta       |
@@ -812,7 +812,7 @@ Per defecte Java inicialitzaria aquestes dues variables a zero, és a dir, dins 
         {% endif %}
 
 ### Entrada i eixida bàsica
-Abans de passar al següent apartat i encara que no siga part d'aquest tema la entrada eixida, sí que considere necessari que en aquest punt sapigau mínim mostrar per terminal alguns missatges que seran molt útils per a poder comprendre millor el que esta passant en el codi que estem començant a escriure.
+Abans de passar al següent apartat i encara que no siga part d'aquest tema la entrada eixida, sí que considere necessari que en aquest punt sapieu mínim mostrar per terminal alguns missatges que seran molt útils per a poder comprendre millor el que esta passant en el codi que estem començant a escriure.
 
 ```java linenums="1"
 // Per escriure per terminal usem la següent instrucció:
@@ -1004,7 +1004,7 @@ Els operador aritmètics en Java serveixen per realitzar operacions bàsiques al
         ```
         
         (% else %)
-        Ecnara no disponible
+        Encara no disponible
         {% endif %}
 
 A l'exemple anterior has pogut observar com s'escriuen en java algunes expressions aritmètiques. A l'activitat següent hauràs d'escriure tu aquestes expressions o operacions aritmètiques en un programa de Processing IDE.
@@ -1174,15 +1174,15 @@ La diferència essencial entre el **postincrement** i el **preincrement** és qu
 
     === "Solució"
     {% if mostrar_solucions_tema2 %}
-        Al codi anterior el que està passant és el següent: s'inicialitzen 6 variables de tipus enter a, b, c, d, e, f i una variable booleana condition amb valor incial true. 
+        Al codi anterior el que està passant és el següent: s'inicialitzen 6 variables de tipus enter a, b, c, d, e, f i una variable booleana condition amb valor inicial true. 
         
         A les dues primeres instruccions després de les declaracions de variables, ll ++a és un preincrement per tant primer s'incrementa la variable a i després s'assigna a c i mostra per pantalla:  Valor de c (++a) = 21.
 
-        En canvi a la instrucció següent que s'usa el postincrement i això provoca que l'assignació es produeixca abans que l'increment de b i es mostra per pantalla: Valor de c (b++) = 10.
+        En canvi a la instrucció següent que s'usa el postincrement i això provoca que l'assignació es produisca abans que l'increment de b i es mostra per pantalla: Valor de c (b++) = 10.
 
-        Al tercer parell d'sintruccions passa una cosa semblant al primer parell però amb un predecrement (restant en lloc de sumant) i mostra per pantalla:  Valor de c (--d) = 19 perquè l'assignació es produeix després del decrement.
+        Al tercer parell d'instruccions passa una cosa semblant al primer parell però amb un predecrement (restant en lloc de sumant) i mostra per pantalla:  Valor de c (--d) = 19 perquè l'assignació es produeix després del decrement.
 
-        Finalment amb l'últim postdecrement passa el mateix que amb el postincrement, primer es realitza l'operació aritmètica i després l'assingació: Valor de c (e--) = 40
+        Finalment amb l'últim postdecrement passa el mateix que amb el postincrement, primer es realitza l'operació aritmètica i després l'assignació: Valor de c (e--) = 40
 
         Per últim: Valor de !condition = false, ja que el contrari de true és false.
 
@@ -1558,7 +1558,7 @@ La eixida de l'execució d'aquest codi seria:
         
     === "Solució"
         {% if mostrar_solucions_tema2 %}
-        Al primer intent d'executar el programa, dona dos errors a la línia int enter = valor; i també a la instrucció short petit = gran. Aquest error és el següent: Type mismatch, "double" does not mathc with "int" i també a la línia short petit = gran. Això és perquè aquesta conversió no es pot fer de forma implicita i s'ha de fer explicitament.
+        Al primer intent d'executar el programa, dona dos errors a la línia int enter = valor; i també a la instrucció short petit = gran. Aquest error és el següent: Type mismatch, "double" does not match with "int" i també a la línia short petit = gran. Això és perquè aquesta conversió no es pot fer de forma implicita i s'ha de fer explicitament.
 
         Conversions de l'activitat
 
@@ -1567,7 +1567,7 @@ La eixida de l'execució d'aquest codi seria:
         - int  ascii = c;  // Implicita de char a int
         - int enter = valor; // Esta era una de les erronies s'havia de fer explicita
         - short petit = gran; // També era erronia i s'havia de fer explicita
-        - double mesGran = decimal; // Implicita de float a dobule
+        - double mesGran = decimal; // Implicita de float a double
         - 
         {$ else %}
         No disponible
@@ -1658,7 +1658,7 @@ linia final */
         | Comentari de documentació per cada mètode | Cada mètode té un comentari /** … */ que explica què fa, els paràmetres i el que retorna (si escau). | La majoria de mètodes tenen comentari però falta algun paràmetre o retorn. | Alguns mètodes tenen comentari, però molts no o són molt bàsics. | No hi ha comentaris de mètodes o són incorrectes. | Apartat no realitzat |
         | Comentaris de línia (simples i múltiples) ben col·locats | S’usen comentaris // i /* … */ en els punts adequats per explicar línies complexes, decisions de codi o aclariments. | Es fan servir però en menys punts o sense explicar tot el necessari. | Es fan servir pocs comentaris de línia o són superficials. | No hi ha comentaris de línia o són inapropiats. | Apartat no realitzat |
         | Nomenclatura del fitxer i format de lliurament | Fitxer guardat com a “CognomNomAct218.pde” (o el nom indicat) i lliurat en format .pde. | Nom correcte però lleugera variació en format; encara .pde. | Nom incorrecte però format .pde correcte. | Format incorrecte (ex.: .pdf) o nom molt incorrecte. | Apartat no realitzat |
-        | Presentació i llegibilitat del codi | Codi ben indentat, paci de línia net, espais adequats, comentaris ben ubicats i llegibles. | Codi llegible però amb petits desordre d’indentació o espais. | Codi llegible però bastant desordenat. | Codi difícil de llegir, sense indentació ni estructura clara. | Apartat no realitzat |
+        | Presentació i llegibilitat del codi | Codi ben indentat, espais adequats, comentaris ben ubicats i llegibles. | Codi llegible però amb petits desordre d’indentació o espais. | Codi llegible però bastant desordenat. | Codi difícil de llegir, sense indentació ni estructura clara. | Apartat no realitzat |
 
     === "Solució"
         {% if mostrar_solucions_tema2 %}

@@ -277,7 +277,7 @@ Al nostre cas la nostra classe inicial en Java podria ser la següent:
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act602.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act702.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -360,7 +360,7 @@ Una vegada decidits els tipus de dades que s'associaran a les propietats de la n
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act603.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act703.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -455,7 +455,7 @@ A la nostra classe **Particula** el constructor quedaria de la següent manera:
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act604.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act704.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -528,7 +528,7 @@ Però si et fixes bé p1 i p2 no són les úniques instàncies. Quantes creacion
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act605.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act705.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -597,7 +597,7 @@ String canviaNom (String strNom) {
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act606.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act706.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -695,7 +695,7 @@ void draw () {
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act607.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act707.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -751,7 +751,7 @@ Com has pogut observar, les partícules que has creat no es mouen, estan estàti
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema/act608.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema/act708.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -883,7 +883,7 @@ public class Particula {
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act609.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act709.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -984,7 +984,7 @@ Aquest tipus d'excepció, **IllegalArgumentException** té l'avantatge que si el
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act610.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act710.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1063,7 +1063,7 @@ En el sistema de partícules desenvolupat en aquest tema, les lleis de la físic
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act611.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act711.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1136,7 +1136,7 @@ Particula p1 = Particula.crearParticula (origen);
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act612.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act712.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1365,7 +1365,7 @@ En aquest tema **no aprofundirem en per què això funciona**, sino que simpleme
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act614.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act714.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1501,7 +1501,7 @@ Gràcies a la interfície, ara podem treballar amb qualsevol objecte que siga Ac
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act614.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act715.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1593,12 +1593,11 @@ Observa que no ens importa quin tipus de particula és, totes es tracten com a p
         | **Integració en el bucle principal**      | Ús correcte de `draw()`                  | Codi clar, ordenat i integrat                                    | Funciona però amb estructura millorables           | Integració mínima                     | Integració incorrecta      | No està integrat          | **15%** |
         | **Claredat i organització del codi**      | Llegibilitat i coherència                | Codi net, comentat i ben estructurat                             | Codi clar amb detalls millorables                  | Codi confús                           | Codi desordenat            | Codi incorrecte           | **10%** |
 
-
     === "Solució"
         {% if mostrar_solucions_tema7 %}
         <center>📦 **Fitxer ZIP amb la solució completa**</center>
 
-    	<center>[📥 Descarrega la solució](./assets/Tema7/act614.zip){ .md-button .md-button--secondary }</center>
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act716.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 
@@ -1684,10 +1683,11 @@ Reorganitza el teu projecte perquè:
         | **Organització de fitxers i noms**          | Estructura clara del projecte              | Noms coherents i estructura clara              | Estructura correcta                       | Noms confusos          | Estructura caòtica        | Sense organització | **15%** |
         | **Claredat i mantenibilitat del codi**      | Llegibilitat general                       | Codi net, comentat i coherent                  | Llegible amb detalls millorables          | Poc clar               | Difícil de seguir         | Incorrecte         | **10%** |
 
-
     === "Solució"
         {% if mostrar_solucions_tema7 %}
-        Ací la solució del problema
+        <center>📦 **Fitxer ZIP amb la solució completa**</center>
+
+    	<center>[📥 Descarrega la solució](./assets/Tema7/act717.zip){ .md-button .md-button--secondary }</center>
         {% else %}
         Aquesta solució s'activarà **quan acabem el tema**.
 

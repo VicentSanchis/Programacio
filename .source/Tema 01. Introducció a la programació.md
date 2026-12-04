@@ -95,7 +95,15 @@ Com ja hem explicat a la introducció d'aquest tema, programar consisteix en bà
 
     	<center>[📥   Descarrega la solució](./assets/Tema1/Activitat101.pdf){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Algorisme vs Programa
@@ -154,7 +162,15 @@ Ja hem vist que una recepta de cuina o l'algorisme de la suma portant podrien se
 
     	<center>[📥   Descarrega la solució](./assets/Tema1/Activitat102.pdf){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Algorisme del sandwich de melmelada i crema de cacau
@@ -233,7 +249,15 @@ A continuació observa el següent vídeo on uns fills li donen instruccions "pr
 
     	<center>[📥   Descarrega la solució](./assets/Tema1/Activitat103.pdf){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 
@@ -323,7 +347,15 @@ Aplicant tot el que hem vist fins ara, intenta fer el tu el mateix que la famíl
 
     	<center>[📥   Descarrega la solució](./assets/Tema1/Activitat104.pdf){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Fases desenvolupament
@@ -476,7 +508,15 @@ Es considera documentació **des dels requeriments inicials al manual d'usuari**
 
     	<center>[📥   Descarrega la solució](./assets/Tema1/Activitat105.pdf){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## IDE's

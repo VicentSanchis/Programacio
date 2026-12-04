@@ -279,7 +279,15 @@ Observa el codi a continuació:
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act401.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 Com pots observar el que passa quan executem el codi és que al nostre esbós es dibuixen dos punts de color roig i una línia que els uneix i el codi que has afegit mostra la distància en píxels entre els dos punts.
@@ -311,7 +319,15 @@ Com pots observar el que passa quan executem el codi és que al nostre esbós es
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act402.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 L'API de Processing IDE disposa de diversos objectes que ens poden ajudar a millorar les nostres aplicacions com poden ser:
@@ -342,7 +358,15 @@ Ara es tracta que basant-te en el que hem vist amb la classe PVector, investigue
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act403.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ## Projecte figures geomètriques
@@ -537,7 +561,15 @@ Finalment descarrega la [llibreria Dibuixem](assets/Tema4/Dibuixem/library/Dibui
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act404.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 Com pots observar la part més complicada de l'activitat anterior has sigut configurar el sistema per poder utilitzar la llibreria Dibuixem. Una vegada tens aquesta llibreria instal·lada ja és relativament senzill la seua utilització. I el resultat final és prou tangible.
@@ -572,7 +604,15 @@ Com pots observar la part més complicada de l'activitat anterior has sigut conf
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act405.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-			Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 Ara ha arribat el moment de combinar diferents classes d'objectes en un mateix projecte i comprovar tot el que hem aprés fins ara. Preparats?
@@ -597,7 +637,15 @@ Ara ha arribat el moment de combinar diferents classes d'objectes en un mateix p
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act406.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-			Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 Si has realitzat de forma correcta les activitats anteriors i has interactuat amb el resultat, hauràs pogut observar com al fer clic sobre una de les figures apareix un xicotet control en el que es pot canviar el color, la grandària i el format (3D o 2D) de la figura etc... Revisa la documentació de la llibreria Dibuixem i fes la següent activitat.
@@ -642,7 +690,15 @@ Si has realitzat de forma correcta les activitats anteriors i has interactuat am
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act407.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 408. Reseteja les figures"
@@ -668,7 +724,15 @@ Si has realitzat de forma correcta les activitats anteriors i has interactuat am
     	<center>[📥   Descarrega la solució](./assets/Tema4/act408.zip){ .md-button .md-button--secondary }</center>
 
 		{% else %}
-		Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 	
 ## Propietats i mètodes estàtics
@@ -733,7 +797,15 @@ Aquesta estructura també s'utilitza per a altres casos com:
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act409.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 410. Combinació amb altres llibreries"
@@ -784,7 +856,15 @@ Aquesta estructura també s'utilitza per a altres casos com:
 
     	<center>[📥   Descarrega la solució](./assets/Tema4/act410.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-			Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 	
 

@@ -198,7 +198,15 @@ void draw() {
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act301.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 Ara que ja has vist algunes de les funcions que ens ofereix l'**API de Processing** per tal de dibuixar, investiga quines altres funcions permet i aplica-les a la següent activitat.
@@ -231,7 +239,15 @@ Ara que ja has vist algunes de les funcions que ens ofereix l'**API de Processin
     	<center>[📥 Exemple 1](./assets/Tema3/act301.zip){ .md-button .md-button--secondary }
         [📥 Exemple 2](./assets/Tema3/act301b.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Estructures de selecció
@@ -392,7 +408,15 @@ Si ens fixem en el codi anterior, podem trobar dues seqüències d'execucio d'in
 
         ```
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Selecció niada - if else if else
@@ -498,7 +522,15 @@ Al codi anterior l'únic que sí sabem cert és que s'executaran les instruccion
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act304.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Activitats sobre estructures de selecció
@@ -550,7 +582,15 @@ Mira i fes les següents activitats per tal de reforçar els conceptes vistos so
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act305.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
     
 ??? question "Activitat 306. Major, menor o igual"
@@ -582,7 +622,15 @@ Mira i fes les següents activitats per tal de reforçar els conceptes vistos so
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act306.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 307. Diferència d'anys"
@@ -620,7 +668,15 @@ Mira i fes les següents activitats per tal de reforçar els conceptes vistos so
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act307.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 308. Nombres múltiples"
@@ -647,7 +703,15 @@ Mira i fes les següents activitats per tal de reforçar els conceptes vistos so
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act308.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 ??? question "Activitat 309. Nombre múltiples amb negatius i zeros"
@@ -676,7 +740,15 @@ Mira i fes les següents activitats per tal de reforçar els conceptes vistos so
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act309.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 310. Comparador de tres números"
@@ -709,7 +781,15 @@ Mira i fes les següents activitats per tal de reforçar els conceptes vistos so
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act310.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 311. Any bixest"
@@ -739,7 +819,15 @@ Mira i fes les següents activitats per tal de reforçar els conceptes vistos so
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act311.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Selecció múltiple - switch case
@@ -843,7 +931,15 @@ Un altre exemple més clar que diu el nom del mes a partir d'un número entre 1 
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act312.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 313. Dies de la setmana"
@@ -870,7 +966,15 @@ Un altre exemple més clar que diu el nom del mes a partir d'un número entre 1 
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act313.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 314. Passar d'if a switch"
@@ -920,7 +1024,15 @@ Un altre exemple més clar que diu el nom del mes a partir d'un número entre 1 
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act314.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 ??? question "Activitat 315. Quants dies té el mes"
@@ -947,7 +1059,15 @@ Un altre exemple més clar que diu el nom del mes a partir d'un número entre 1 
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act315.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 316. Figures geomètriques"
@@ -972,7 +1092,15 @@ Un altre exemple més clar que diu el nom del mes a partir d'un número entre 1 
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act316.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 ## Estructures de repetició
@@ -1179,7 +1307,15 @@ Al codi anterior:
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act317.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 ??? question "Activitat 318. Dibuixa les dues diagonals (500x500)"
@@ -1206,7 +1342,15 @@ Al codi anterior:
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act318.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 319. Dues diagonals 640x480"
@@ -1229,7 +1373,15 @@ Al codi anterior:
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act319.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 320. whiles i for"
@@ -1252,7 +1404,15 @@ Al codi anterior:
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act320.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 321. Optimització del codi"
@@ -1275,7 +1435,15 @@ Al codi anterior:
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act321.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Estructures de salt
@@ -1377,7 +1545,15 @@ Conclusió
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act322.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 323. Combinació d'estructures"
@@ -1422,7 +1598,15 @@ Conclusió
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act323.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Control d'excepcions
@@ -1605,7 +1789,15 @@ Java permet la creació d’excepcions noves que deriven de la classe base Excep
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act324.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 
@@ -1701,7 +1893,15 @@ Una vegada hages provat el depurador de Processing IDE i tingues més o menys cl
 
     	<center>[📥 Descarrega la solució](./assets/Tema3/act325.pdf){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 

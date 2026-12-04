@@ -193,7 +193,15 @@ Observa la llista d'identificadors següents:
         (*) Java els permet, però NO és recomanable usar accents ni caràcters especials.
 
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Algunes idees per crear identificadors
@@ -265,7 +273,15 @@ Observa els identificadors següents i apren com crear identificadors significat
         | La temperatura d'una habitació | temperaturaHabitacio | float |
 
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Paraules reservades
@@ -384,7 +400,15 @@ Aquestes paraules reservades no poden utilitzar-se per cap altra cosa més, per 
         El programa no presenta errors de variables ni d'identificadors.
 
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
  
 ## Tipus de dades
@@ -526,7 +550,15 @@ float m, n, o, p, q;     // Declaració de múltiples variables de tipus flotant
         ```
 
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Literals
@@ -674,7 +706,15 @@ Però com podem distingir el tipus dels literals o si són correctes o no? Mirem
         |**12.3E4F**   | float  | Sí  | sistema decimal                                 |
         |**0X12AG**    | -      | No  | 'G' no és un caracter vàlid                     |
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 !!! warning "Important"
@@ -720,7 +760,15 @@ Però com podem distingir el tipus dels literals o si són correctes o no? Mirem
         |**'\''**   | sí  | Cometa simple escapada   |**'\"'**    | Sí  | Comenta doble     |
         |**'\u03A9' | Sí  | Caracter unicode real    |**' '**     | Sí  | Espai en blanc    |
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 207. Literals String"
@@ -752,7 +800,15 @@ Però com podem distingir el tipus dels literals o si són correctes o no? Mirem
         |**" "**            | Sí  | String amb un sol espai blanc  |**"\b"**                | Sí  | Backspace                        |
         |**"A"**            | Sí  |                                |**"4 + 5 * 2"**         | Sí  |                                  |
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Declaració, inicialització de variables
@@ -808,7 +864,15 @@ Per defecte Java inicialitzaria aquestes dues variables a zero, és a dir, dins 
         }
         ```
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Entrada i eixida bàsica
@@ -864,7 +928,15 @@ Les **constants en Java** (les no literals) són semblants a les variables, és 
         final static float OFSSET_KELVIN = 237.15f;
         ```
         {% else %}
-        No disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
     
 ## Operadors i expressions
@@ -1004,7 +1076,15 @@ Els operador aritmètics en Java serveixen per realitzar operacions bàsiques al
         ```
         
         (% else %)
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 A l'exemple anterior has pogut observar com s'escriuen en java algunes expressions aritmètiques. A l'activitat següent hauràs d'escriure tu aquestes expressions o operacions aritmètiques en un programa de Processing IDE.
@@ -1110,7 +1190,15 @@ A l'exemple anterior has pogut observar com s'escriuen en java algunes expressio
         |3 * c2   |   159  |'3' * c2      |  2703  |
 
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Operadors increment i decrement (unaris)
@@ -1187,7 +1275,15 @@ La diferència essencial entre el **postincrement** i el **preincrement** és qu
         Per últim: Valor de !condition = false, ja que el contrari de true és false.
 
     {% else %}
-        Encara no disponible
+    Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
     {% endif %}
 
 ### Operadors relacionals
@@ -1269,7 +1365,15 @@ Així tenim que una **expressió relacional**, que com hem explicat ha de donar 
 
     	<center>[📥   Descarrega la solució](./assets/Tema2/act213.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Operadors lògics
@@ -1327,7 +1431,15 @@ Aquests operadors s'utilitzen per realitzar operacions **lògiques AND** i **lò
 
     	<center>[📥   Descarrega la solució](./assets/Tema2/act214.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Operador condicional o ternari
@@ -1430,7 +1542,15 @@ temperatura > 25 ? AC_ON = true : AC_ON = false;
         |2 * ((i / 5) + (4 * (j – 3)) % (i + j – 2)) >= 10||(i – 3 * j) % (c + 2 * d) / (x – y) >= 0||
 
         {% else %}
-            No disponible encara
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Conversió de tipus
@@ -1570,7 +1690,15 @@ La eixida de l'execució d'aquest codi seria:
         - double mesGran = decimal; // Implicita de float a double
         - 
         {$ else %}
-        No disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 217. Juga amb tipus de dades i conversions"
@@ -1599,7 +1727,15 @@ La eixida de l'execució d'aquest codi seria:
 
     	<center>[📥   Descarrega la solució](./assets/Tema2/act217.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 
@@ -1713,7 +1849,15 @@ linia final */
         ```
 
         {% else %}
-            No disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 !!! tip "Utilitza l'estructura anterior"
@@ -1754,7 +1898,15 @@ Aquesta eina serà de molta importància quan comencem a implementar classes i o
 
     	<center>[📥   Descarrega la solució](./assets/Tema2/act219.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 

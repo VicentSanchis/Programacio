@@ -210,7 +210,15 @@ while(j < TAM);
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act501.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ### Arrais de caracters
@@ -256,7 +264,15 @@ vocals [0] = ‘z’;
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act502.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ### Arrais com a paràmetres
@@ -321,7 +337,15 @@ No passa el mateix si passem un element concret de l’arrai, en aquest cas a l�
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act503.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ## Arrais multidimensionals
@@ -469,7 +493,15 @@ Igual que varem fer amb els arrais d'una dimensió, farem una traça per consoli
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act504.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 		
 ## Arrays de tres dimensions
@@ -739,7 +771,15 @@ D'aquesta manera, els bucles s'adapten a la grandària real de l'array.
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act505.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ## Collections Framework
@@ -1012,7 +1052,15 @@ En aquest tema començarem per les `List` i, concretament, per `ArrayList`. A pa
     	Quan la quantitat d'elements és fixa i coneguda des de l'inici (per exemple, dies de la setmana, taulers de mida tancada o sèries de mida constant) i es busca màxima simplicitat o eficiència directa en l'accés indexat sense necessitat d'afegir o eliminar elements dinàmicament.
 
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ## ArrayList
@@ -1551,7 +1599,15 @@ D'aquesta manera, el nombre d'elements no està determinat necessàriament en el
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act507.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 
@@ -1626,7 +1682,15 @@ Ara que coneixem `ArrayList`, podem comparar-lo amb els arrays.
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act508.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ### Resum
@@ -2169,7 +2233,15 @@ L'`ArrayList` conserva totes les puntuacions mentre que el `HashSet` conserva no
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act509.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 510. Control d'assistència"
@@ -2280,7 +2352,15 @@ L'`ArrayList` conserva totes les puntuacions mentre que el `HashSet` conserva no
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act510.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ### Resum
@@ -3085,7 +3165,15 @@ HashMap<String, String> productes;
 		| 7 | Set | Filtra automàticament els duplicats i conserva únicament les paraules diferents. |
 		| 8 | List | Permet inserir i esborrar productes dinàmicament i conserva elements repetits (com diverses unitats d'un mateix article). |
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 512. Inventari d'una botiga"
@@ -3222,7 +3310,15 @@ HashMap<String, String> productes;
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act512.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ### Resum
@@ -4094,7 +4190,15 @@ Recorda que `HashMap` és diferent de les altres perquè no implementa `Collecti
 		| 10 | LinkedList | Està dissenyada per operar de manera eficient tant pel principi com pel final de l'estructura. |
 
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 514. Gestor de cua"
@@ -4206,7 +4310,15 @@ Recorda que `HashMap` és diferent de les altres perquè no implementa `Collecti
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act514.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		Encara no disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 515. Les col·leccions davant d'un problema"
@@ -4260,7 +4372,15 @@ Recorda que `HashMap` és diferent de les altres perquè no implementa `Collecti
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act515.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ### Resum final de les col·leccions
@@ -4690,7 +4810,15 @@ L'objectiu no és memoritzar diferents formes de fer el mateix, sinó **saber tr
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act516.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ## Generics
@@ -5079,7 +5207,15 @@ Els principals avantatges són:
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act517.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 #### Reflexiona
@@ -5129,7 +5265,15 @@ Una vegada finalitzat el programa, respon les preguntes següents:
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act518.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 519. Dissenya una col·lecció"
@@ -5170,7 +5314,15 @@ Una vegada finalitzat el programa, respon les preguntes següents:
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act519.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 520. Error de tipus"
@@ -5212,7 +5364,15 @@ Una vegada finalitzat el programa, respon les preguntes següents:
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act520.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ## Expressions regulars en Java
@@ -5555,7 +5715,15 @@ Aquest exemple és més interessant per a l'alumnat que un patró complex de cor
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act521.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 522. Buscar i substituir informació"
@@ -5604,7 +5772,15 @@ Aquest exemple és més interessant per a l'alumnat que un patró complex de cor
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act522.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 523. Validador de contrasenyes"
@@ -5635,7 +5811,15 @@ Aquest exemple és més interessant per a l'alumnat que un patró complex de cor
 
 		<center>[📥   Descarrega la solució](./assets/Tema4/act523.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 
@@ -6132,7 +6316,15 @@ Per tant, podem resumir el procés en quatre passos:
 
 		<center>[📥   Descarrega la solució](./assets/Tema5/act524.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ??? question "Activitat 525. Gestor de dades XML"
@@ -6193,7 +6385,15 @@ Per tant, podem resumir el procés en quatre passos:
 
 		<center>[📥   Descarrega la solució](./assets/Tema4/act5xx.zip){ .md-button .md-button--secondary }</center>
 		{% else %}
-		No disponible
+		Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
 		{% endif %}
 
 ## Enumeracions (Extra)

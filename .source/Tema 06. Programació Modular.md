@@ -182,7 +182,15 @@ Un mètode pot executar instruccions sense retornar cap valor (void) o pot calcu
 
     	<!--<center>[📥 Descarrega la solució](./assets/Tema6/act601.zip){ .md-button .md-button--secondary }</center>-->
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
     
 ### Declaració i crida
@@ -264,7 +272,15 @@ suma();                // Falten els dos arguments
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act602.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 ??? question "Activitat 603. Crida als mètodes de forma correcta"
@@ -329,7 +345,15 @@ suma();                // Falten els dos arguments
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act603.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 #### Detalls per cridar mètodes
@@ -407,7 +431,15 @@ suma();                // Falten els dos arguments
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act604.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Sobre el return
@@ -605,7 +637,15 @@ Finalment dir que els arguments poden ser **literals**, que corresponguen amb el
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act605.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ## Pas d'arguments en Java
@@ -676,7 +716,15 @@ Fixa't en el següent codi:
         4. Passa que els valors originals d'a i b no es modifiquen ja que són tipus bàsics.
         5. Per valor, si es passaren per referència es mantindrien els canvis.
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 
@@ -728,7 +776,15 @@ Fixa't en el següent codi:
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act607.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 608. Modifica dibuixaCor"
@@ -755,7 +811,15 @@ Fixa't en el següent codi:
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act608.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 Ara mira el següent codi:
@@ -819,7 +883,15 @@ Ara mira el següent codi:
         4. Al tractar-se d'un objecte el paràmetre de la funció, els canvis que es produeixen dins del mètode es mantenen.
         5.  Per referència ja que les modificacions dins del codi del mètode es mantenen després de l'execució d'aquest.
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ### Pas d'objectes a funcions
@@ -1045,7 +1117,15 @@ El valor retornat es pot guardar en una variable, utilitzar en una expressió o 
         4. Mètode dibuixaSol té zero paràmetres mentre que calculaAbsolut té un paràmetre amb identificador a de tipus int
         5. dibuixaSol és un procediment (no retorna res) mentre que calculaAbsolut és una funció que retorna un enter.
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 611. Paràmetres coordenades"
@@ -1077,7 +1157,15 @@ El valor retornat es pot guardar en una variable, utilitzar en una expressió o 
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act611.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 612. Dibuixar cares - Ampliació"
@@ -1141,7 +1229,15 @@ El valor retornat es pot guardar en una variable, utilitzar en una expressió o 
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act612.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
         
 ??? question "Activitat 613. Dibuixar peça domino"
@@ -1181,7 +1277,15 @@ El valor retornat es pot guardar en una variable, utilitzar en una expressió o 
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act613.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 ??? question "Activitat 614. Dibuixar peça dominó parametritzada"
@@ -1208,7 +1312,15 @@ El valor retornat es pot guardar en una variable, utilitzar en una expressió o 
 
     	<center>[📥 Descarrega la solució](./assets/Tema6/act614.zip){ .md-button .md-button--secondary }</center>
         {% else %}
-        Encara no disponible
+        Aquesta solució s'activarà **quan acabem el tema**.
+
+        👉 Ara és el moment de:
+    
+        - Pensar 🧠  
+        - Provar 💻  
+        - Equivocar-se (i aprendre!) 🔁  
+
+        Quan dominem el contingut, **el bloqueig desapareixerà** 🚀
         {% endif %}
 
 

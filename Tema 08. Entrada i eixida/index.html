@@ -8,9 +8,9 @@
 <link href="../Tema%2007.%20Desenvolupament%20de%20Classes/" rel="prev"/>
 <link href="../Tema%2009.%20Gr%C3%A0fics.%20ControlP5/" rel="next"/>
 <link href="../assets/images/favicon.png" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.7" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.7.6" name="generator"/>
 <title>08.- Entrada i eixida - PROGRAMACIÓ 1DAW</title>
-<link href="../assets/stylesheets/main.ec1eaa64.min.css" rel="stylesheet"/>
+<link href="../assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
 <link href="../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
@@ -330,15 +330,15 @@
 <h1 id="tema-8-entrada-i-eixida">Tema 8. Entrada i eixida</h1>
 <div class="admonition danger">
 <p class="admonition-title">Resultat d'aprenentatge associat</p>
-<p><strong>RA5. Realitza operacions d'entrada i sortida d'informació utilitzant procediments específics del llenguatge i llibreries de classes..</strong></p>
+<p><strong>RA5. Realitza operacions d'entrada i sortida d'informació utilitzant procediments específics del llenguatge i llibreries de classes.</strong></p>
 </div>
 <h3 id="criteris-davaluacio">Criteris d'avaluació</h3>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA5.1. S'ha utilitzat la consola per realitzar operacions d'entrada i sortida d'informació.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA5.2. S'han aplicat formats en la visualització de la informació.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA5.3. S'han reconegut les possibilitats d'entrada / sortida del llenguatge i les llibreries associades.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA5.4. S'han utilitzat fitxers per emmagatzemar i recuperar informació.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA5.5. S'han creat programes que utilitzin diversos mètodes d'accés al contingut dels fitxers.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> RA5.1. S'ha utilitzat la consola per realitzar operacions d'entrada i sortida d'informació.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> RA5.2. S'han aplicat formats en la visualització de la informació.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> RA5.3. S'han reconegut les possibilitats d'entrada / sortida del llenguatge i les llibreries associades.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> RA5.4. S'han utilitzat fitxers per emmagatzemar i recuperar informació.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> RA5.5. S'han creat programes que utilitzin diversos mètodes d'accés al contingut dels fitxers.</li>
 </ul>
 <h2 id="introduccio">Introducció</h2>
 <div class="admonition note">
@@ -348,7 +348,7 @@
 <p>Una part important de tot llenguatge de programació és com s’establirà el contacte amb l’exterior, bé siga mitjançant la <strong>consola</strong> o a través del <strong>sistema de fitxers</strong>, per finalment poder actuar amb l’usuari d’una aplicació en execució. Ambdós, consola i sistema de fitxers, poden funcionar tant d’entrada als nostres programes com d’eixida.</p>
 <p>Java defineix una abstracció, els <strong>streams o fluxos</strong> per tractar la comunicació d’informació amb l’exterior. Per entendre-ho millor, un stream o flux és com un canal de comunicació entre un origen i un destí. Per exemple suposem el cas d’un programa que quan arranque haja de llegir una llista de clients d’un fitxer de text per crear una agenda. En aquest cas <strong>l’origen</strong> seria el fitxer de text i el <strong>destí</strong> el programa o aplicació que s’encarrega d’emplenar l’agenda amb el llistat de clients, doncs bé, l’stream en aquest escenari seria el <strong>canal de comunicació</strong> que s’establiria entre el fitxer de text i el programa per tal que aquest puga llegir la informació.</p>
 <center>
-<img src="../assets/Tema7/EntradaEixida.png"/>
+<img src="../assets/Tema8/EntradaEixida.png"/>
 </center>
 <p>A la imatge anterior es poden observar dos tipus de fluxos de dades: El primer és un flux d'entrada de dades, s'enten d'entrada perquè va del sistema de fitxers al programa, mentre que el segon representa un flux de dades d'eixida, ja que aquest va del programa al sistema de fitxers.</p>
 <p>En aquest tema explicarem com Java tracta mitjançant objectes l’establiment d'aquests canals de comunicació i quines són les operacions que hi podem fer i com s’han d’utilitzar aquestes abstraccions de Java.
@@ -360,7 +360,7 @@ D’altra banda Java també ofereix el mecanisme d’excepcions per controlar el
 <div class="admonition success">
 <p class="admonition-title">Criteris d'avaluació associats</p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA5.1. S'ha utilitzat la consola per realitzar operacions d'entrada i sortida d'informació.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> RA5.1. S'ha utilitzat la consola per realitzar operacions d'entrada i sortida d'informació.</li>
 <li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA5.2. S'han aplicat formats en la visualització de la informació.</li>
 <li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> RA5.3. S'han reconegut les possibilitats d'entrada / sortida del llenguatge i les llibreries associades.</li>
 </ul>
@@ -1824,6 +1824,6 @@ D’altra banda Java també ofereix el mecanisme d’excepcions per controlar el
 <div class="md-dialog__inner md-typeset"></div>
 </div>
 <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.expand", "toc.integrate", "content.code.copy", "content.code.annotate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
-<script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
 </body>
 </html>

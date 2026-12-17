@@ -8,9 +8,9 @@
 <link href="../Tema%2009.%20Gr%C3%A0fics.%20ControlP5/" rel="prev"/>
 <link href="../Tema%2011.%20Bases%20de%20dades%20relacionals/" rel="next"/>
 <link href="../assets/images/favicon.png" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.7" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.7.6" name="generator"/>
 <title>10.- Herència polimorfisme interfícies - PROGRAMACIÓ 1DAW</title>
-<link href="../assets/stylesheets/main.ec1eaa64.min.css" rel="stylesheet"/>
+<link href="../assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
 <link href="../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
@@ -261,10 +261,10 @@
     </label>
 <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
 <li class="md-nav__item">
-<a class="md-nav__link" href="#introduccio-i-projecte-fil-conductor-sector-defensa">
+<a class="md-nav__link" href="#introduccio-i-projecte-sector-defensa">
 <span class="md-ellipsis">
       
-        Introducció i projecte fil conductor: Sector Defensa
+        Introducció i projecte: Sector Defensa
       
     </span>
 </a>
@@ -288,28 +288,28 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#sobreescriptura-modificadors-abstract-final-i-polimorfisme">
+<a class="md-nav__link" href="#sobreescriptura-i-polimorfisme">
 <span class="md-ellipsis">
       
-        Sobreescriptura, modificadors (abstract / final) i polimorfisme
+        Sobreescriptura i polimorfisme
       
     </span>
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#interficies-i-combinacio-amb-lherencia">
+<a class="md-nav__link" href="#interficies-i-herencia">
 <span class="md-ellipsis">
       
-        Interfícies i combinació amb l'herència
+        Interfícies i herència
       
     </span>
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#depuracio-de-jerarquies-i-documentacio-del-codi">
+<a class="md-nav__link" href="#depuracio-i-documentacio-del-codi">
 <span class="md-ellipsis">
       
-        Depuració de jerarquies i documentació del codi
+        Depuració i documentació del codi
       
     </span>
 </a>
@@ -345,18 +345,18 @@
 <p class="admonition-title">Resultat d'aprenentatge i criteris d'avaluació (RA7)</p>
 <p><strong>RA7. Desenvolupa programes aplicant característiques avançades dels llenguatges orientats a objectes i de l'entorn de programació.</strong></p>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> <strong>RA7.1.</strong> S'han identificat els conceptes d'herència, superclasse i subclasse.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> <strong>RA7.2.</strong> S'han utilitzat modificadors per bloquejar i forçar l'herència de classes i mètodes.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> <strong>RA7.3.</strong> S'ha reconegut la incidència dels constructors en l'herència.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> <strong>RA7.4.</strong> S'han creat classes heretades que sobreescriguin la implementació de mètodes de la superclasse.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> <strong>RA7.5.</strong> S'han dissenyat i aplicat jerarquies de classes.</li>
-<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> <strong>RA7.6.</strong> S'han provat i depurat les jerarquies de classes.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> <strong>RA7.1.</strong> S'han identificat els conceptes d'herència, superclasse i subclasse.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> <strong>RA7.2.</strong> S'han utilitzat modificadors per bloquejar i forçar l'herència de classes i mètodes.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> <strong>RA7.3.</strong> S'ha reconegut la incidència dels constructors en l'herència.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> <strong>RA7.4.</strong> S'han creat classes heretades que sobreescriguin la implementació de mètodes de la superclasse.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> <strong>RA7.5.</strong> S'han dissenyat i aplicat jerarquies de classes.</li>
+<li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"><span class="task-list-indicator"></span></input></label> <strong>RA7.6.</strong> S'han provat i depurat les jerarquies de classes.</li>
 <li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> <strong>RA7.7.</strong> S'han realitzat programes que implementin i utilitzin jerarquies de classes.</li>
 <li class="task-list-item"><label class="task-list-control"><input checked="" disabled="" type="checkbox"/><span class="task-list-indicator"></span></label> <strong>RA7.8.</strong> S'ha comentat i documentat el codi.</li>
 </ul>
 </div>
 <hr/>
-<h2 id="introduccio-i-projecte-fil-conductor-sector-defensa">Introducció i projecte fil conductor: <em>Sector Defensa</em></h2>
+<h2 id="introduccio-i-projecte-sector-defensa">Introducció i projecte: Sector Defensa</h2>
 <p>En el tema de desenvolupament de classes vam veure com l'herència permet reutilitzar atributs i mètodes bàsics per evitar repetir codi. Ara fem un pas més: dissenyarem <strong>jerarquies de classes completes</strong> on els objectes comparteixen una base comuna però <strong>responen de manera diferent</strong> davant els mateixos missatges (<strong>polimorfisme</strong>) i cooperen mitjançant contractes comuns (<strong>interfícies</strong>).</p>
 <p>Per explorar tots aquests conceptes de manera visual i aplicada en <strong>Processing IDE / Java</strong>, construirem com a fil conductor un <strong>joc d'estratègia i defensa de sector</strong> (<em>Sector Defensa</em>). En aquest escenari tàctic haurem de gestionar diferents tipus d'unitats i estructures desplegades sobre un mapa:</p>
 <ul>
@@ -374,7 +374,7 @@
 <li><strong>RA7.5.</strong> Disseny i aplicació de jerarquies de classes.</li>
 </ul>
 </div>
-<h3 id="superclasse-subclasse-i-la-relacio-es-una">Superclasse, subclasse i la relació <em>«és un/a»</em></h3>
+<h3 id="superclasse-subclasse-i-relacio">Superclasse, subclasse i relació</h3>
 <p>L'<strong>herència</strong> permet crear una classe nova (<strong>subclasse</strong> o classe derivada) a partir d'una classe existent (<strong>superclasse</strong> o classe base), absorbint els seus atributs i mètodes no privats i afegint-hi especialització.</p>
 <p>Abans de crear una relació d'herència amb <code>extends</code>, cal comprovar sempre la regla d'or del disseny orientat a objectes: <strong>la relació «és un/a» (<em>is-a</em>)</strong>.</p>
 <ul>
@@ -770,7 +770,7 @@
 </div>
 </details>
 <hr/>
-<h2 id="sobreescriptura-modificadors-abstract-final-i-polimorfisme">Sobreescriptura, modificadors (<code>abstract</code> / <code>final</code>) i polimorfisme</h2>
+<h2 id="sobreescriptura-i-polimorfisme">Sobreescriptura i polimorfisme</h2>
 <div class="admonition abstract">
 <p class="admonition-title">Criteris treballats en aquest bloc</p>
 <ul>
@@ -1276,7 +1276,7 @@
 </div>
 </details>
 <hr/>
-<h2 id="interficies-i-combinacio-amb-lherencia">Interfícies i combinació amb l'herència</h2>
+<h2 id="interficies-i-herencia">Interfícies i herència</h2>
 <div class="admonition abstract">
 <p class="admonition-title">Criteris treballats en aquest bloc</p>
 <ul>
@@ -1510,7 +1510,7 @@
 </div>
 </details>
 <hr/>
-<h2 id="depuracio-de-jerarquies-i-documentacio-del-codi">Depuració de jerarquies i documentació del codi</h2>
+<h2 id="depuracio-i-documentacio-del-codi">Depuració i documentació del codi</h2>
 <div class="admonition abstract">
 <p class="admonition-title">Criteris treballats en aquest bloc</p>
 <ul>
@@ -1775,7 +1775,7 @@ Amb aquest tema completes les eines avançades de la Programació Orientada a Ob
 <div class="md-dialog__inner md-typeset"></div>
 </div>
 <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.expand", "toc.integrate", "content.code.copy", "content.code.annotate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
-<script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
 <script type="module">import mermaid from "https://unpkg.com/mermaid@10.4.0/dist/mermaid.esm.min.mjs";
 mermaid.initialize({
     theme: "forest",

@@ -23,7 +23,7 @@
 <input autocomplete="off" class="md-toggle" data-md-toggle="search" id="__search" type="checkbox"/>
 <label class="md-overlay" for="__drawer"></label>
 <div data-md-component="skip">
-<a class="md-skip" href="#tema-11-bases-de-dades-relacionals">
+<a class="md-skip" href="#tema-11-acces-a-dades-bases-de-dades-relacionals">
           Skip to content
         </a>
 </div>
@@ -272,37 +272,64 @@
     </label>
 <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
 <li class="md-nav__item">
-<a class="md-nav__link" href="#introduccio">
+<a class="md-nav__link" href="#1-introduccio">
 <span class="md-ellipsis">
       
-        Introducció
+        1. Introducció
       
     </span>
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#jdbc">
+<a class="md-nav__link" href="#2-arquitectura-i-api-jdbc">
 <span class="md-ellipsis">
       
-        JDBC
+        2. Arquitectura i API JDBC
       
     </span>
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#connexio-a-la-base-de-dades">
+<a class="md-nav__link" href="#3-connexio-a-la-base-de-dades">
 <span class="md-ellipsis">
       
-        Connexió a la base de dades
+        3. Connexió a la base de dades
       
     </span>
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#creacio-i-execucio-de-sentencies-sql">
+<a class="md-nav__link" href="#4-execucio-de-consultes-sql-select">
 <span class="md-ellipsis">
       
-        Creació i execució de sentències SQL
+        4. Execució de consultes SQL (SELECT)
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#5-inserir-modificar-i-esborrar-dades-insert-update-delete">
+<span class="md-ellipsis">
+      
+        5. Inserir, modificar i esborrar dades (INSERT, UPDATE, DELETE)
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#6-encapsulacio-en-una-classe-de-connexio-bdconnection">
+<span class="md-ellipsis">
+      
+        6. Encapsulació en una classe de connexió (BDConnection)
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#7-activitats-proposades">
+<span class="md-ellipsis">
+      
+        7. Activitats proposades
       
     </span>
 </a>
@@ -317,351 +344,405 @@
 </div>
 <div class="md-content" data-md-component="content">
 <article class="md-content__inner md-typeset">
-<h1 id="tema-11-bases-de-dades-relacionals">Tema 11. Bases de dades relacionals</h1>
-<h2 id="introduccio">Introducció</h2>
-<p>Fins ara hem estat treballant amb aplicacions que si necessitaven desar informació o carregar-la, o com a molt, ho feiem utilitzant arxius o la consola d'entrada. En aquest tema veurem com podem connectar una aplicació Java a una base de dades MySql.</p>
-<h2 id="jdbc">JDBC</h2>
-<p>Java proporciona l’API <strong>Java Database Connectivity</strong> (connectivitat Java amb bases de dades) com a mecanisme per poder generar i invocar sentències SQL sobre una base de dades relacional mitjançant codi en programes Java. La seva particularitat és que, en contrast amb altres sistemes existents, ofereix una interfície comuna per a l’accés a qualsevol tipus de BD, independentment del fabricant. Per al desenvolupador, la BD real que hi ha al darrere és totalment transparent i obvia la necessitat d’efectuar cap classe de configuració en la màquina on s’executa l’aplicació que accedeix a les dades. Aquesta biblioteca es troba principalment en els paquets <strong>java.sql</strong> i <strong>javax.sql</strong>. </p>
-<p>Partint de la suposició que ja hi ha una BD correctament configurada i a la qual volem accedir des del codi d’un programa Java, el resum de passos que cal fer dins l’aplicació és:</p>
-<p>Però abans de poder començar a treballar amb <strong>JDDBC</strong> hem de fer una sèrie de coses:</p>
+<h1 id="tema-11-acces-a-dades-bases-de-dades-relacionals">Tema 11. Accés a dades: Bases de dades relacionals</h1>
+<div class="admonition info">
+<p class="admonition-title">Objectiu del tema</p>
+</div>
+<p>Connectar aplicacions desenvolupades en Java / Processing amb bases de dades relacionals (MySQL) mitjançant JDBC per a consultar, inserir, modificar i eliminar informació mantenint la integritat i consistència de les dades.</p>
+<div class="admonition success">
+<p class="admonition-title">Resultat d'aprenentatge i criteris d'avaluació (RA9)</p>
+</div>
+<p><strong>RA9.</strong> Gestiona informació emmagatzemada a bases de dades relacionals mantenint la integritat i consistència de les dades.</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a>* [x] **RA9.1.** S'han identificat les característiques i mètodes d'accés a sistemes gestors de bases de dades relacionals.
+<a href="#__codelineno-0-2" id="__codelineno-0-2" name="__codelineno-0-2"></a>* [x] **RA9.2.** S'han programat connexions amb bases de dades.
+<a href="#__codelineno-0-3" id="__codelineno-0-3" name="__codelineno-0-3"></a>* [x] **RA9.3.** S'ha escrit codi per emmagatzemar informació en bases de dades.
+<a href="#__codelineno-0-4" id="__codelineno-0-4" name="__codelineno-0-4"></a>* [x] **RA9.4.** S'han creat programes per recuperar i mostrar informació emmagatzemada en bases de dades.
+<a href="#__codelineno-0-5" id="__codelineno-0-5" name="__codelineno-0-5"></a>* [x] **RA9.5.** S'han efectuat esborrats i modificacions sobre la informació emmagatzemada.
+<a href="#__codelineno-0-6" id="__codelineno-0-6" name="__codelineno-0-6"></a>* [x] **RA9.6.** S'han creat aplicacions que executin consultes sobre bases de dades.
+<a href="#__codelineno-0-7" id="__codelineno-0-7" name="__codelineno-0-7"></a>* [x] **RA9.7.** S'han creat aplicacions per a possibilitar la gestió d'informació present en bases de dades relacionals.
+</code></pre></div>
+<h2 id="1-introduccio">1. Introducció</h2>
+<p>Fins ara, quan les nostres aplicacions necessitaven desar o carregar informació, ho feien utilitzant fitxers o la consola d'entrada. Tot i que els fitxers són útils per a configuracions o dades senzilles, quan treballem amb grans volums d'informació estructurada, relacions entre dades o múltiples usuaris, necessitem un <strong>Sistema Gestor de Bases de Dades Relacionals (SGBDR)</strong> com <strong>MySQL</strong>, <strong>PostgreSQL</strong> o <strong>SQLite</strong>.</p>
+<p>En aquest tema veurem com connectar una aplicació Java (des de Processing IDE) a una base de dades <strong>MySQL</strong> per a realitzar les operacions bàsiques de persistència: <strong>C</strong>reate (inserir), <strong>R</strong>ead (consultar), <strong>U</strong>pdate (modificar) i <strong>D</strong>elete (esborrar), conegudes com a operacions <strong>CRUD</strong>.</p>
+<h2 id="2-arquitectura-i-api-jdbc">2. Arquitectura i API JDBC</h2>
+<p>Java proporciona l'API <strong>JDBC</strong> (<em>Java Database Connectivity</em>) com a mecanisme estàndard per a generar i invocar sentències SQL sobre una base de dades relacional des de codi Java.</p>
+<p>La seva principal característica és que ofereix una <strong>interfície comuna</strong> per a l'accés a qualsevol tipus de base de dades, independentment del fabricant. Per al desenvolupador, el motor de base de dades real que hi ha al darrere és transparent: només cal canviar el <em>driver</em> i la cadena de connexió.</p>
+<p>Aquesta biblioteca es troba principalment als paquets <strong><code>java.sql</code></strong> i <strong><code>javax.sql</code></strong>.</p>
+<h3 id="principals-classes-i-interficies-de-jdbc">Principals classes i interfícies de JDBC</h3>
+<table>
+<thead>
+<tr>
+<th>Classe / Interfície</th>
+<th>Funció principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><code>DriverManager</code></strong></td>
+<td>Gestiona la llista de <em>drivers</em> registrats i estableix la connexió física amb la base de dades.</td>
+</tr>
+<tr>
+<td><strong><code>Connection</code></strong></td>
+<td>Representa la sessió activa o connexió oberta amb la base de dades.</td>
+</tr>
+<tr>
+<td><strong><code>Statement</code></strong></td>
+<td>Permet executar sentències SQL estàtiques sobre la base de dades.</td>
+</tr>
+<tr>
+<td><strong><code>PreparedStatement</code></strong></td>
+<td>Permet executar sentències SQL <strong>parametritzades</strong> (més segures i eficients, eviten la injecció SQL).</td>
+</tr>
+<tr>
+<td><strong><code>ResultSet</code></strong></td>
+<td>Emmagatzema el conjunt de files retornades per una consulta <code>SELECT</code> i permet recórrer-les.</td>
+</tr>
+<tr>
+<td><strong><code>SQLException</code></strong></td>
+<td>Excepció que es llança quan es produeix qualsevol error de connexió o de sintaxi SQL.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="passos-generals-per-treballar-amb-jdbc">Passos generals per treballar amb JDBC</h3>
 <ol>
-<li>Incorporem el driver al nostre projecte. Descarrega el <img alt="Drive" src="../assets/Tema10/mysql-connector-j-8.4.0.jar"/> i copia'l a una carpeta dins del teu projecte.</li>
 <li>
-<p>Obre el fitxer principal del teu projecte amb Processing IDE i ves a "Sketch--&gt;Afegir arxiu", busca el driver que acabes de descarregar i prem OK.</p>
-<p><img alt="Afegir JDBC al Projecte" src="../assets/Tema10/AfegirJDBCDriver.png"/></p>
+<p><strong>Incorporar el <em>driver</em></strong> (<code>.jar</code>) al projecte de Processing IDE.</p>
 </li>
 <li>
-<p>Importar les llibreries necessàries al projecte</p>
+<p><strong>Importar les llibreries</strong> necessàries (<code>java.sql.*</code>).</p>
 </li>
-<li>Establir la connexió a la BD.</li>
-<li>A partir d’aquí, ja es poden executar sentències SQL en la BD i processar-les respostes.</li>
-<li>Quan ja no es vol treballar més amb la BD, cal tancar la connexió.</li>
+<li>
+<p><strong>Establir la connexió</strong> a la base de dades (<code>DriverManager.getConnection(...)</code>).</p>
+</li>
+<li>
+<p><strong>Executar sentències SQL</strong> (consultes o actualitzacions) i processar-ne els resultats.</p>
+</li>
+<li>
+<p><strong>Tancar els recursos</strong> (<code>ResultSet</code>, <code>Statement</code> i <code>Connection</code>) quan ja no siguen necessaris.</p>
+</li>
 </ol>
-<p>JDBC, igual que moltes altres API en Java, està dissenyat amb la simplicitat enel pensament i intenta que l’ordre de les operacions que ha de fer l’operador siga genèric i, fins a cert punt, lògic. Igual que per llegir dades d’un fitxer el que cal feres dir quina és la seva ubicació, obrir-lo, llegir o escriure les dades i tancar-lo, ena quest cas la idea és similar. Simplement, “llegir-lo o escriure’l” vol dir invocar una sentència SQL, enlloc de posicionar un apuntador. Tot i així, cal tenir un cert domini d’SQL per poder fer correctament aquesta feina.</p>
-<p>Vejam un exemple per tal d'entendre-ho millor:</p>
-<h2 id="connexio-a-la-base-de-dades">Connexió a la base de dades</h2>
-<p>Per tal de podre connectar amb una base de dades utilitzarem els paquets <strong>java.sql</strong> i <strong>javax.sql</strong>. Dins d'aquestos paquets disposem d'una sèrie de classes,interfícies etc.. que ens serviran per poder interactuar amb el nostre sistema gestor de bases de dades. Els més importants són: la classe <strong>DriveManager</strong> i les interfícies: <strong>ResultSet</strong>, <strong>Connection</strong>, <strong>Statement</strong> i <strong>DataSource</strong>. Per tant primer, importem tant <strong>java.sql</strong> com <strong>javax.sql</strong> al nostre projecte.</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
-<span class="normal"><a href="#__codelineno-0-2">2</a></span>
-<span class="normal"><a href="#__codelineno-0-3">3</a></span>
-<span class="normal"><a href="#__codelineno-0-4">4</a></span>
-<span class="normal"><a href="#__codelineno-0-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.Connection</span><span class="p">;</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.DriverManager</span><span class="p">;</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.ResultSet</span><span class="p">;</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.SQLException</span><span class="p">;</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.Statement</span><span class="p">;</span>
-</code></pre></div></td></tr></table></div>
-<p>Una vegada ja tenim importats els paquets del driver <strong>JDBC</strong>, hem d'establir la connexió a la base de dades mitjançant un objecte connexió i aquest objecte connexió estarà relacionat amb un String on s'emmagatzemarà la cadena de connexió a la base de dades. Veiem alguns exemples de cadenes de connexió:</p>
+<h3 id="configuracio-del-driver-en-processing-ide">Configuració del driver en Processing IDE</h3>
+<p>Abans de començar a programar, cal afegir el connector de MySQL al projecte:</p>
+<ol>
+<li>
+<p>Descarrega el fitxer <a href="../assets/Tema10/mysql-connector-j-8.4.0.jar">mysql-connector-j-8.4.0.jar</a> i copia'l en una carpeta dins del teu projecte.</p>
+</li>
+<li>
+<p>Obre el fitxer principal (<code>.pde</code>) amb <strong>Processing IDE</strong>.</p>
+</li>
+<li>
+<p>Ves al menú <strong>Sketch → Afegir arxiu...</strong>, selecciona el <code>.jar</code> descarregat i prem <strong>OK</strong>.</p>
+</li>
+</ol>
+<h2 id="3-connexio-a-la-base-de-dades">3. Connexió a la base de dades</h2>
+<p>Una vegada afegit el <em>driver</em>, importarem les classes necessàries del paquet <code>java.sql</code>:</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-1-1" id="__codelineno-1-1" name="__codelineno-1-1"></a>import java.sql.Connection;
+<a href="#__codelineno-1-2" id="__codelineno-1-2" name="__codelineno-1-2"></a>import java.sql.DriverManager;
+<a href="#__codelineno-1-3" id="__codelineno-1-3" name="__codelineno-1-3"></a>import java.sql.ResultSet;
+<a href="#__codelineno-1-4" id="__codelineno-1-4" name="__codelineno-1-4"></a>import java.sql.SQLException;
+<a href="#__codelineno-1-5" id="__codelineno-1-5" name="__codelineno-1-5"></a>import java.sql.Statement;
+<a href="#__codelineno-1-6" id="__codelineno-1-6" name="__codelineno-1-6"></a>import java.sql.PreparedStatement;
+</code></pre></div>
+<p>Per establir la connexió necessitem tres dades bàsiques: la <strong>URL de connexió</strong> (cadena que indica el protocol, el servidor, el port i el nom de la BD), l'<strong>usuari</strong> i la <strong>contrasenya</strong>.</p>
+<h3 id="exemples-de-cadenes-de-connexio-url">Exemples de cadenes de connexió (URL)</h3>
 <ul>
-<li>jdbc:mysql://localhost:port/BD</li>
-<li>jdbc:odbc:DSN_BD</li>
-<li>jdbc:oracle:usuari@servidor:port:BD</li>
+<li>
+<p><strong>MySQL:</strong> <code>jdbc:mysql://localhost:3306/nom_base_dades</code></p>
+</li>
+<li>
+<p><strong>SQLite:</strong> <code>jdbc:sqlite:dades/projecte.db</code></p>
+</li>
+<li>
+<p><strong>PostgreSQL:</strong> <code>jdbc:postgresql://localhost:5432/nom_base_dades</code></p>
+</li>
+<li>
+<p><strong>Oracle:</strong> <code>jdbc:oracle:thin:@servidor:1521:nom_base_dades</code></p>
+</li>
 </ul>
-<p>Cal tindre també l'usuari i la contrasenya d'accés a la base de dades. També esl pot donar el cas que es llence una excepció, per tant, necessitarem posar el codi dins d'un bloc try..catch.</p>
-<p>En definitiva per tal d'establir una connexió amb la nostra base de dades en Java ho fariem al mètode <strong>setup</strong> de la següent forma:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-1-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-1-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-1-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-1-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-1-10">10</a></span>
-<span class="normal"><a href="#__codelineno-1-11">11</a></span>
-<span class="normal"><a href="#__codelineno-1-12">12</a></span>
-<span class="normal"><a href="#__codelineno-1-13">13</a></span>
-<span class="normal"><a href="#__codelineno-1-14">14</a></span>
-<span class="normal"><a href="#__codelineno-1-15">15</a></span>
-<span class="normal"><a href="#__codelineno-1-16">16</a></span>
-<span class="normal"><a href="#__codelineno-1-17">17</a></span>
-<span class="normal"><a href="#__codelineno-1-18">18</a></span>
-<span class="normal"><a href="#__codelineno-1-19">19</a></span>
-<span class="normal"><a href="#__codelineno-1-20">20</a></span>
-<span class="normal"><a href="#__codelineno-1-21">21</a></span>
-<span class="normal"><a href="#__codelineno-1-22">22</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.Connection</span><span class="p">;</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.DriverManager</span><span class="p">;</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.ResultSet</span><span class="p">;</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.SQLException</span><span class="p">;</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.Statement</span><span class="p">;</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6"></a>
-<a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="c1">//String url = "jdbc:mysql://localhost:3306/nom_base_de_dades";</span>
-<a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="n">String</span><span class="w"> </span><span class="n">url</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"jdbc:mysql://localhost:3306/instituto"</span><span class="p">;</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9"></a><span class="n">String</span><span class="w"> </span><span class="n">user</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"root"</span><span class="p">;</span>
-<a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="n">String</span><span class="w"> </span><span class="n">password</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"root"</span><span class="p">;</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="n">Connection</span><span class="w"> </span><span class="n">conn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
-<a id="__codelineno-1-12" name="__codelineno-1-12"></a>
-<a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="kt">void</span><span class="w"> </span><span class="nf">setup</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="w">    </span><span class="n">size</span><span class="p">(</span><span class="mi">400</span><span class="p">,</span><span class="w"> </span><span class="mi">400</span><span class="p">);</span>
-<a id="__codelineno-1-15" name="__codelineno-1-15"></a><span class="w">    </span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-1-16" name="__codelineno-1-16"></a><span class="w">        </span><span class="n">conn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DriverManager</span><span class="p">.</span><span class="na">getConnection</span><span class="p">(</span><span class="n">url</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">password</span><span class="p">);</span>
-<a id="__codelineno-1-17" name="__codelineno-1-17"></a><span class="w">        </span><span class="n">println</span><span class="p">(</span><span class="s">"Connexió establerta."</span><span class="p">);</span>
-<a id="__codelineno-1-18" name="__codelineno-1-18"></a><span class="w">    </span><span class="p">}</span><span class="w"> </span>
-<a id="__codelineno-1-19" name="__codelineno-1-19"></a><span class="w">	</span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">SQLException</span><span class="w"> </span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-1-20" name="__codelineno-1-20"></a><span class="w">        </span><span class="n">println</span><span class="p">(</span><span class="s">"Error de connexió: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="na">getMessage</span><span class="p">());</span>
-<a id="__codelineno-1-21" name="__codelineno-1-21"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-1-22" name="__codelineno-1-22"></a><span class="p">}</span>
-</code></pre></div></td></tr></table></div>
-<p>Arribats a aquest punt ja tindriem establerta la connexio entre la nostra aplicació i la base de dades</p>
-<h2 id="creacio-i-execucio-de-sentencies-sql">Creació i execució de sentències SQL</h2>
-<p>El següent pas, una vegada ja tenim establerta la connexió amb la nostra base de dades hem de crear un objecte <strong>Statement</strong> des del draw amb el mètode <strong>createStatement()</strong> que ens retornarà un objecte de tipus <strong>Statement</strong>.</p>
-<p>Ara hauriem de poder executar les sentències SQL que necessitem. Per poder executar sentències Sql utilitzarem el mètode <strong>executeQuery()</strong> que és un mètode que pertany a l'objecte <strong>Statement</strong> anteriorment creat. Aquest mètode ens retornarà un <strong>ResultSet</strong> què és on tindrem la informació obtinguda de la base de dades.</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-2-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-2-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-2-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-2-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-2-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-2-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-2-10">10</a></span>
-<span class="normal"><a href="#__codelineno-2-11">11</a></span>
-<span class="normal"><a href="#__codelineno-2-12">12</a></span>
-<span class="normal"><a href="#__codelineno-2-13">13</a></span>
-<span class="normal"><a href="#__codelineno-2-14">14</a></span>
-<span class="normal"><a href="#__codelineno-2-15">15</a></span>
-<span class="normal"><a href="#__codelineno-2-16">16</a></span>
-<span class="normal"><a href="#__codelineno-2-17">17</a></span>
-<span class="normal"><a href="#__codelineno-2-18">18</a></span>
-<span class="normal"><a href="#__codelineno-2-19">19</a></span>
-<span class="normal"><a href="#__codelineno-2-20">20</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="w">	</span><span class="kt">void</span><span class="w"> </span><span class="nf">draw</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="w">		</span><span class="n">background</span><span class="p">(</span><span class="mi">200</span><span class="p">);</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="w">		</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">conn</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="w">			</span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="w">				</span><span class="n">Statement</span><span class="w"> </span><span class="n">stmt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">conn</span><span class="p">.</span><span class="na">createStatement</span><span class="p">();</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="w">				</span><span class="n">String</span><span class="w"> </span><span class="n">query</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"SELECT * FROM alumno"</span><span class="p">;</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="w">				</span><span class="n">ResultSet</span><span class="w"> </span><span class="n">rs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stmt</span><span class="p">.</span><span class="na">executeQuery</span><span class="p">(</span><span class="n">query</span><span class="p">);</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8"></a>
-<a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="w">				</span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">rs</span><span class="p">.</span><span class="na">next</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="w">					</span><span class="n">String</span><span class="w"> </span><span class="n">valor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">rs</span><span class="p">.</span><span class="na">getString</span><span class="p">(</span><span class="s">"nombre"</span><span class="p">);</span>
-<a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="w">					</span><span class="n">println</span><span class="p">(</span><span class="n">valor</span><span class="p">);</span>
-<a id="__codelineno-2-12" name="__codelineno-2-12"></a><span class="w">				</span><span class="p">}</span>
-<a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="w">				</span><span class="n">rs</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
-<a id="__codelineno-2-14" name="__codelineno-2-14"></a><span class="w">				</span><span class="n">stmt</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
-<a id="__codelineno-2-15" name="__codelineno-2-15"></a><span class="w">			</span><span class="p">}</span><span class="w"> </span>
-<a id="__codelineno-2-16" name="__codelineno-2-16"></a><span class="w">			</span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">SQLException</span><span class="w"> </span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-17" name="__codelineno-2-17"></a><span class="w">				</span><span class="n">println</span><span class="p">(</span><span class="s">"Error executant la consulta: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="na">getMessage</span><span class="p">());</span>
-<a id="__codelineno-2-18" name="__codelineno-2-18"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-2-19" name="__codelineno-2-19"></a><span class="w">		</span><span class="p">}</span>
-<a id="__codelineno-2-20" name="__codelineno-2-20"></a><span class="w">	</span><span class="p">}</span>
-</code></pre></div></td></tr></table></div>
-<p>Amb les instruccions vistes als punts anteriors, ja podem connectar-nos a una base de dades i realitzar les consultes mitjançant <strong>queries</strong> però una forma més correcta d'implementar-ho seria creant una classe que s'encarregue de la interacció entre la nostra aplicació i la base de dades sense haver de posar el codi a l'esborrany principal i és en aquesta classe on posarem tots els atributs i mètodes necessaris per poder realitzar connexions a la Base de Dades de manera més eficient.</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><input id="__tabbed_1_2" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Main</label><label for="__tabbed_1_2">BDConnection</label></div>
+<h3 id="exemple-basic-de-connexio">Exemple bàsic de connexió</h3>
+<p>Com que les operacions de xarxa i bases de dades poden fallar, Java ens obliga a protegir el codi dins d'un bloc <strong><code>try...catch</code></strong> per capturar possibles <code>SQLException</code>.</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-2-1" id="__codelineno-2-1" name="__codelineno-2-1"></a>import java.sql.Connection;
+<a href="#__codelineno-2-2" id="__codelineno-2-2" name="__codelineno-2-2"></a>import java.sql.DriverManager;
+<a href="#__codelineno-2-3" id="__codelineno-2-3" name="__codelineno-2-3"></a>import java.sql.SQLException;
+<a href="#__codelineno-2-4" id="__codelineno-2-4" name="__codelineno-2-4"></a>
+<a href="#__codelineno-2-5" id="__codelineno-2-5" name="__codelineno-2-5"></a>String url = "jdbc:mysql://localhost:3306/instituto";
+<a href="#__codelineno-2-6" id="__codelineno-2-6" name="__codelineno-2-6"></a>String user = "root";
+<a href="#__codelineno-2-7" id="__codelineno-2-7" name="__codelineno-2-7"></a>String password = "root";
+<a href="#__codelineno-2-8" id="__codelineno-2-8" name="__codelineno-2-8"></a>Connection conn = null;
+<a href="#__codelineno-2-9" id="__codelineno-2-9" name="__codelineno-2-9"></a>
+<a href="#__codelineno-2-10" id="__codelineno-2-10" name="__codelineno-2-10"></a>void setup() {
+<a href="#__codelineno-2-11" id="__codelineno-2-11" name="__codelineno-2-11"></a>  size(400, 400);
+<a href="#__codelineno-2-12" id="__codelineno-2-12" name="__codelineno-2-12"></a>  try {
+<a href="#__codelineno-2-13" id="__codelineno-2-13" name="__codelineno-2-13"></a>    conn = DriverManager.getConnection(url, user, password);
+<a href="#__codelineno-2-14" id="__codelineno-2-14" name="__codelineno-2-14"></a>    println("Connexió establerta correctament.");
+<a href="#__codelineno-2-15" id="__codelineno-2-15" name="__codelineno-2-15"></a>  } catch (SQLException e) {
+<a href="#__codelineno-2-16" id="__codelineno-2-16" name="__codelineno-2-16"></a>    println("Error de connexió: " + e.getMessage());
+<a href="#__codelineno-2-17" id="__codelineno-2-17" name="__codelineno-2-17"></a>  }
+<a href="#__codelineno-2-18" id="__codelineno-2-18" name="__codelineno-2-18"></a>}
+</code></pre></div>
+<h2 id="4-execucio-de-consultes-sql-select">4. Execució de consultes SQL (<code>SELECT</code>)</h2>
+<p>Per executar una consulta de lectura (<code>SELECT</code>), creem un objecte <strong><code>Statement</code></strong> a partir de la connexió mitjançant <code>createStatement()</code> i cridem al mètode <strong><code>executeQuery()</code></strong>. Aquest mètode retorna un <strong><code>ResultSet</code></strong>, que actua com un cursor sobre les files retornades.</p>
+<div class="admonition warning">
+<p class="admonition-title">Compte amb <code>draw()</code> en Processing</p>
+</div>
+<p>En Processing, el mètode <code>draw()</code> s'executa contínuament (per defecte, 60 vegades per segon). <strong>No</strong> s'ha d'executar una consulta SQL dins de <code>draw()</code> sense control, ja que saturaries la base de dades. Fes les consultes dins de <code>setup()</code>, en esdeveniments de teclat/ratolí (<code>keyPressed()</code>, <code>mousePressed()</code>) o cridant a <code>noLoop()</code>.</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-3-1" id="__codelineno-3-1" name="__codelineno-3-1"></a>import java.sql.Connection;
+<a href="#__codelineno-3-2" id="__codelineno-3-2" name="__codelineno-3-2"></a>import java.sql.DriverManager;
+<a href="#__codelineno-3-3" id="__codelineno-3-3" name="__codelineno-3-3"></a>import java.sql.ResultSet;
+<a href="#__codelineno-3-4" id="__codelineno-3-4" name="__codelineno-3-4"></a>import java.sql.SQLException;
+<a href="#__codelineno-3-5" id="__codelineno-3-5" name="__codelineno-3-5"></a>import java.sql.Statement;
+<a href="#__codelineno-3-6" id="__codelineno-3-6" name="__codelineno-3-6"></a>
+<a href="#__codelineno-3-7" id="__codelineno-3-7" name="__codelineno-3-7"></a>String url = "jdbc:mysql://localhost:3306/instituto";
+<a href="#__codelineno-3-8" id="__codelineno-3-8" name="__codelineno-3-8"></a>String user = "root";
+<a href="#__codelineno-3-9" id="__codelineno-3-9" name="__codelineno-3-9"></a>String password = "root";
+<a href="#__codelineno-3-10" id="__codelineno-3-10" name="__codelineno-3-10"></a>Connection conn = null;
+<a href="#__codelineno-3-11" id="__codelineno-3-11" name="__codelineno-3-11"></a>
+<a href="#__codelineno-3-12" id="__codelineno-3-12" name="__codelineno-3-12"></a>void setup() {
+<a href="#__codelineno-3-13" id="__codelineno-3-13" name="__codelineno-3-13"></a>  size(400, 400);
+<a href="#__codelineno-3-14" id="__codelineno-3-14" name="__codelineno-3-14"></a>  noLoop(); // Evitem que draw() s'execute en bucle infinit
+<a href="#__codelineno-3-15" id="__codelineno-3-15" name="__codelineno-3-15"></a>
+<a href="#__codelineno-3-16" id="__codelineno-3-16" name="__codelineno-3-16"></a>  try {
+<a href="#__codelineno-3-17" id="__codelineno-3-17" name="__codelineno-3-17"></a>    conn = DriverManager.getConnection(url, user, password);
+<a href="#__codelineno-3-18" id="__codelineno-3-18" name="__codelineno-3-18"></a>    println("Connexió establerta.");
+<a href="#__codelineno-3-19" id="__codelineno-3-19" name="__codelineno-3-19"></a>
+<a href="#__codelineno-3-20" id="__codelineno-3-20" name="__codelineno-3-20"></a>    Statement stmt = conn.createStatement();
+<a href="#__codelineno-3-21" id="__codelineno-3-21" name="__codelineno-3-21"></a>    String query = "SELECT nom, cognom1, edat FROM alumno";
+<a href="#__codelineno-3-22" id="__codelineno-3-22" name="__codelineno-3-22"></a>    ResultSet rs = stmt.executeQuery(query);
+<a href="#__codelineno-3-23" id="__codelineno-3-23" name="__codelineno-3-23"></a>
+<a href="#__codelineno-3-24" id="__codelineno-3-24" name="__codelineno-3-24"></a>    while (rs.next()) {
+<a href="#__codelineno-3-25" id="__codelineno-3-25" name="__codelineno-3-25"></a>      String nom = rs.getString("nom");
+<a href="#__codelineno-3-26" id="__codelineno-3-26" name="__codelineno-3-26"></a>      String cognom = rs.getString("cognom1");
+<a href="#__codelineno-3-27" id="__codelineno-3-27" name="__codelineno-3-27"></a>      int edat = rs.getInt("edat");
+<a href="#__codelineno-3-28" id="__codelineno-3-28" name="__codelineno-3-28"></a>      println(nom + " " + cognom + " - " + edat + " anys");
+<a href="#__codelineno-3-29" id="__codelineno-3-29" name="__codelineno-3-29"></a>    }
+<a href="#__codelineno-3-30" id="__codelineno-3-30" name="__codelineno-3-30"></a>
+<a href="#__codelineno-3-31" id="__codelineno-3-31" name="__codelineno-3-31"></a>    rs.close();
+<a href="#__codelineno-3-32" id="__codelineno-3-32" name="__codelineno-3-32"></a>    stmt.close();
+<a href="#__codelineno-3-33" id="__codelineno-3-33" name="__codelineno-3-33"></a>    conn.close();
+<a href="#__codelineno-3-34" id="__codelineno-3-34" name="__codelineno-3-34"></a>    println("Connexió tancada.");
+<a href="#__codelineno-3-35" id="__codelineno-3-35" name="__codelineno-3-35"></a>  } catch (SQLException e) {
+<a href="#__codelineno-3-36" id="__codelineno-3-36" name="__codelineno-3-36"></a>    println("Error SQL: " + e.getMessage());
+<a href="#__codelineno-3-37" id="__codelineno-3-37" name="__codelineno-3-37"></a>  }
+<a href="#__codelineno-3-38" id="__codelineno-3-38" name="__codelineno-3-38"></a>}
+</code></pre></div>
+<h2 id="5-inserir-modificar-i-esborrar-dades-insert-update-delete">5. Inserir, modificar i esborrar dades (<code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>)</h2>
+<p>Quan la sentència SQL no retorna files (com <code>INSERT</code>, <code>UPDATE</code> o <code>DELETE</code>), utilitzem el mètode <strong><code>executeUpdate()</code></strong>, que retorna un enter (<code>int</code>) indicant el nombre de files afectades.</p>
+<p>A més, per evitar errors de format i prevenir atacs d'<strong>injecció SQL</strong>, la bona pràctica és utilitzar sempre <strong><code>PreparedStatement</code></strong> amb interrogants (<code>?</code>) com a marcadors de posició.</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-4-1" id="__codelineno-4-1" name="__codelineno-4-1"></a>// 1. INSERIR (CREATE)
+<a href="#__codelineno-4-2" id="__codelineno-4-2" name="__codelineno-4-2"></a>void inserirAlumne(Connection conn, String nom, String cognom, int edat) {
+<a href="#__codelineno-4-3" id="__codelineno-4-3" name="__codelineno-4-3"></a>  String sql = "INSERT INTO alumno (nom, cognom1, edat) VALUES (?, ?, ?)";
+<a href="#__codelineno-4-4" id="__codelineno-4-4" name="__codelineno-4-4"></a>  try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
+<a href="#__codelineno-4-5" id="__codelineno-4-5" name="__codelineno-4-5"></a>    pstmt.setString(1, nom);
+<a href="#__codelineno-4-6" id="__codelineno-4-6" name="__codelineno-4-6"></a>    pstmt.setString(2, cognom);
+<a href="#__codelineno-4-7" id="__codelineno-4-7" name="__codelineno-4-7"></a>    pstmt.setInt(3, edat);
+<a href="#__codelineno-4-8" id="__codelineno-4-8" name="__codelineno-4-8"></a>
+<a href="#__codelineno-4-9" id="__codelineno-4-9" name="__codelineno-4-9"></a>    int files = pstmt.executeUpdate();
+<a href="#__codelineno-4-10" id="__codelineno-4-10" name="__codelineno-4-10"></a>    println("Files inserides: " + files);
+<a href="#__codelineno-4-11" id="__codelineno-4-11" name="__codelineno-4-11"></a>  } catch (SQLException e) {
+<a href="#__codelineno-4-12" id="__codelineno-4-12" name="__codelineno-4-12"></a>    println("Error inserint: " + e.getMessage());
+<a href="#__codelineno-4-13" id="__codelineno-4-13" name="__codelineno-4-13"></a>  }
+<a href="#__codelineno-4-14" id="__codelineno-4-14" name="__codelineno-4-14"></a>}
+<a href="#__codelineno-4-15" id="__codelineno-4-15" name="__codelineno-4-15"></a>
+<a href="#__codelineno-4-16" id="__codelineno-4-16" name="__codelineno-4-16"></a>// 2. MODIFICAR (UPDATE)
+<a href="#__codelineno-4-17" id="__codelineno-4-17" name="__codelineno-4-17"></a>void actualitzarEdat(Connection conn, int idAlumne, int novaEdat) {
+<a href="#__codelineno-4-18" id="__codelineno-4-18" name="__codelineno-4-18"></a>  String sql = "UPDATE alumno SET edat = ? WHERE id = ?";
+<a href="#__codelineno-4-19" id="__codelineno-4-19" name="__codelineno-4-19"></a>  try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
+<a href="#__codelineno-4-20" id="__codelineno-4-20" name="__codelineno-4-20"></a>    pstmt.setInt(1, novaEdat);
+<a href="#__codelineno-4-21" id="__codelineno-4-21" name="__codelineno-4-21"></a>    pstmt.setInt(2, idAlumne);
+<a href="#__codelineno-4-22" id="__codelineno-4-22" name="__codelineno-4-22"></a>
+<a href="#__codelineno-4-23" id="__codelineno-4-23" name="__codelineno-4-23"></a>    int files = pstmt.executeUpdate();
+<a href="#__codelineno-4-24" id="__codelineno-4-24" name="__codelineno-4-24"></a>    println("Files actualitzades: " + files);
+<a href="#__codelineno-4-25" id="__codelineno-4-25" name="__codelineno-4-25"></a>  } catch (SQLException e) {
+<a href="#__codelineno-4-26" id="__codelineno-4-26" name="__codelineno-4-26"></a>    println("Error actualitzant: " + e.getMessage());
+<a href="#__codelineno-4-27" id="__codelineno-4-27" name="__codelineno-4-27"></a>  }
+<a href="#__codelineno-4-28" id="__codelineno-4-28" name="__codelineno-4-28"></a>}
+<a href="#__codelineno-4-29" id="__codelineno-4-29" name="__codelineno-4-29"></a>
+<a href="#__codelineno-4-30" id="__codelineno-4-30" name="__codelineno-4-30"></a>// 3. ESBORRAR (DELETE)
+<a href="#__codelineno-4-31" id="__codelineno-4-31" name="__codelineno-4-31"></a>void eliminarAlumne(Connection conn, int idAlumne) {
+<a href="#__codelineno-4-32" id="__codelineno-4-32" name="__codelineno-4-32"></a>  String sql = "DELETE FROM alumno WHERE id = ?";
+<a href="#__codelineno-4-33" id="__codelineno-4-33" name="__codelineno-4-33"></a>  try (PreparedStatement pstmt = conn.prepareStatement(sql)) {
+<a href="#__codelineno-4-34" id="__codelineno-4-34" name="__codelineno-4-34"></a>    pstmt.setInt(1, idAlumne);
+<a href="#__codelineno-4-35" id="__codelineno-4-35" name="__codelineno-4-35"></a>
+<a href="#__codelineno-4-36" id="__codelineno-4-36" name="__codelineno-4-36"></a>    int files = pstmt.executeUpdate();
+<a href="#__codelineno-4-37" id="__codelineno-4-37" name="__codelineno-4-37"></a>    println("Files eliminades: " + files);
+<a href="#__codelineno-4-38" id="__codelineno-4-38" name="__codelineno-4-38"></a>  } catch (SQLException e) {
+<a href="#__codelineno-4-39" id="__codelineno-4-39" name="__codelineno-4-39"></a>    println("Error eliminant: " + e.getMessage());
+<a href="#__codelineno-4-40" id="__codelineno-4-40" name="__codelineno-4-40"></a>  }
+<a href="#__codelineno-4-41" id="__codelineno-4-41" name="__codelineno-4-41"></a>}
+</code></pre></div>
+<div class="admonition info">
+<p class="admonition-title">Bloc <code>try-with-resources</code></p>
+</div>
+<p>En l'exemple anterior, <code>try (PreparedStatement pstmt = ...)</code> tanca automàticament l'objecte <code>pstmt</code> en finalitzar el bloc, fins i tot si es produeix una excepció.</p>
+<h2 id="6-encapsulacio-en-una-classe-de-connexio-bdconnection">6. Encapsulació en una classe de connexió (<code>BDConnection</code>)</h2>
+<p>Posar tot el codi SQL dins del fitxer principal (<code>.pde</code>) dificulta el manteniment. Una pràctica molt més neta i modular és crear una classe específica (per exemple, <code>BDConnection</code>) que s'encarregue de la connexió i de les consultes.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:1"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="__tabbed_1_1">Main</label></div>
 <div class="tabbed-content">
-<div class="tabbed-block">
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-3-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-3-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-3-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-3-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-3-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-3-10">10</a></span>
-<span class="normal"><a href="#__codelineno-3-11">11</a></span>
-<span class="normal"><a href="#__codelineno-3-12">12</a></span>
-<span class="normal"><a href="#__codelineno-3-13">13</a></span>
-<span class="normal"><a href="#__codelineno-3-14">14</a></span>
-<span class="normal"><a href="#__codelineno-3-15">15</a></span>
-<span class="normal"><a href="#__codelineno-3-16">16</a></span>
-<span class="normal"><a href="#__codelineno-3-17">17</a></span>
-<span class="normal"><a href="#__codelineno-3-18">18</a></span>
-<span class="normal"><a href="#__codelineno-3-19">19</a></span>
-<span class="normal"><a href="#__codelineno-3-20">20</a></span>
-<span class="normal"><a href="#__codelineno-3-21">21</a></span>
-<span class="normal"><a href="#__codelineno-3-22">22</a></span>
-<span class="normal"><a href="#__codelineno-3-23">23</a></span>
-<span class="normal"><a href="#__codelineno-3-24">24</a></span>
-<span class="normal"><a href="#__codelineno-3-25">25</a></span>
-<span class="normal"><a href="#__codelineno-3-26">26</a></span>
-<span class="normal"><a href="#__codelineno-3-27">27</a></span>
-<span class="normal"><a href="#__codelineno-3-28">28</a></span>
-<span class="normal"><a href="#__codelineno-3-29">29</a></span>
-<span class="normal"><a href="#__codelineno-3-30">30</a></span>
-<span class="normal"><a href="#__codelineno-3-31">31</a></span>
-<span class="normal"><a href="#__codelineno-3-32">32</a></span>
-<span class="normal"><a href="#__codelineno-3-33">33</a></span>
-<span class="normal"><a href="#__codelineno-3-34">34</a></span>
-<span class="normal"><a href="#__codelineno-3-35">35</a></span>
-<span class="normal"><a href="#__codelineno-3-36">36</a></span>
-<span class="normal"><a href="#__codelineno-3-37">37</a></span>
-<span class="normal"><a href="#__codelineno-3-38">38</a></span>
-<span class="normal"><a href="#__codelineno-3-39">39</a></span>
-<span class="normal"><a href="#__codelineno-3-40">40</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.Connection</span><span class="p">;</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.DriverManager</span><span class="p">;</span>
-<a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.ResultSet</span><span class="p">;</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.SQLException</span><span class="p">;</span>
-<a id="__codelineno-3-5" name="__codelineno-3-5"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.Statement</span><span class="p">;</span>
-<a id="__codelineno-3-6" name="__codelineno-3-6"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">javax.swing.JFrame</span><span class="p">;</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">javax.swing.JScrollPane</span><span class="p">;</span>
-<a id="__codelineno-3-8" name="__codelineno-3-8"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">javax.swing.JTable</span><span class="p">;</span>
-<a id="__codelineno-3-9" name="__codelineno-3-9"></a>
-<a id="__codelineno-3-10" name="__codelineno-3-10"></a><span class="w">	</span><span class="n">BDConnection</span><span class="w"> </span><span class="n">bdCon</span><span class="p">;</span>
-<a id="__codelineno-3-11" name="__codelineno-3-11"></a><span class="w">	</span><span class="n">String</span><span class="w"> </span><span class="n">url</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"jdbc:mysql://localhost:3306/Alumnes"</span><span class="p">;</span>
-<a id="__codelineno-3-12" name="__codelineno-3-12"></a><span class="w">	</span><span class="n">String</span><span class="w"> </span><span class="n">user</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"root"</span><span class="p">;</span>
-<a id="__codelineno-3-13" name="__codelineno-3-13"></a><span class="w">	</span><span class="n">String</span><span class="w"> </span><span class="n">password</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"password"</span><span class="p">;</span>
-<a id="__codelineno-3-14" name="__codelineno-3-14"></a>
-<a id="__codelineno-3-15" name="__codelineno-3-15"></a><span class="w">	</span><span class="kt">void</span><span class="w"> </span><span class="nf">setup</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-16" name="__codelineno-3-16"></a><span class="w">		</span><span class="n">size</span><span class="p">(</span><span class="mi">400</span><span class="p">,</span><span class="w"> </span><span class="mi">400</span><span class="p">);</span>
-<a id="__codelineno-3-17" name="__codelineno-3-17"></a><span class="w">		</span><span class="n">bdCon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">BDConnection</span><span class="w"> </span><span class="p">(</span><span class="n">url</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">password</span><span class="p">);</span>
-<a id="__codelineno-3-18" name="__codelineno-3-18"></a><span class="w">	</span><span class="p">}</span>
-<a id="__codelineno-3-19" name="__codelineno-3-19"></a>
-<a id="__codelineno-3-20" name="__codelineno-3-20"></a><span class="w">	</span><span class="kt">void</span><span class="w"> </span><span class="nf">draw</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-21" name="__codelineno-3-21"></a><span class="w">		</span><span class="n">background</span><span class="p">(</span><span class="mi">200</span><span class="p">);</span>
-<a id="__codelineno-3-22" name="__codelineno-3-22"></a>
-<a id="__codelineno-3-23" name="__codelineno-3-23"></a><span class="w">		</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">bdCon</span><span class="p">.</span><span class="na">isConnected</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-24" name="__codelineno-3-24"></a><span class="w">			</span><span class="n">String</span><span class="w"> </span><span class="n">strQuery</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"SELECT * FROM Alumnes"</span><span class="p">;</span>
-<a id="__codelineno-3-25" name="__codelineno-3-25"></a><span class="w">			</span><span class="n">ResultSet</span><span class="w"> </span><span class="n">rs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">bdCon</span><span class="p">.</span><span class="na">executeQuery</span><span class="p">(</span><span class="n">strQuery</span><span class="p">);</span>
-<a id="__codelineno-3-26" name="__codelineno-3-26"></a><span class="w">	</span>
-<a id="__codelineno-3-27" name="__codelineno-3-27"></a><span class="w">			</span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-28" name="__codelineno-3-28"></a><span class="w">				</span><span class="k">while</span><span class="p">(</span><span class="n">rs</span><span class="p">.</span><span class="na">next</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-29" name="__codelineno-3-29"></a><span class="w">					</span><span class="n">String</span><span class="w"> </span><span class="n">nom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">rs</span><span class="p">.</span><span class="na">getString</span><span class="p">(</span><span class="s">"Nom"</span><span class="p">);</span>
-<a id="__codelineno-3-30" name="__codelineno-3-30"></a><span class="w">					</span><span class="n">String</span><span class="w"> </span><span class="n">co1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">rs</span><span class="p">.</span><span class="na">getString</span><span class="p">(</span><span class="s">"Cognom 1"</span><span class="p">);</span>
-<a id="__codelineno-3-31" name="__codelineno-3-31"></a><span class="w">					</span><span class="n">String</span><span class="w"> </span><span class="n">co2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">rs</span><span class="p">.</span><span class="na">getString</span><span class="p">(</span><span class="s">"Cognom 2"</span><span class="p">);</span>
-<a id="__codelineno-3-32" name="__codelineno-3-32"></a><span class="w">					</span><span class="n">println</span><span class="p">(</span><span class="n">nom</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">co1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">" "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">co2</span><span class="p">);</span>
-<a id="__codelineno-3-33" name="__codelineno-3-33"></a><span class="w">				</span><span class="p">}</span>
-<a id="__codelineno-3-34" name="__codelineno-3-34"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-3-35" name="__codelineno-3-35"></a><span class="w">			</span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">SQLException</span><span class="w"> </span><span class="n">ex</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-3-36" name="__codelineno-3-36"></a><span class="w">				</span><span class="n">println</span><span class="p">(</span><span class="n">ex</span><span class="p">.</span><span class="na">getMessage</span><span class="p">());</span>
-<a id="__codelineno-3-37" name="__codelineno-3-37"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-3-38" name="__codelineno-3-38"></a><span class="w">			</span><span class="n">bdCon</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
-<a id="__codelineno-3-39" name="__codelineno-3-39"></a><span class="w">		</span><span class="p">}</span>
-<a id="__codelineno-3-40" name="__codelineno-3-40"></a><span class="w">	</span><span class="p">}</span>
-</code></pre></div></td></tr></table></div>
+<div class="tabbed-block"></div>
 </div>
-<div class="tabbed-block">
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-4-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-4-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-4-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-4-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-4-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-4-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-4-10">10</a></span>
-<span class="normal"><a href="#__codelineno-4-11">11</a></span>
-<span class="normal"><a href="#__codelineno-4-12">12</a></span>
-<span class="normal"><a href="#__codelineno-4-13">13</a></span>
-<span class="normal"><a href="#__codelineno-4-14">14</a></span>
-<span class="normal"><a href="#__codelineno-4-15">15</a></span>
-<span class="normal"><a href="#__codelineno-4-16">16</a></span>
-<span class="normal"><a href="#__codelineno-4-17">17</a></span>
-<span class="normal"><a href="#__codelineno-4-18">18</a></span>
-<span class="normal"><a href="#__codelineno-4-19">19</a></span>
-<span class="normal"><a href="#__codelineno-4-20">20</a></span>
-<span class="normal"><a href="#__codelineno-4-21">21</a></span>
-<span class="normal"><a href="#__codelineno-4-22">22</a></span>
-<span class="normal"><a href="#__codelineno-4-23">23</a></span>
-<span class="normal"><a href="#__codelineno-4-24">24</a></span>
-<span class="normal"><a href="#__codelineno-4-25">25</a></span>
-<span class="normal"><a href="#__codelineno-4-26">26</a></span>
-<span class="normal"><a href="#__codelineno-4-27">27</a></span>
-<span class="normal"><a href="#__codelineno-4-28">28</a></span>
-<span class="normal"><a href="#__codelineno-4-29">29</a></span>
-<span class="normal"><a href="#__codelineno-4-30">30</a></span>
-<span class="normal"><a href="#__codelineno-4-31">31</a></span>
-<span class="normal"><a href="#__codelineno-4-32">32</a></span>
-<span class="normal"><a href="#__codelineno-4-33">33</a></span>
-<span class="normal"><a href="#__codelineno-4-34">34</a></span>
-<span class="normal"><a href="#__codelineno-4-35">35</a></span>
-<span class="normal"><a href="#__codelineno-4-36">36</a></span>
-<span class="normal"><a href="#__codelineno-4-37">37</a></span>
-<span class="normal"><a href="#__codelineno-4-38">38</a></span>
-<span class="normal"><a href="#__codelineno-4-39">39</a></span>
-<span class="normal"><a href="#__codelineno-4-40">40</a></span>
-<span class="normal"><a href="#__codelineno-4-41">41</a></span>
-<span class="normal"><a href="#__codelineno-4-42">42</a></span>
-<span class="normal"><a href="#__codelineno-4-43">43</a></span>
-<span class="normal"><a href="#__codelineno-4-44">44</a></span>
-<span class="normal"><a href="#__codelineno-4-45">45</a></span>
-<span class="normal"><a href="#__codelineno-4-46">46</a></span>
-<span class="normal"><a href="#__codelineno-4-47">47</a></span>
-<span class="normal"><a href="#__codelineno-4-48">48</a></span>
-<span class="normal"><a href="#__codelineno-4-49">49</a></span>
-<span class="normal"><a href="#__codelineno-4-50">50</a></span>
-<span class="normal"><a href="#__codelineno-4-51">51</a></span>
-<span class="normal"><a href="#__codelineno-4-52">52</a></span>
-<span class="normal"><a href="#__codelineno-4-53">53</a></span>
-<span class="normal"><a href="#__codelineno-4-54">54</a></span>
-<span class="normal"><a href="#__codelineno-4-55">55</a></span>
-<span class="normal"><a href="#__codelineno-4-56">56</a></span>
-<span class="normal"><a href="#__codelineno-4-57">57</a></span>
-<span class="normal"><a href="#__codelineno-4-58">58</a></span>
-<span class="normal"><a href="#__codelineno-4-59">59</a></span>
-<span class="normal"><a href="#__codelineno-4-60">60</a></span>
-<span class="normal"><a href="#__codelineno-4-61">61</a></span>
-<span class="normal"><a href="#__codelineno-4-62">62</a></span>
-<span class="normal"><a href="#__codelineno-4-63">63</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.Connection</span><span class="p">;</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.DriverManager</span><span class="p">;</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.ResultSet</span><span class="p">;</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.SQLException</span><span class="p">;</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5"></a><span class="w">	</span><span class="kn">import</span><span class="w"> </span><span class="nn">java.sql.Statement</span><span class="p">;</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6"></a>
-<a id="__codelineno-4-7" name="__codelineno-4-7"></a><span class="w">	</span><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">BDConnection</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8"></a><span class="w">		</span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">url</span><span class="p">;</span>
-<a id="__codelineno-4-9" name="__codelineno-4-9"></a><span class="w">		</span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">usr</span><span class="p">;</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10"></a><span class="w">		</span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">pwd</span><span class="p">;</span>
-<a id="__codelineno-4-11" name="__codelineno-4-11"></a><span class="w">		</span><span class="kd">private</span><span class="w"> </span><span class="n">Connection</span><span class="w"> </span><span class="n">con</span><span class="p">;</span>
-<a id="__codelineno-4-12" name="__codelineno-4-12"></a><span class="w">		</span><span class="kd">private</span><span class="w"> </span><span class="n">Statement</span><span class="w"> </span><span class="n">stmt</span><span class="p">;</span>
-<a id="__codelineno-4-13" name="__codelineno-4-13"></a>
-<a id="__codelineno-4-14" name="__codelineno-4-14"></a><span class="w">		</span><span class="kd">public</span><span class="w"> </span><span class="nf">BDConnection</span><span class="w"> </span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">strURL</span><span class="p">,</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">strUSR</span><span class="p">,</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">strPWD</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-15" name="__codelineno-4-15"></a><span class="w">			</span><span class="k">this</span><span class="p">.</span><span class="na">url</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">strURL</span><span class="p">;</span>
-<a id="__codelineno-4-16" name="__codelineno-4-16"></a><span class="w">			</span><span class="k">this</span><span class="p">.</span><span class="na">usr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">strUSR</span><span class="p">;</span>
-<a id="__codelineno-4-17" name="__codelineno-4-17"></a><span class="w">			</span><span class="k">this</span><span class="p">.</span><span class="na">pwd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">strPWD</span><span class="p">;</span>
-<a id="__codelineno-4-18" name="__codelineno-4-18"></a>
-<a id="__codelineno-4-19" name="__codelineno-4-19"></a><span class="w">			</span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-20" name="__codelineno-4-20"></a><span class="w">    			</span><span class="k">this</span><span class="p">.</span><span class="na">con</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DriverManager</span><span class="p">.</span><span class="na">getConnection</span><span class="p">(</span><span class="n">url</span><span class="p">,</span><span class="w"> </span><span class="n">user</span><span class="p">,</span><span class="w"> </span><span class="n">password</span><span class="p">);</span>
-<a id="__codelineno-4-21" name="__codelineno-4-21"></a><span class="w">    			</span><span class="n">println</span><span class="p">(</span><span class="s">"Connexió establerta."</span><span class="p">);</span>
-<a id="__codelineno-4-22" name="__codelineno-4-22"></a><span class="w">			</span><span class="p">}</span><span class="w"> </span>
-<a id="__codelineno-4-23" name="__codelineno-4-23"></a><span class="w">			</span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">SQLException</span><span class="w"> </span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-24" name="__codelineno-4-24"></a><span class="w">    			</span><span class="n">println</span><span class="p">(</span><span class="s">"Error de connexió: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="na">getMessage</span><span class="p">());</span>
-<a id="__codelineno-4-25" name="__codelineno-4-25"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-4-26" name="__codelineno-4-26"></a><span class="w">		</span><span class="p">}</span>
-<a id="__codelineno-4-27" name="__codelineno-4-27"></a>
-<a id="__codelineno-4-28" name="__codelineno-4-28"></a><span class="w">		</span><span class="kd">public</span><span class="w"> </span><span class="n">ResultSet</span><span class="w"> </span><span class="nf">executeQuery</span><span class="w"> </span><span class="p">(</span><span class="n">String</span><span class="w"> </span><span class="n">strQuery</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-29" name="__codelineno-4-29"></a><span class="w">			</span><span class="n">ResultSet</span><span class="w"> </span><span class="n">rs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
-<a id="__codelineno-4-30" name="__codelineno-4-30"></a><span class="w">			</span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-31" name="__codelineno-4-31"></a><span class="w">  				</span><span class="n">stmt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">con</span><span class="p">.</span><span class="na">createStatement</span><span class="p">();</span>
-<a id="__codelineno-4-32" name="__codelineno-4-32"></a><span class="w">  				</span><span class="n">rs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stmt</span><span class="p">.</span><span class="na">executeQuery</span><span class="p">(</span><span class="n">strQuery</span><span class="p">);</span><span class="w">        </span>
-<a id="__codelineno-4-33" name="__codelineno-4-33"></a><span class="w">			</span><span class="p">}</span><span class="w"> </span>
-<a id="__codelineno-4-34" name="__codelineno-4-34"></a><span class="w">			</span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">SQLException</span><span class="w"> </span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-35" name="__codelineno-4-35"></a><span class="w">  				</span><span class="n">println</span><span class="p">(</span><span class="s">"Error executant la consulta: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="na">getMessage</span><span class="p">());</span>
-<a id="__codelineno-4-36" name="__codelineno-4-36"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-4-37" name="__codelineno-4-37"></a><span class="w">			</span><span class="k">return</span><span class="w"> </span><span class="n">rs</span><span class="p">;</span>
-<a id="__codelineno-4-38" name="__codelineno-4-38"></a><span class="w">		</span><span class="p">}</span>
-<a id="__codelineno-4-39" name="__codelineno-4-39"></a>
-<a id="__codelineno-4-40" name="__codelineno-4-40"></a><span class="w">		</span><span class="kd">public</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">isConnected</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-41" name="__codelineno-4-41"></a><span class="w">			</span><span class="kt">boolean</span><span class="w"> </span><span class="n">bConnected</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
-<a id="__codelineno-4-42" name="__codelineno-4-42"></a>
-<a id="__codelineno-4-43" name="__codelineno-4-43"></a><span class="w">			</span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-44" name="__codelineno-4-44"></a><span class="w">  				</span><span class="n">bConnected</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">!</span><span class="k">this</span><span class="p">.</span><span class="na">con</span><span class="p">.</span><span class="na">isClosed</span><span class="p">();</span>
-<a id="__codelineno-4-45" name="__codelineno-4-45"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-4-46" name="__codelineno-4-46"></a><span class="w">			</span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">SQLException</span><span class="w"> </span><span class="n">ex</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-47" name="__codelineno-4-47"></a><span class="w">  				</span><span class="n">println</span><span class="p">(</span><span class="s">"Error en BDConnection.isConnected()"</span><span class="p">);</span>
-<a id="__codelineno-4-48" name="__codelineno-4-48"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-4-49" name="__codelineno-4-49"></a><span class="w">			</span><span class="k">return</span><span class="w"> </span><span class="n">bConnected</span><span class="p">;</span>
-<a id="__codelineno-4-50" name="__codelineno-4-50"></a><span class="w">		</span><span class="p">}</span>
-<a id="__codelineno-4-51" name="__codelineno-4-51"></a>
-<a id="__codelineno-4-52" name="__codelineno-4-52"></a><span class="w">		</span><span class="kd">public</span><span class="w"> </span><span class="kt">boolean</span><span class="w"> </span><span class="nf">close</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-53" name="__codelineno-4-53"></a><span class="w">			</span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-54" name="__codelineno-4-54"></a><span class="w">  				</span><span class="k">this</span><span class="p">.</span><span class="na">con</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
-<a id="__codelineno-4-55" name="__codelineno-4-55"></a><span class="w">  				</span><span class="n">println</span><span class="p">(</span><span class="s">"Connexió tancada."</span><span class="p">);</span>
-<a id="__codelineno-4-56" name="__codelineno-4-56"></a><span class="w">  				</span><span class="k">return</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
-<a id="__codelineno-4-57" name="__codelineno-4-57"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-4-58" name="__codelineno-4-58"></a><span class="w">			</span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">SQLException</span><span class="w"> </span><span class="n">e</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-59" name="__codelineno-4-59"></a><span class="w">  				</span><span class="n">println</span><span class="p">(</span><span class="s">"Error tancant la connexió: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="na">getMessage</span><span class="p">());</span>
-<a id="__codelineno-4-60" name="__codelineno-4-60"></a><span class="w">  				</span><span class="k">return</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
-<a id="__codelineno-4-61" name="__codelineno-4-61"></a><span class="w">			</span><span class="p">}</span>
-<a id="__codelineno-4-62" name="__codelineno-4-62"></a><span class="w">		</span><span class="p">}</span>
-<a id="__codelineno-4-63" name="__codelineno-4-63"></a><span class="w">	</span><span class="p">}</span>
-</code></pre></div></td></tr></table></div>
+</input></div>
+<p>```java linenums="1"
+import java.sql.ResultSet;
+import java.sql.SQLException;</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-5-1" id="__codelineno-5-1" name="__codelineno-5-1"></a>BDConnection bdCon;
+<a href="#__codelineno-5-2" id="__codelineno-5-2" name="__codelineno-5-2"></a>String url = "jdbc:mysql://localhost:3306/Alumnes";
+<a href="#__codelineno-5-3" id="__codelineno-5-3" name="__codelineno-5-3"></a>String user = "root";
+<a href="#__codelineno-5-4" id="__codelineno-5-4" name="__codelineno-5-4"></a>String password = "password";
+<a href="#__codelineno-5-5" id="__codelineno-5-5" name="__codelineno-5-5"></a>
+<a href="#__codelineno-5-6" id="__codelineno-5-6" name="__codelineno-5-6"></a>void setup() {
+<a href="#__codelineno-5-7" id="__codelineno-5-7" name="__codelineno-5-7"></a>  size(400, 400);
+<a href="#__codelineno-5-8" id="__codelineno-5-8" name="__codelineno-5-8"></a>  noLoop();
+<a href="#__codelineno-5-9" id="__codelineno-5-9" name="__codelineno-5-9"></a>
+<a href="#__codelineno-5-10" id="__codelineno-5-10" name="__codelineno-5-10"></a>  bdCon = new BDConnection(url, user, password);
+<a href="#__codelineno-5-11" id="__codelineno-5-11" name="__codelineno-5-11"></a>
+<a href="#__codelineno-5-12" id="__codelineno-5-12" name="__codelineno-5-12"></a>  if (bdCon.isConnected()) {
+<a href="#__codelineno-5-13" id="__codelineno-5-13" name="__codelineno-5-13"></a>    String strQuery = "SELECT Nom, Cognom1, Cognom2 FROM Alumnes";
+<a href="#__codelineno-5-14" id="__codelineno-5-14" name="__codelineno-5-14"></a>    ResultSet rs = bdCon.executeQuery(strQuery);
+<a href="#__codelineno-5-15" id="__codelineno-5-15" name="__codelineno-5-15"></a>
+<a href="#__codelineno-5-16" id="__codelineno-5-16" name="__codelineno-5-16"></a>    try {
+<a href="#__codelineno-5-17" id="__codelineno-5-17" name="__codelineno-5-17"></a>      while (rs != null &amp;&amp; rs.next()) {
+<a href="#__codelineno-5-18" id="__codelineno-5-18" name="__codelineno-5-18"></a>        String nom = rs.getString("Nom");
+<a href="#__codelineno-5-19" id="__codelineno-5-19" name="__codelineno-5-19"></a>        String co1 = rs.getString("Cognom1");
+<a href="#__codelineno-5-20" id="__codelineno-5-20" name="__codelineno-5-20"></a>        String co2 = rs.getString("Cognom2");
+<a href="#__codelineno-5-21" id="__codelineno-5-21" name="__codelineno-5-21"></a>        println(nom + " " + co1 + " " + co2);
+<a href="#__codelineno-5-22" id="__codelineno-5-22" name="__codelineno-5-22"></a>      }
+<a href="#__codelineno-5-23" id="__codelineno-5-23" name="__codelineno-5-23"></a>      if (rs != null) rs.close();
+<a href="#__codelineno-5-24" id="__codelineno-5-24" name="__codelineno-5-24"></a>    } catch (SQLException ex) {
+<a href="#__codelineno-5-25" id="__codelineno-5-25" name="__codelineno-5-25"></a>      println("Error llegint resultats: " + ex.getMessage());
+<a href="#__codelineno-5-26" id="__codelineno-5-26" name="__codelineno-5-26"></a>    }
+<a href="#__codelineno-5-27" id="__codelineno-5-27" name="__codelineno-5-27"></a>
+<a href="#__codelineno-5-28" id="__codelineno-5-28" name="__codelineno-5-28"></a>    bdCon.close();
+<a href="#__codelineno-5-29" id="__codelineno-5-29" name="__codelineno-5-29"></a>  }
+<a href="#__codelineno-5-30" id="__codelineno-5-30" name="__codelineno-5-30"></a>}
+<a href="#__codelineno-5-31" id="__codelineno-5-31" name="__codelineno-5-31"></a>```
+</code></pre></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:1"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="__tabbed_2_1">BDConnection</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block"></div>
 </div>
+</input></div>
+<p>```java linenums="1"
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-6-1" id="__codelineno-6-1" name="__codelineno-6-1"></a>public class BDConnection {
+<a href="#__codelineno-6-2" id="__codelineno-6-2" name="__codelineno-6-2"></a>  private String url;
+<a href="#__codelineno-6-3" id="__codelineno-6-3" name="__codelineno-6-3"></a>  private String usr;
+<a href="#__codelineno-6-4" id="__codelineno-6-4" name="__codelineno-6-4"></a>  private String pwd;
+<a href="#__codelineno-6-5" id="__codelineno-6-5" name="__codelineno-6-5"></a>  private Connection con;
+<a href="#__codelineno-6-6" id="__codelineno-6-6" name="__codelineno-6-6"></a>  private Statement stmt;
+<a href="#__codelineno-6-7" id="__codelineno-6-7" name="__codelineno-6-7"></a>
+<a href="#__codelineno-6-8" id="__codelineno-6-8" name="__codelineno-6-8"></a>  public BDConnection(String strURL, String strUSR, String strPWD) {
+<a href="#__codelineno-6-9" id="__codelineno-6-9" name="__codelineno-6-9"></a>    this.url = strURL;
+<a href="#__codelineno-6-10" id="__codelineno-6-10" name="__codelineno-6-10"></a>    this.usr = strUSR;
+<a href="#__codelineno-6-11" id="__codelineno-6-11" name="__codelineno-6-11"></a>    this.pwd = strPWD;
+<a href="#__codelineno-6-12" id="__codelineno-6-12" name="__codelineno-6-12"></a>
+<a href="#__codelineno-6-13" id="__codelineno-6-13" name="__codelineno-6-13"></a>    try {
+<a href="#__codelineno-6-14" id="__codelineno-6-14" name="__codelineno-6-14"></a>      this.con = DriverManager.getConnection(this.url, this.usr, this.pwd);
+<a href="#__codelineno-6-15" id="__codelineno-6-15" name="__codelineno-6-15"></a>      println("Connexió establerta.");
+<a href="#__codelineno-6-16" id="__codelineno-6-16" name="__codelineno-6-16"></a>    } catch (SQLException e) {
+<a href="#__codelineno-6-17" id="__codelineno-6-17" name="__codelineno-6-17"></a>      println("Error de connexió: " + e.getMessage());
+<a href="#__codelineno-6-18" id="__codelineno-6-18" name="__codelineno-6-18"></a>    }
+<a href="#__codelineno-6-19" id="__codelineno-6-19" name="__codelineno-6-19"></a>  }
+<a href="#__codelineno-6-20" id="__codelineno-6-20" name="__codelineno-6-20"></a>
+<a href="#__codelineno-6-21" id="__codelineno-6-21" name="__codelineno-6-21"></a>  public ResultSet executeQuery(String strQuery) {
+<a href="#__codelineno-6-22" id="__codelineno-6-22" name="__codelineno-6-22"></a>    ResultSet rs = null;
+<a href="#__codelineno-6-23" id="__codelineno-6-23" name="__codelineno-6-23"></a>    try {
+<a href="#__codelineno-6-24" id="__codelineno-6-24" name="__codelineno-6-24"></a>      this.stmt = this.con.createStatement();
+<a href="#__codelineno-6-25" id="__codelineno-6-25" name="__codelineno-6-25"></a>      rs = this.stmt.executeQuery(strQuery);
+<a href="#__codelineno-6-26" id="__codelineno-6-26" name="__codelineno-6-26"></a>    } catch (SQLException e) {
+<a href="#__codelineno-6-27" id="__codelineno-6-27" name="__codelineno-6-27"></a>      println("Error executant la consulta: " + e.getMessage());
+<a href="#__codelineno-6-28" id="__codelineno-6-28" name="__codelineno-6-28"></a>    }
+<a href="#__codelineno-6-29" id="__codelineno-6-29" name="__codelineno-6-29"></a>    return rs;
+<a href="#__codelineno-6-30" id="__codelineno-6-30" name="__codelineno-6-30"></a>  }
+<a href="#__codelineno-6-31" id="__codelineno-6-31" name="__codelineno-6-31"></a>
+<a href="#__codelineno-6-32" id="__codelineno-6-32" name="__codelineno-6-32"></a>  public int executeUpdate(String strQuery) {
+<a href="#__codelineno-6-33" id="__codelineno-6-33" name="__codelineno-6-33"></a>    int filesAfectades = 0;
+<a href="#__codelineno-6-34" id="__codelineno-6-34" name="__codelineno-6-34"></a>    try {
+<a href="#__codelineno-6-35" id="__codelineno-6-35" name="__codelineno-6-35"></a>      this.stmt = this.con.createStatement();
+<a href="#__codelineno-6-36" id="__codelineno-6-36" name="__codelineno-6-36"></a>      filesAfectades = this.stmt.executeUpdate(strQuery);
+<a href="#__codelineno-6-37" id="__codelineno-6-37" name="__codelineno-6-37"></a>    } catch (SQLException e) {
+<a href="#__codelineno-6-38" id="__codelineno-6-38" name="__codelineno-6-38"></a>      println("Error executant l'actualització: " + e.getMessage());
+<a href="#__codelineno-6-39" id="__codelineno-6-39" name="__codelineno-6-39"></a>    }
+<a href="#__codelineno-6-40" id="__codelineno-6-40" name="__codelineno-6-40"></a>    return filesAfectades;
+<a href="#__codelineno-6-41" id="__codelineno-6-41" name="__codelineno-6-41"></a>  }
+<a href="#__codelineno-6-42" id="__codelineno-6-42" name="__codelineno-6-42"></a>
+<a href="#__codelineno-6-43" id="__codelineno-6-43" name="__codelineno-6-43"></a>  public boolean isConnected() {
+<a href="#__codelineno-6-44" id="__codelineno-6-44" name="__codelineno-6-44"></a>    boolean bConnected = false;
+<a href="#__codelineno-6-45" id="__codelineno-6-45" name="__codelineno-6-45"></a>    try {
+<a href="#__codelineno-6-46" id="__codelineno-6-46" name="__codelineno-6-46"></a>      bConnected = (this.con != null &amp;&amp; !this.con.isClosed());
+<a href="#__codelineno-6-47" id="__codelineno-6-47" name="__codelineno-6-47"></a>    } catch (SQLException ex) {
+<a href="#__codelineno-6-48" id="__codelineno-6-48" name="__codelineno-6-48"></a>      println("Error en BDConnection.isConnected()");
+<a href="#__codelineno-6-49" id="__codelineno-6-49" name="__codelineno-6-49"></a>    }
+<a href="#__codelineno-6-50" id="__codelineno-6-50" name="__codelineno-6-50"></a>    return bConnected;
+<a href="#__codelineno-6-51" id="__codelineno-6-51" name="__codelineno-6-51"></a>  }
+<a href="#__codelineno-6-52" id="__codelineno-6-52" name="__codelineno-6-52"></a>
+<a href="#__codelineno-6-53" id="__codelineno-6-53" name="__codelineno-6-53"></a>  public boolean close() {
+<a href="#__codelineno-6-54" id="__codelineno-6-54" name="__codelineno-6-54"></a>    try {
+<a href="#__codelineno-6-55" id="__codelineno-6-55" name="__codelineno-6-55"></a>      if (this.stmt != null &amp;&amp; !this.stmt.isClosed()) {
+<a href="#__codelineno-6-56" id="__codelineno-6-56" name="__codelineno-6-56"></a>        this.stmt.close();
+<a href="#__codelineno-6-57" id="__codelineno-6-57" name="__codelineno-6-57"></a>      }
+<a href="#__codelineno-6-58" id="__codelineno-6-58" name="__codelineno-6-58"></a>      if (this.con != null &amp;&amp; !this.con.isClosed()) {
+<a href="#__codelineno-6-59" id="__codelineno-6-59" name="__codelineno-6-59"></a>        this.con.close();
+<a href="#__codelineno-6-60" id="__codelineno-6-60" name="__codelineno-6-60"></a>      }
+<a href="#__codelineno-6-61" id="__codelineno-6-61" name="__codelineno-6-61"></a>      println("Connexió tancada.");
+<a href="#__codelineno-6-62" id="__codelineno-6-62" name="__codelineno-6-62"></a>      return true;
+<a href="#__codelineno-6-63" id="__codelineno-6-63" name="__codelineno-6-63"></a>    } catch (SQLException e) {
+<a href="#__codelineno-6-64" id="__codelineno-6-64" name="__codelineno-6-64"></a>      println("Error tancant la connexió: " + e.getMessage());
+<a href="#__codelineno-6-65" id="__codelineno-6-65" name="__codelineno-6-65"></a>      return false;
+<a href="#__codelineno-6-66" id="__codelineno-6-66" name="__codelineno-6-66"></a>    }
+<a href="#__codelineno-6-67" id="__codelineno-6-67" name="__codelineno-6-67"></a>  }
+<a href="#__codelineno-6-68" id="__codelineno-6-68" name="__codelineno-6-68"></a>}
+<a href="#__codelineno-6-69" id="__codelineno-6-69" name="__codelineno-6-69"></a>```
+</code></pre></div>
+<h2 id="7-activitats-proposades">7. Activitats proposades</h2>
+<details class="question">
+<summary>Activitat 1101. Primera connexió i consulta bàsica</summary>
+</details>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:1"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio"><div class="tabbed-labels"><label for="__tabbed_3_1">Enunciat</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block"></div>
 </div>
-</input></input></div>
+</input></div>
+<p>A partir d'una base de dades MySQL anomenada <code>instituto</code> amb una taula <code>alumno (id, nom, cognom1, edat)</code>:</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-7-1" id="__codelineno-7-1" name="__codelineno-7-1"></a>    1. Configura el *driver* `mysql-connector-j-8.4.0.jar` al teu projecte de Processing IDE.
+<a href="#__codelineno-7-2" id="__codelineno-7-2" name="__codelineno-7-2"></a>    2. Crea una classe `BDConnection` i connecta-t'hi des del `setup()`.
+<a href="#__codelineno-7-3" id="__codelineno-7-3" name="__codelineno-7-3"></a>    3. Executa una consulta `SELECT` que mostre per consola tots els alumnes majors d'edat (`edat &gt;= 18`).
+<a href="#__codelineno-7-4" id="__codelineno-7-4" name="__codelineno-7-4"></a>    4. Tanca correctament el `ResultSet`, el `Statement` i la connexió.
+<a href="#__codelineno-7-5" id="__codelineno-7-5" name="__codelineno-7-5"></a>
+<a href="#__codelineno-7-6" id="__codelineno-7-6" name="__codelineno-7-6"></a>=== "Rúbrica"
+<a href="#__codelineno-7-7" id="__codelineno-7-7" name="__codelineno-7-7"></a>    | Criteri | 4 (Excel·lent) | 3 (Millorat) | 2 (Bàsic) | 1 (Insuficient) | 0 (No assolit) | Pes |
+<a href="#__codelineno-7-8" id="__codelineno-7-8" name="__codelineno-7-8"></a>    | :--- | :--- | :--- | :--- | :--- | :--- |
+<a href="#__codelineno-7-9" id="__codelineno-7-9" name="__codelineno-7-9"></a>    | Configuració i connexió | Driver i connexió configurats i validats amb gestió d'excepcions. | Connexió funcional amb gestió bàsica d'errors. | Connexió amb errors menors. | No aconsegueix connectar-se. | No lliurat. |
+<a href="#__codelineno-7-10" id="__codelineno-7-10" name="__codelineno-7-10"></a>    | Consulta SQL | Consulta `SELECT` correcta i filtrada, recorreguda amb `ResultSet`. | Consulta funcional sense filtre o amb detall menor. | Errors en la sintaxi o lectura del `ResultSet`. | La consulta no funciona. | No lliurat. |
+<a href="#__codelineno-7-11" id="__codelineno-7-11" name="__codelineno-7-11"></a>    | Tancament de recursos | Tanca `ResultSet`, `Statement` i `Connection`. | Tanca la connexió principal. | Omet el tancament d'algun recurs. | No tanca cap recurs. | No lliurat. |
+</code></pre></div>
+<details class="question">
+<summary>Activitat 1102. Gestió CRUD completa amb <code>PreparedStatement</code></summary>
+</details>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:1"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio"><div class="tabbed-labels"><label for="__tabbed_4_1">Enunciat</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block"></div>
+</div>
+</input></div>
+<p>Amplia l'aplicació anterior implementant un menú per consola que permeta gestionar la taula <code>alumno</code>:</p>
+<div class="highlight"><pre><span></span><code><a href="#__codelineno-8-1" id="__codelineno-8-1" name="__codelineno-8-1"></a>    1. **Llistar** tots els alumnes.
+<a href="#__codelineno-8-2" id="__codelineno-8-2" name="__codelineno-8-2"></a>    2. **Inserir** un nou alumne demanant les dades a l'usuari.
+<a href="#__codelineno-8-3" id="__codelineno-8-3" name="__codelineno-8-3"></a>    3. **Modificar** l'edat d'un alumne a partir del seu `id`.
+<a href="#__codelineno-8-4" id="__codelineno-8-4" name="__codelineno-8-4"></a>    4. **Esborrar** un alumne a partir del seu `id`.
+<a href="#__codelineno-8-5" id="__codelineno-8-5" name="__codelineno-8-5"></a>    5. **Eixir** tancant la connexió.
+<a href="#__codelineno-8-6" id="__codelineno-8-6" name="__codelineno-8-6"></a>
+<a href="#__codelineno-8-7" id="__codelineno-8-7" name="__codelineno-8-7"></a>    *Requisit:* Utilitza `PreparedStatement` en les operacions d'inserció, modificació i esborrat.
+<a href="#__codelineno-8-8" id="__codelineno-8-8" name="__codelineno-8-8"></a>
+<a href="#__codelineno-8-9" id="__codelineno-8-9" name="__codelineno-8-9"></a>=== "Rúbrica"
+<a href="#__codelineno-8-10" id="__codelineno-8-10" name="__codelineno-8-10"></a>    | Criteri | 4 (Excel·lent) | 3 (Millorat) | 2 (Bàsic) | 1 (Insuficient) | 0 (No assolit) | Pes |
+<a href="#__codelineno-8-11" id="__codelineno-8-11" name="__codelineno-8-11"></a>    | :--- | :--- | :--- | :--- | :--- | :--- |
+<a href="#__codelineno-8-12" id="__codelineno-8-12" name="__codelineno-8-12"></a>    | Operacions CRUD | Implementa correctament les 4 operacions CRUD amb feedback a l'usuari. | Implementa 3 operacions correctament. | Implementa 2 operacions. | Només 1 operació funcional. | No lliurat. |
+<a href="#__codelineno-8-13" id="__codelineno-8-13" name="__codelineno-8-13"></a>    | Seguretat (`PreparedStatement`) | Utilitza `PreparedStatement` en totes les sentències parametritzades. | Utilitza `PreparedStatement` en la majoria. | Concatena cadenes SQL en lloc d'usar paràmetres. | Errors greus de sintaxi SQL. | No lliurat. |
+<a href="#__codelineno-8-14" id="__codelineno-8-14" name="__codelineno-8-14"></a>    | Estructura i control d'errors | Codi modular, net i amb control de `SQLException`. | Codi llegible amb control bàsic d'errors. | Codi desorganitzat o amb poc control d'errors. | Sense control d'excepcions. | No lliurat. |
+</code></pre></div>
 </article>
 </div>
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>

@@ -427,6 +427,10 @@
 <div class="md-content" data-md-component="content">
 <article class="md-content__inner md-typeset">
 <h1 id="tema-5-arrais-i-colleccions">Tema 5. Arrais i col·leccions</h1>
+<div class="admonition info">
+<p class="admonition-title">Objectiu del tema</p>
+<p>Emmagatzemar, recórrer i manipular conjunts de dades mitjançant arrais unidimensionals i bidimensionals, així com col·leccions dinàmiques (<code>ArrayList</code>, <code>HashSet</code>, <code>TreeSet</code>, <code>HashMap</code>, <code>LinkedList</code>) i iteradors, escollint l'estructura més adequada per a cada cas.</p>
+</div>
 <div class="admonition danger">
 <p class="admonition-title">Resultat d'aprenentatge associat</p>
 <p><strong>RA6. Escriu programes que manipulin informació seleccionant i utilitzant tipus avançats de dades.</strong></p>
@@ -635,12 +639,13 @@
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -651,6 +656,7 @@
 <td>L'arrai està creat, però només inicialitza una part dels elements o presenta diversos errors en la inicialització.</td>
 <td>La creació o inicialització de l'arrai és incorrecta i impedeix el funcionament esperat del programa.</td>
 <td>No crea ni inicialitza l'arrai.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Recorregut de l'arrai</strong></td>
@@ -659,6 +665,7 @@
 <td>Recorre l'arrai de manera parcial o presenta errors en la variable de control o en els límits.</td>
 <td>El recorregut és incorrecte i impedeix calcular adequadament les estadístiques.</td>
 <td>No recorre l'arrai.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Càlcul de la suma i la mitjana</strong></td>
@@ -667,6 +674,7 @@
 <td>Calcula correctament només una de les dues estadístiques o presenta errors en el càlcul de la mitjana.</td>
 <td>Els càlculs són incorrectes i els resultats obtinguts no són coherents amb l'arrai.</td>
 <td>No calcula ni la suma ni la mitjana.</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Càlcul del màxim i el mínim</strong></td>
@@ -675,6 +683,7 @@
 <td>Calcula correctament només un dels dos valors o necessita modificacions per funcionar en tots els casos.</td>
 <td>El càlcul del màxim i el mínim és incorrecte.</td>
 <td>No calcula el màxim ni el mínim.</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Comptatge dels nombres parells</strong></td>
@@ -683,6 +692,7 @@
 <td>El comptatge funciona només en alguns casos o presenta errors en la condició utilitzada.</td>
 <td>El comptatge és incorrecte i no reflecteix la quantitat real de nombres parells.</td>
 <td>No compta els nombres parells.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Visualització dels resultats</strong></td>
@@ -691,6 +701,7 @@
 <td>Mostra només una part de l'arrai o de les estadístiques calculades.</td>
 <td>La visualització és incorrecta o no permet identificar adequadament els resultats.</td>
 <td>No mostra els resultats.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Organització i comentaris del codi</strong></td>
@@ -699,6 +710,7 @@
 <td>El codi presenta certa desorganització o manca comentaris en parts rellevants.</td>
 <td>El codi és difícil de seguir per una organització deficient i/o per la manca de comentaris.</td>
 <td>El codi és desorganitzat, incoherent o pràcticament incomprensible.</td>
+<td>10%</td>
 </tr>
 </tbody>
 </table>
@@ -763,12 +775,13 @@
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -779,6 +792,7 @@
 <td>Utilitza només un dels arrais o presenta errors en la seua manipulació bàsica.</td>
 <td>La manipulació dels arrais és incorrecta.</td>
 <td>No empra arrais.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Recorregut i visualització</strong></td>
@@ -787,6 +801,7 @@
 <td>El recorregut és parcial o només mostra un dels arrais.</td>
 <td>El recorregut és incorrecte o genera errors d'execució.</td>
 <td>No recorre els arrais.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Traça i ús de println()</strong></td>
@@ -795,6 +810,7 @@
 <td>Fa algun intent d'emprar println(), però la traça és molt incompleta o confusa.</td>
 <td>Utilitza missatges de depuració inadequats o sense relació amb el bucle.</td>
 <td>No utilitza println() per a la traça.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Comentaris i conclusió</strong></td>
@@ -803,6 +819,7 @@
 <td>La conclusió és superficial o presenta alguna interpretació poc precisa.</td>
 <td>La conclusió és incorrecta o no guarda relació amb la traça realitzada.</td>
 <td>No inclou cap conclusió ni comentari.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Organització i format del codi (.pde)</strong></td>
@@ -811,6 +828,7 @@
 <td>Codi poc estructurat o difícil de seguir en algunes parts.</td>
 <td>Codi molt desordenat o amb problemes greus de sintaxi.</td>
 <td>Codi incomplet o incoherent.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -882,12 +900,13 @@
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -898,6 +917,7 @@
 <td>Crea els arrais de manera incompleta o amb dimensions incorrectes que no coincideixen.</td>
 <td>La declaració dels arrais de caràcters presenta errors greus.</td>
 <td>No utilitza arrais de caràcters.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Recorregut i comprovació de lletres</strong></td>
@@ -906,6 +926,7 @@
 <td>El recorregut o la comprovació de la lletra funciona només de manera parcial.</td>
 <td>La lògica de recorregut i cerca és incorrecta.</td>
 <td>No recorre cap arrai.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Actualització de l'estat del joc</strong></td>
@@ -914,6 +935,7 @@
 <td>Actualitza l'estat de manera incorrecta o només en algun cas aïllat.</td>
 <td>No aconsegueix actualitzar l'arrai d'estat de la paraula.</td>
 <td>No realitza l'actualització.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Control de flux, vides i missatges</strong></td>
@@ -922,6 +944,7 @@
 <td>El control de flux o d'errors és molt bàsic i presenta fallades en les condicions de finalització.</td>
 <td>El control del joc és incorrecte o no contempla victòria/derrota.</td>
 <td>No controla el flux del joc.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Comentaris i qualitat del codi (.pde)</strong></td>
@@ -930,6 +953,7 @@
 <td>Codi poc estructurat, amb escassos comentaris o desorganitzat.</td>
 <td>Codi molt desordenat, difícil de seguir i sense comentaris rellevants.</td>
 <td>Codi incomplet o sense cap mena de comentari.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -1144,12 +1168,13 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -1160,6 +1185,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>Recorre la matriu de manera parcial o confon els límits de files i columnes.</td>
 <td>El recorregut de la matriu és incorrecte.</td>
 <td>No recorre la matriu.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Representació gràfica</strong></td>
@@ -1168,6 +1194,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>La representació permet veure la graella però presenta errors de posició o colors poc clars.</td>
 <td>La representació gràfica és incorrecta o confusa.</td>
 <td>No representa la matriu gràficament.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Càlculs estadístics i de columnes</strong></td>
@@ -1176,6 +1203,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>Calcula només una part de les operacions sol·licitades.</td>
 <td>Els càlculs realitzats són majoritàriament incorrectes.</td>
 <td>No calcula cap estadística.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Traça i ús de println()</strong></td>
@@ -1184,6 +1212,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>La traça és molt incompleta o confusa quant als índexs.</td>
 <td>Utilitza missatges de depuració inadequats.</td>
 <td>No realitza cap traça.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Comentaris i qualitat del codi (.pde)</strong></td>
@@ -1192,6 +1221,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>Codi desordenat o amb escassos comentaris explicatius.</td>
 <td>Codi molt desordenat i difícil de seguir.</td>
 <td>Codi incomplet o sense comentaris.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -1503,12 +1533,13 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -1519,6 +1550,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>Hi ha errors puntuals en accessos o recorreguts</td>
 <td>La matriu presenta errors greus de funcionament</td>
 <td>No utilitza correctament una matriu 9x9</td>
+<td></td>
 </tr>
 <tr>
 <td><strong>Generació del Sudoku</strong></td>
@@ -1527,6 +1559,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>La generació és parcialment funcional</td>
 <td>El Sudoku presenta errors freqüents</td>
 <td>No genera un Sudoku vàlid</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Representació gràfica</strong></td>
@@ -1535,6 +1568,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>La interfície és poc clara però usable</td>
 <td>La representació dificulta el joc</td>
 <td>No hi ha representació funcional</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Interacció amb l'usuari</strong></td>
@@ -1543,6 +1577,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>Només permet algunes interaccions bàsiques</td>
 <td>La interacció és incorrecta o molt limitada</td>
 <td>No hi ha interacció funcional</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Validació de moviments</strong></td>
@@ -1551,6 +1586,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>La validació és incompleta</td>
 <td>La validació és incorrecta</td>
 <td>No valida moviments</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Modularització del codi</strong></td>
@@ -1559,6 +1595,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>La modularització és limitada</td>
 <td>El codi està poc organitzat</td>
 <td>Tot el codi és incoherent o desorganitzat</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Resultat final</strong></td>
@@ -1567,6 +1604,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>Bé</td>
 <td>Insuficient</td>
 <td>Inexistent o Incoherent</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Qualitat i legibilitat</strong></td>
@@ -1575,6 +1613,7 @@ Per exemple, per declarar i crear una matriu d’enters de 5 files i 10 columnes
 <td>El codi és difícil de seguir en alguns punts</td>
 <td>El codi és confús i poc llegible</td>
 <td>El codi és incomprensible o incorrecte</td>
+<td>10%</td>
 </tr>
 </tbody>
 </table>
@@ -1864,60 +1903,13 @@ Per a cadascun dels següents casos, respon de manera raonada:
 </ul>
 </div>
 <div class="tabbed-block">
-<table>
-<thead>
-<tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Anàlisi de les situacions</strong></td>
-<td>Identifica amb precisió absoluta les necessitats de mida, ordre, unicitat i accés de cada cas.</td>
-<td>Identifica correctament la majoria de les necessitats plantejades.</td>
-<td>Identifica només algunes necessitats o presenta errors de concepte importants.</td>
-<td>L'anàlisi de les situacions presenta nombroses errades greus.</td>
-<td>No analitza les situacions proposades.</td>
-</tr>
-<tr>
-<td><strong>Elecció de l'estructura</strong></td>
-<td>Tria sempre l'estructura òptima (Array, List, Set, Queue, Map) justificant-la amb propietat.</td>
-<td>La gran majoria de les eleccions d'estructures són correctes i adequades.</td>
-<td>Algunes eleccions són correctes però d'altres mostren confusió entre col·leccions.</td>
-<td>La majoria de les eleccions d'estructures són totalment incorrectes.</td>
-<td>No realitza l'elecció d'estructures.</td>
-</tr>
-<tr>
-<td><strong>Justificació de les decisions</strong></td>
-<td>Justifica de manera clara, tècnica i rigorosa, relacionant-ho directament amb les propietats de cada estructura.</td>
-<td>Les justificacions són correctes i coherents, tot i que podrien ser més desenvolupades.</td>
-<td>Les justificacions són molt bàsiques, parcials o poc precises.</td>
-<td>Les justificacions són clarament insuficients o errònies.</td>
-<td>No justifica cap de les decisions preses.</td>
-</tr>
-<tr>
-<td><strong>Reflexió teòrica final</strong></td>
-<td>Explica amb profunditat i claredat les diferències conceptuals, els motius de la diversitat de col·leccions i els avantatges dels arrays.</td>
-<td>Explica correctament les diferències principals i els conceptes clau sol·licitats.</td>
-<td>L'explicació teòrica és molt superficial o presenta confusions notables.</td>
-<td>Presenta errors greus de comprensió en els conceptes teòrics de Java.</td>
-<td>No respon a la part de reflexió teòrica.</td>
-</tr>
-<tr>
-<td><strong>Presentació i ordre</strong></td>
-<td>Treball complet, impecablement ordenat, amb redacció clara i format net.</td>
-<td>Treball correcte, ben estructurat i amb bona presència.</td>
-<td>Presentació millorable, amb cert desordre o redacció poc acurada.</td>
-<td>Presentació molt confusa o difícil de llegir.</td>
-<td>Treball incomplet o incoherent.</td>
-</tr>
-</tbody>
-</table>
+<p>| Criteri | 4 (Excel·lent) | 3 (Millorat) | 2 (Bàsic) | 1 (Insuficient) | 0 (No assolit) | Pes |
+|---|---|---|---|---|---|
+| <strong>Anàlisi de les situacions</strong> | Identifica amb precisió absoluta les necessitats de mida, ordre, unicitat i accés de cada cas. | Identifica correctament la majoria de les necessitats plantejades. | Identifica només algunes necessitats o presenta errors de concepte importants. | L'anàlisi de les situacions presenta nombroses errades greus. | No analitza les situacions proposades. | 20% |
+| <strong>Elecció de l'estructura</strong> | Tria sempre l'estructura òptima (Array, List, Set, Queue, Map) justificant-la amb propietat. | La gran majoria de les eleccions d'estructures són correctes i adequades. | Algunes eleccions són correctes però d'altres mostren confusió entre col·leccions. | La majoria de les eleccions d'estructures són totalment incorrectes. | No realitza l'elecció d'estructures. | 20% |
+| <strong>Justificació de les decisions</strong> | Justifica de manera clara, tècnica i rigorosa, relacionant-ho directament amb les propietats de cada estructura. | Les justificacions són correctes i coherents, tot i que podrien ser més desenvolupades. | Les justificacions són molt bàsiques, parcials o poc precises. | Les justificacions són clarament insuficients o errònies. | No justifica cap de les decisions preses. | 20% |
+| <strong>Reflexió teòrica final</strong> | Explica amb profunditat i claredat les diferències conceptuals, els motius de la diversitat de col·leccions i els avantatges dels arrays. | Explica correctament les diferències principals i els conceptes clau sol·licitats. | L'explicació teòrica és molt superficial o presenta confusions notables. | Presenta errors greus de comprensió en els conceptes teòrics de Java. | No respon a la part de reflexió teòrica. | 20% |
+| <strong>Presentació i ordre</strong> | Treball complet, impecablement ordenat, amb redacció clara i format net. | Treball correcte, ben estructurat i amb bona presència. | Presentació millorable, amb cert desordre o redacció poc acurada. | Presentació molt confusa o difícil de llegir. | Treball incomplet o incoherent. | 20% |</p>
 </div>
 <div class="tabbed-block">
 <p>Aquesta solució s'activarà <strong>quan acabem el tema</strong>.</p>
@@ -2399,12 +2391,13 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -2415,6 +2408,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Utilitza una <code>ArrayList</code>, però presenta errors en la declaració, el tipus o la gestió de les dades.</td>
 <td>L'ús de l'<code>ArrayList</code> és incorrecte i dificulta el funcionament del programa.</td>
 <td>No utilitza <code>ArrayList&lt;String&gt;</code>.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Menú i control del programa</strong></td>
@@ -2423,6 +2417,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>El menú funciona parcialment, però presenta errors en alguna opció o en el control del bucle.</td>
 <td>El menú presenta errors importants i no permet utilitzar correctament el programa.</td>
 <td>No implementa el menú ni el control principal del programa.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Afegir i mostrar tasques</strong></td>
@@ -2431,6 +2426,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Afegeix o mostra les tasques parcialment, o presenta errors en les posicions mostrades.</td>
 <td>Les operacions d'afegir o mostrar són majoritàriament incorrectes.</td>
 <td>No implementa aquestes funcionalitats.</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Completar i eliminar tasques</strong></td>
@@ -2439,6 +2435,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Només una de les dues formes d'eliminació funciona correctament o presenta diversos errors.</td>
 <td>Les operacions d'eliminació són majoritàriament incorrectes.</td>
 <td>No permet eliminar tasques.</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Buscar i buidar la llista</strong></td>
@@ -2447,6 +2444,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Una de les dues operacions funciona correctament o presenta errors en alguns casos.</td>
 <td>Les operacions de cerca o buidatge són incorrectes.</td>
 <td>No implementa aquestes funcionalitats.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Ús dels mètodes de <code>ArrayList</code></strong></td>
@@ -2455,6 +2453,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Utilitza alguns dels mètodes, però confon o aplica incorrectament diversos mètodes.</td>
 <td>Fa un ús inadequat dels mètodes i no aconsegueix implementar correctament les operacions requerides.</td>
 <td>No utilitza els mètodes requerits.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Validació i gestió de la llista buida</strong></td>
@@ -2463,6 +2462,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Controla només algunes situacions i permet algun accés o operació no vàlida.</td>
 <td>No controla adequadament les situacions d'error i el programa pot fallar durant l'execució.</td>
 <td>No implementa cap validació ni control d'errors.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Organització mitjançant mètodes</strong></td>
@@ -2471,6 +2471,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Utilitza alguns mètodes, però manté funcionalitats massa grans o repeteix part del codi.</td>
 <td>Concentra pràcticament tota la funcionalitat en un únic bloc o repeteix molt de codi.</td>
 <td>No utilitza mètodes per organitzar el programa.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Ampliació: inserir i modificar tasques</strong></td>
@@ -2479,6 +2480,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Implementa només una ampliació o presenta errors en la gestió de les posicions.</td>
 <td>Les ampliacions són majoritàriament incorrectes o provoquen errors en el programa.</td>
 <td>No implementa cap de les ampliacions.</td>
+<td>10%</td>
 </tr>
 </tbody>
 </table>
@@ -2602,12 +2604,13 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -2618,6 +2621,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>La justificació és molt bàsica o presenta alguna confusió menor sobre les estructures.</td>
 <td>La justificació és incorrecta o no distingeix entre array i col·lecció.</td>
 <td>No justifica res.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Creació i ús de ArrayList<integer></integer></strong></td>
@@ -2626,6 +2630,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Utilitza l'estructura però presenta errors en la declaració o tipus.</td>
 <td>L'ús de la col·lecció és incorrecte.</td>
 <td>No utilitza ArrayList.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Menú i modularització per mètodes</strong></td>
@@ -2634,6 +2639,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Utilitza algun mètode però concentra massa codi al flux principal.</td>
 <td>Organització molt deficient sense mètodes.</td>
 <td>No implementa menú ni mètodes.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Gestió de dades i operacions CRUD</strong></td>
@@ -2642,6 +2648,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Algunes operacions funcionen però presenten fallades importants.</td>
 <td>Operacions majoritàriament incorrectes.</td>
 <td>No gestiona les dades.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Control de casos límit i validacions</strong></td>
@@ -2650,6 +2657,7 @@ Per a cadascun dels següents casos, respon de manera raonada:
 <td>Controla només part dels errors de validació.</td>
 <td>Validació molt pobre o inexistent.</td>
 <td>No contempla cap control d'errors.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -3219,12 +3227,13 @@ Per exemple:</p>
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -3235,6 +3244,7 @@ Per exemple:</p>
 <td>Genera una quantitat incorrecta de puntuacions o presenta errors en el rang dels valors.</td>
 <td>La generació és majoritàriament incorrecta i no compleix les condicions de l'activitat.</td>
 <td>No genera les puntuacions.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Ús d'<code>ArrayList&lt;Integer&gt;</code></strong></td>
@@ -3243,6 +3253,7 @@ Per exemple:</p>
 <td>Utilitza l'<code>ArrayList</code>, però presenta errors en l'emmagatzematge o no conserva correctament totes les repeticions.</td>
 <td>L'ús de l'<code>ArrayList</code> és incorrecte i no permet obtenir totes les puntuacions generades.</td>
 <td>No utilitza <code>ArrayList&lt;Integer&gt;</code>.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Ús de <code>HashSet&lt;Integer&gt;</code></strong></td>
@@ -3251,6 +3262,7 @@ Per exemple:</p>
 <td>Utilitza el <code>HashSet</code>, però presenta errors en l'emmagatzematge o en la interpretació dels elements únics.</td>
 <td>L'ús del <code>HashSet</code> és incorrecte i no permet obtenir les puntuacions diferents.</td>
 <td>No utilitza <code>HashSet&lt;Integer&gt;</code>.</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Comparació entre <code>ArrayList</code> i <code>HashSet</code></strong></td>
@@ -3259,6 +3271,7 @@ Per exemple:</p>
 <td>Mostra només una de les col·leccions correctament o presenta confusions entre els seus continguts.</td>
 <td>La comparació és majoritàriament incorrecta.</td>
 <td>No mostra ni compara les dues col·leccions.</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Comptatge de puntuacions</strong></td>
@@ -3267,6 +3280,7 @@ Per exemple:</p>
 <td>Calcula correctament només un dels dos comptatges o presenta errors en algun cas.</td>
 <td>Els comptatges són incorrectes i no reflecteixen les dades generades.</td>
 <td>No calcula els comptatges.</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Comptatge de cada puntuació</strong></td>
@@ -3275,6 +3289,7 @@ Per exemple:</p>
 <td>Calcula només part de les freqüències o presenta diversos errors en els comptatges.</td>
 <td>Els comptatges són majoritàriament incorrectes.</td>
 <td>No determina quantes vegades apareix cada puntuació.</td>
+<td>15%</td>
 </tr>
 <tr>
 <td><strong>Ampliació: puntuació més repetida</strong></td>
@@ -3283,6 +3298,7 @@ Per exemple:</p>
 <td>Intenta determinar la puntuació més repetida, però presenta errors en el càlcul o en la comparació.</td>
 <td>El resultat obtingut és incorrecte.</td>
 <td>No implementa l'ampliació.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Organització i qualitat del codi</strong></td>
@@ -3291,6 +3307,7 @@ Per exemple:</p>
 <td>El codi funciona però presenta certa desorganització, repeticions o poca separació de responsabilitats.</td>
 <td>El codi és difícil de seguir per una organització deficient o per errors estructurals.</td>
 <td>El codi és desorganitzat, incoherent o pràcticament incomprensible.</td>
+<td>10%</td>
 </tr>
 </tbody>
 </table>
@@ -3371,12 +3388,13 @@ Per exemple:</p>
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -3387,6 +3405,7 @@ Per exemple:</p>
 <td>Utilitza un <code>HashSet</code>, però presenta errors en la declaració o en la gestió dels noms.</td>
 <td>L'ús del <code>HashSet</code> és incorrecte i no permet gestionar adequadament els assistents.</td>
 <td>No utilitza <code>HashSet&lt;String&gt;</code>.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Menú i control del programa</strong></td>
@@ -3395,6 +3414,7 @@ Per exemple:</p>
 <td>El menú funciona parcialment o presenta errors en diverses opcions.</td>
 <td>El menú presenta errors importants i dificulta l'ús del programa.</td>
 <td>No implementa el menú ni el control principal del programa.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Registre d'alumnes i control de duplicats</strong></td>
@@ -3403,6 +3423,7 @@ Per exemple:</p>
 <td>El registre funciona, però el control dels duplicats o els missatges són incomplets o incorrectes en alguns casos.</td>
 <td>El registre presenta errors importants o no detecta adequadament els duplicats.</td>
 <td>No permet registrar alumnes.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Consulta i visualització dels assistents</strong></td>
@@ -3411,6 +3432,7 @@ Per exemple:</p>
 <td>Una de les dues funcionalitats és parcial o presenta errors en alguns casos.</td>
 <td>Les consultes o la visualització són majoritàriament incorrectes.</td>
 <td>No implementa aquestes funcionalitats.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Recompte, eliminació i buidatge</strong></td>
@@ -3419,6 +3441,7 @@ Per exemple:</p>
 <td>Només algunes operacions funcionen correctament o presenten errors en casos concrets.</td>
 <td>Les operacions són majoritàriament incorrectes i no gestionen adequadament el conjunt.</td>
 <td>No implementa aquestes operacions.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Gestió del conjunt buit</strong></td>
@@ -3427,6 +3450,7 @@ Per exemple:</p>
 <td>Controla algunes situacions, però presenta errors quan el conjunt no conté elements.</td>
 <td>No gestiona adequadament el conjunt buit i dificulta l'ús del programa.</td>
 <td>No contempla aquesta situació.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Organització mitjançant mètodes</strong></td>
@@ -3435,6 +3459,7 @@ Per exemple:</p>
 <td>Utilitza alguns mètodes, però manté funcionalitats massa grans o repeteix part del codi.</td>
 <td>Organitza deficientment el programa i concentra o repeteix massa funcionalitat.</td>
 <td>No utilitza mètodes per organitzar el programa.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Ampliació: ordre d'arribada amb <code>ArrayList&lt;String&gt;</code></strong></td>
@@ -3443,6 +3468,7 @@ Per exemple:</p>
 <td>Implementa l'ordre d'arribada, però presenta errors en la sincronització o en la visualització de les dades.</td>
 <td>L'ampliació és majoritàriament incorrecta i no conserva adequadament l'ordre d'arribada.</td>
 <td>No implementa l'ampliació.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Reflexió sobre les estructures de dades</strong></td>
@@ -3451,6 +3477,7 @@ Per exemple:</p>
 <td>Identifica alguna diferència entre les estructures, però la justificació és parcial o imprecisa.</td>
 <td>La reflexió mostra confusions importants sobre les característiques de les estructures.</td>
 <td>No presenta cap reflexió o aquesta és incoherent.</td>
+<td>10%</td>
 </tr>
 <tr>
 <td><strong>Qualitat i llegibilitat del codi</strong></td>
@@ -3459,6 +3486,7 @@ Per exemple:</p>
 <td>El codi funciona, però presenta certa desorganització, noms poc clars o repeticions innecessàries.</td>
 <td>El codi és difícil de seguir per una organització deficient o per errors estructurals.</td>
 <td>El codi és desorganitzat, incoherent o pràcticament incomprensible.</td>
+<td>10%</td>
 </tr>
 </tbody>
 </table>
@@ -4081,12 +4109,13 @@ Per exemple:</p>
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -4097,6 +4126,7 @@ Per exemple:</p>
 <td>Selecciona correctament l'estructura en cinc o sis casos.</td>
 <td>Selecciona correctament l'estructura en un, dos, tres o quatre casos.</td>
 <td>No selecciona cap estructura adequada o no respon.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Comprensió de les característiques de cada estructura</strong></td>
@@ -4105,6 +4135,7 @@ Per exemple:</p>
 <td>Identifica algunes característiques, però confon parcialment les estructures.</td>
 <td>Mostra una comprensió molt limitada de les característiques de les estructures.</td>
 <td>No demostra comprendre les característiques de les estructures.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Justificació de les respostes</strong></td>
@@ -4113,6 +4144,7 @@ Per exemple:</p>
 <td>Justifica alguns casos, però les explicacions són incompletes o massa generals.</td>
 <td>Dona justificacions mínimes, incorrectes o que no expliquen l'elecció.</td>
 <td>No justifica les respostes.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Identificació de claus i valors en <code>HashMap</code></strong></td>
@@ -4121,6 +4153,7 @@ Per exemple:</p>
 <td>Identifica algunes claus i valors, però presenta confusions.</td>
 <td>Confón habitualment les claus i els valors o no explica l'associació.</td>
 <td>No identifica les claus ni els valors.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Precisió i claredat de les respostes</strong></td>
@@ -4129,6 +4162,7 @@ Per exemple:</p>
 <td>La presentació és irregular o algunes respostes són ambigües.</td>
 <td>Les respostes són difícils d'entendre o estan desordenades.</td>
 <td>No presenta respostes comprensibles.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -4230,12 +4264,13 @@ Per exemple:</p>
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -4246,6 +4281,7 @@ Per exemple:</p>
 <td>Implementa algunes opcions bàsiques, però falla en validacions clau o en operacions importants.</td>
 <td>Presenta moltes opcions incompletes o amb errors greus de funcionament.</td>
 <td>No implementa pràcticament cap opció del programa o no respon.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Ús de mètodes de <code>HashMap</code></strong></td>
@@ -4254,6 +4290,7 @@ Per exemple:</p>
 <td>Utilitza alguns mètodes de <code>HashMap</code>, però comet errors freqüents o en deixa molts sense emprar.</td>
 <td>Utilitza de manera molt limitada o incorrecta els mètodes del mapa.</td>
 <td>No utilitza els mètodes de <code>HashMap</code> sol·licitats.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Modularitat i estructura del codi</strong></td>
@@ -4262,6 +4299,7 @@ Per exemple:</p>
 <td>La modularitat és escassa; concentra massa lògica en el mètode principal o pocs mètodes.</td>
 <td>Estructura el codi sense gaire criteri modular, amb codi repetitiu o excessivament llarg.</td>
 <td>No utilitza mètodes per estructurar el programa.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Gestió de l'ampliació</strong></td>
@@ -4270,6 +4308,7 @@ Per exemple:</p>
 <td>Implementa parcialment l'ampliació però amb confusions importants en el maneig dels dos mapes.</td>
 <td>Intenta l'ampliació però no aconsegueix relacionar correctament ambdós mapes.</td>
 <td>No realitza l'ampliació ni demostra comprendre-la.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Qualitat, neteja i llegibilitat</strong></td>
@@ -4278,6 +4317,7 @@ Per exemple:</p>
 <td>Presenta problemes de llegibilitat, nomenclatures poc descriptives o absència de comentaris útils.</td>
 <td>El codi és desorganitzat, difícil d'entendre i presenta errors greus d'estil.</td>
 <td>El codi no és funcional o no presenta un format acceptable.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -5137,12 +5177,13 @@ Per exemple:</p>
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -5153,6 +5194,7 @@ Per exemple:</p>
 <td>Selecciona correctament l'estructura entre sis i set casos.</td>
 <td>Selecciona correctament l'estructura en cinc casos o menys.</td>
 <td>No selecciona cap estructura adequada o no respon.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Diferenciació entre conjunts i llistes</strong></td>
@@ -5161,6 +5203,7 @@ Per exemple:</p>
 <td>Confon ocasionalment l'ús de llistes i conjunts segons les necessitats de la situació.</td>
 <td>Mostra una confusió generalitzada entre llistes i conjunts.</td>
 <td>No distingeix entre estructures lineals i conjunts.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Diferenciació entre elements ordenats i no ordenats</strong></td>
@@ -5169,6 +5212,7 @@ Per exemple:</p>
 <td>Té dubtes o confon l'ús d'estructures ordenades (<code>TreeSet</code>) amb les no ordenades.</td>
 <td>No té en compte el requisit d'ordenació en cap dels casos pertinents.</td>
 <td>No comprèn el concepte d'ordenació d'elements.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Ús de mapes i cues/piles</strong></td>
@@ -5177,6 +5221,7 @@ Per exemple:</p>
 <td>Presenta errades en la distinció entre mapes i altres estructures lineals especials.</td>
 <td>Confon greument l'ús de mapes o estructures de tipus FIFO/LIFO.</td>
 <td>No identifica l'ús de mapes ni estructures especials.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Justificació de les respostes</strong></td>
@@ -5185,6 +5230,7 @@ Per exemple:</p>
 <td>Les justificacions són incompletes, massa generals o poc precises.</td>
 <td>Dona justificacions mínimes o incorrectes que no avalen l'elecció.</td>
 <td>No justifica les respostes.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -5269,12 +5315,13 @@ Per exemple:</p>
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -5285,6 +5332,7 @@ Per exemple:</p>
 <td>Presenta dificultats en l'ús de les operacions o en la gestió general de la llista enllaçada com a cua.</td>
 <td>Mostra un ús molt deficient o erroni de les operacions de la <code>LinkedList</code>.</td>
 <td>No utilitza el <code>LinkedList</code> ni implementa la cua.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Ús de mètodes específics d'extrems</strong></td>
@@ -5293,6 +5341,7 @@ Per exemple:</p>
 <td>Confon algun mètode d'inserció o eliminació entre el principi i el final.</td>
 <td>Utilitza els mètodes d'extrems de manera totalment errònia o no els empra.</td>
 <td>No empra cap mètode específic d'extrems.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Control de casos límit (Errors i cua buida)</strong></td>
@@ -5301,6 +5350,7 @@ Per exemple:</p>
 <td>Controla de manera molt bàsica o incompleta algunes situacions de cua buida.</td>
 <td>No comprova si la cua està buida abans de consultar o eliminar elements.</td>
 <td>No implementa cap control de límits ni errors.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Ampliació amb <code>Queue</code> i <code>Deque</code></strong></td>
@@ -5309,6 +5359,7 @@ Per exemple:</p>
 <td>Intenta l'ampliació o la reflexió teòrica però amb errors conceptuals o explicacions molt vagues.</td>
 <td>Mostra una comprensió molt limitada de les interfícies <code>Queue</code> i <code>Deque</code>.</td>
 <td>No realitza l'ampliació ni respon a la reflexió final.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Estructura del programa i modularitat</strong></td>
@@ -5317,6 +5368,7 @@ Per exemple:</p>
 <td>El codi té problemes d'estructura, falta de modularitat o algunes opcions no funcionen del tot.</td>
 <td>El programa presenta errors greus de compilació o lògica en múltiples opcions.</td>
 <td>No presenta un programa funcional o no respon.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -5373,12 +5425,13 @@ Per exemple:</p>
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -5389,6 +5442,7 @@ Per exemple:</p>
 <td>Utilitza algunes estructures correctes, però la combinació o elecció presenta ineficiències evidents.</td>
 <td>Tria estructures totalment inadequades per al problema plantejat.</td>
 <td>No utilitza les estructures de dades demanades o no respon.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Implementació de registres i evasió de duplicats</strong></td>
@@ -5397,6 +5451,7 @@ Per exemple:</p>
 <td>Presenta dificultats per evitar registres repetits o per associar correctament els participants amb les dades.</td>
 <td>L'evasió de duplicats o el registre fallen de manera recurrent.</td>
 <td>No implementa el registre ni controla els duplicats.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Gestió de puntuacions (diferents i ordenades)</strong></td>
@@ -5405,6 +5460,7 @@ Per exemple:</p>
 <td>Té problemes per ordenar les puntuacions o per filtrar les puntuacions úniques.</td>
 <td>No aconsegueix ordenar ni filtrar les puntuacions de la competició.</td>
 <td>No implementa la gestió de puntuacions.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Justificació de les decisions d'allotjament</strong></td>
@@ -5413,6 +5469,7 @@ Per exemple:</p>
 <td>Les justificacions són molt bàsiques, incompletes o no relacionen bé l'estructura amb el problema.</td>
 <td>Dona justificacions errònies o que no avalen l'elecció de les col·leccions.</td>
 <td>No justifica les decisions preses.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Estructura del programa i modularitat</strong></td>
@@ -5421,6 +5478,7 @@ Per exemple:</p>
 <td>El codi té problemes d'estructura, falta de modularitat o algunes opcions no funcionen del tot.</td>
 <td>El programa presenta errors greus de compilació o lògica en múltiples opcions.</td>
 <td>No presenta un programa funcional o no respon.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -5898,12 +5956,13 @@ Per exemple:</p>
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -5914,6 +5973,7 @@ Per exemple:</p>
 <td>Utilitza el bucle però presenta errades en el tipus de dades o el recorregut.</td>
 <td>El recorregut amb for-each és incorrecte.</td>
 <td>No l'utilitza.</td>
+<td>25%</td>
 </tr>
 <tr>
 <td><strong>Gestió de l'Iterator</strong></td>
@@ -5922,6 +5982,7 @@ Per exemple:</p>
 <td>Fa intents d'emprar l'iterador però no aconsegueix evitar l'error de modificació concurrent.</td>
 <td>L'ús de l'iterador és erroni.</td>
 <td>No l'utilitza.</td>
+<td>25%</td>
 </tr>
 <tr>
 <td><strong>Recorregut de Mapes (keySet / entrySet)</strong></td>
@@ -5930,6 +5991,7 @@ Per exemple:</p>
 <td>Presenta dificultats en el recorregut de parelles clau-valor.</td>
 <td>El recorregut del mapa és incorrecte.</td>
 <td>No recorre mapes.</td>
+<td>25%</td>
 </tr>
 <tr>
 <td><strong>Qualitat i estructura del codi</strong></td>
@@ -5938,6 +6000,7 @@ Per exemple:</p>
 <td>Codi poc organitzat o difícil de seguir.</td>
 <td>Codi molt desordenat o amb errors greus.</td>
 <td>Codi no funcional.</td>
+<td>25%</td>
 </tr>
 </tbody>
 </table>
@@ -6274,12 +6337,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -6290,6 +6354,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Respon només una part de les preguntes o presenta confusions conceptuals sobre el casting o les excepcions.</td>
 <td>Les respostes són majoritàriament incorrectes o superficials.</td>
 <td>No respon a l'anàlisi teòrica.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Refactorització amb genèrics (Part 1)</strong></td>
@@ -6298,6 +6363,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Intenta aplicar els genèrics però manté el casting o comet errors de tipat.</td>
 <td>La modificació amb genèrics és incorrecta.</td>
 <td>No modifica el codi.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Tipat i sincronització de col·leccions (Part 2)</strong></td>
@@ -6306,6 +6372,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta errors en el tipat genèric d'alguna estructura o en l'ompliment de les dades.</td>
 <td>L'ús o tipat de les col·leccions és majoritàriament erroni.</td>
 <td>No crea les col·leccions demanades.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Recorreguts amb for-each i entrySet() (Part 2)</strong></td>
@@ -6314,6 +6381,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Té dificultats per recórrer el mapa amb entrySet() o confon els tipus en els bucles.</td>
 <td>Utilitza mètodes de recorregut inadequats o incorrectes.</td>
 <td>No realitza els recorreguts.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Càlculs estadístics i qualitat del codi (Part 2)</strong></td>
@@ -6322,6 +6390,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Calcula només una part de les estadístiques o presenta un codi desorganitzat.</td>
 <td>Els càlculs són erronis i el codi és difícil de seguir.</td>
 <td>No calcula estadístiques ni presenta un codi funcional.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -6382,12 +6451,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -6398,6 +6468,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Dona una resposta parcial o vaga sobre quin element experimenta la transformació.</td>
 <td>Respon de manera errònia o confon els valors.</td>
 <td>No respon a la primera pregunta.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Reconeixement de l'<em>autoboxing</em></strong></td>
@@ -6406,6 +6477,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Confon la instrucció on s'amaga l'<em>autoboxing</em> o dona una explicació incompleta.</td>
 <td>Assenyala una instrucció completament errònia.</td>
 <td>No respon a la segona pregunta.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Reconeixement de l'<em>unboxing</em></strong></td>
@@ -6414,6 +6486,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta dubtes o confon la instrucció on s'inicia l'<em>unboxing</em>.</td>
 <td>Assenyala una instrucció errònia per a l'<em>unboxing</em>.</td>
 <td>No respon a la tercera pregunta.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Explicació tècnica de la compatibilitat</strong></td>
@@ -6422,6 +6495,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Dona una explicació molt superficial o incompleta de per què no dona error de tipus.</td>
 <td>Ofereix una justificació errònia o incoherent.</td>
 <td>No respon a la quarta pregunta.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Precisió i claredat en el vocabulari</strong></td>
@@ -6430,6 +6504,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Mostra una comprensió confusa o barreja els conceptes d'<em>autoboxing</em> i <em>unboxing</em>.</td>
 <td>Utilitza un vocabulari incorrecte o demostra desconeixement dels termes.</td>
 <td>Les respostes són incoherents.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -6475,12 +6550,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -6491,6 +6567,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Proposa una estructura parcialment correcta però poc eficient o mal tipada.</td>
 <td>Tria estructures i genèrics totalment inadequats per al problema plantejat.</td>
 <td>No selecciona cap col·lecció ni tipus genèric.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Implementació de les operacions (Afegir, Consultar, Modificar)</strong></td>
@@ -6499,6 +6576,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta dificultats en la modificació de dades o en l'accés a la informació de l'alumne.</td>
 <td>El funcionament de les operacions és erroni o incomplet.</td>
 <td>No implementa les operacions de gestió.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Càlculs estadístics i filtratge d'aprovats</strong></td>
@@ -6507,6 +6585,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Intenta calcular la mitjana o filtrar aprovats però comet errors de lògica o en el recorregut.</td>
 <td>Els càlculs i filtratges són totalment erronis.</td>
 <td>No calcula ni mostra cap estadística ni aprovats.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Explicació dels tipus genèrics</strong></td>
@@ -6515,6 +6594,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Dona una explicació molt superficial o incompleta dels tipus genèrics utilitzats.</td>
 <td>Ofereix una justificació errònia o confon els tipus genèrics.</td>
 <td>No explica els tipus genèrics utilitzats.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Qualitat, neteja i estructura del codi</strong></td>
@@ -6523,6 +6603,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>El codi té problemes d'estructura, falta de modularitat o algunes opcions del menú fallen.</td>
 <td>El programa presenta errors greus de compilació o lògica en múltiples opcions.</td>
 <td>No presenta un programa funcional o no respon.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -6579,12 +6660,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -6595,6 +6677,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Identifica només alguns errors o no explica amb claredat quin tipus esperava el compilador.</td>
 <td>Dona una explicació molt superficial o errònia dels errors de tipus.</td>
 <td>No localitza els errors ni explica res.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Correcció del codi</strong></td>
@@ -6603,6 +6686,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Intenta corregir el programa però manté algun error de tipus o de sintaxi.</td>
 <td>El codi corregit continua presentant errors greus de compilació.</td>
 <td>No presenta el programa corregit.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Comprensió de la seguretat de tipus (<em>Type Safety</em>)</strong></td>
@@ -6611,6 +6695,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Mostra una comprensió incompleta o confusa de per què saltarien aquests errors al compilar.</td>
 <td>Ofereix una justificació errònia sobre la comprovació de tipus.</td>
 <td>No explica res sobre la seguretat de tipus.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Precisió en els tipus de dades</strong></td>
@@ -6619,6 +6704,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta confusió ocasional entre els tipus de dades bàsics i les col·leccions.</td>
 <td>Utilitza un vocabulari o tipus incorrectes de manera sistemàtica.</td>
 <td>No mostra cap domini dels tipus de dades.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Claredat i estructura de la resposta</strong></td>
@@ -6627,6 +6713,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>L'estructura de la resposta és una mica desordenada o difícil de seguir.</td>
 <td>Les respostes són desordenades i poc comprensibles.</td>
 <td>No presenta respostes comprensibles.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -6988,12 +7075,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -7004,6 +7092,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta dificultats en l'ús de quantificadors o classes de caràcters en diversos casos.</td>
 <td>Les expressions regulars construïdes són majoritàriament errònies.</td>
 <td>No respon ni construeix cap expressió regular.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Utilització de quantificadors i classes</strong></td>
@@ -7012,6 +7101,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Té problemes per acotar quantitats o seleccionar correctament els conjunts de caràcters.</td>
 <td>Utilitza els quantificadors i classes de manera totalment incorrecta.</td>
 <td>No empra quantificadors ni classes de caràcters.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Gestió d'àncores i alternatives</strong></td>
@@ -7020,6 +7110,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta confusió en l'ús d'àncores o en l'operador d'alternativa.</td>
 <td>Utilitza les àncores i alternatives de forma errònia.</td>
 <td>No utilitza àncores ni alternatives.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Justificació i desglossament de l'expressió</strong></td>
@@ -7028,6 +7119,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Les explicacions dels components de les expressions són incompletes o massa generals.</td>
 <td>Dona explicacions mínimes o que no corresponen a l'expressió.</td>
 <td>No desglossa ni explica les expressions.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Precisió formal i sintaxi</strong></td>
@@ -7036,6 +7128,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>El format o la sintaxi presenten errors d'escrits que dificulten la seva validació.</td>
 <td>La sintaxi és completament errònia.</td>
 <td>No presenta expressions vàlides.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -7080,12 +7173,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -7096,6 +7190,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta dificultats en l'ús del bucle amb <code>find()</code> o en l'extracció de les coincidències.</td>
 <td>L'ús del <code>find()</code> o de l'expressió regular és totalment erroni.</td>
 <td>No implementa la cerca amb <code>find()</code>.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Substitució global amb <code>replaceAll()</code></strong></td>
@@ -7104,6 +7199,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Intenta utilitzar <code>replaceAll()</code> però comet errors en la sintaxi del patró o del mètode.</td>
 <td>Utilitza mètodes incorrectes per a la substitució global.</td>
 <td>No empra <code>replaceAll()</code>.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Substitució puntual amb <code>replaceFirst()</code></strong></td>
@@ -7112,6 +7208,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta problemes per distingir el comportament de <code>replaceFirst()</code> front a <code>replaceAll()</code>.</td>
 <td>Utilitza <code>replaceFirst()</code> de manera errònia.</td>
 <td>No implementa <code>replaceFirst()</code>.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Domini dels mètodes de Regex en Java</strong></td>
@@ -7120,6 +7217,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Mostra una comprensió parcial de com interactuen el <code>Matcher</code> i els mètodes de substitució de cadenes.</td>
 <td>Confon els mètodes i el seu funcionament bàsic.</td>
 <td>No mostra cap domini de l'API de regex.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Qualitat, neteja i estructura del codi</strong></td>
@@ -7128,6 +7226,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>El codi té problemes d'estructura, desordre o dificultats de compilació parcials.</td>
 <td>El programa presenta errors greus de compilació o lògica en múltiples parts.</td>
 <td>No presenta un programa funcional o no respon.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -7164,12 +7263,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -7180,6 +7280,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta una expressió regular parcialment correcta però amb errors en alguna de les restriccions (com el control de dígits o l'inici).</td>
 <td>L'expressió regular és totalment errònia o incompleta.</td>
 <td>No defineix cap expressió regular.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Control de longitud i caràcters permesos</strong></td>
@@ -7188,6 +7289,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Té dificultats per acotar correctament el rang de longitud o permet caràcters no autoritzats.</td>
 <td>El control de longitud o caràcters és totalment incorrecte.</td>
 <td>No valida la longitud ni els caràcters.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Restriccions d'inici i presència de dígits</strong></td>
@@ -7196,6 +7298,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta problemes per obligar a la presència d'almenys un dígit o per restringir el primer caràcter a una lletra.</td>
 <td>No aconseguix implementar aquestes restriccions específiques.</td>
 <td>No té en compte aquestes condicions.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Proves amb casos d'ús variats</strong></td>
@@ -7204,6 +7307,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Les proves són escasses o no comproven correctament tots els criteris de validació.</td>
 <td>Realitza proves molt limitades o incorrectes.</td>
 <td>No inclou cap prova ni exemples d'execució.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Qualitat, neteja i estructura del codi</strong></td>
@@ -7212,6 +7316,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>El codi té problemes d'estructura, desordre o dificultats de compilació parcials.</td>
 <td>El programa presenta errors greus de compilació o lògica en múltiples parts.</td>
 <td>No presenta un programa funcional o no respon.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -7736,12 +7841,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -7752,6 +7858,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta dificultats en la càrrega del fitxer o en la selecció dels nodes.</td>
 <td>L'accés i lectura del document XML és erroni.</td>
 <td>No llegeix ni processa l'XML.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Consultes, filtres i conversió de tipus</strong></td>
@@ -7760,6 +7867,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta errors en algun dels càlculs estadístics o en la conversió de tipus.</td>
 <td>Els filtres i càlculs fets sobre l'XML són majoritàriament erronis.</td>
 <td>No realitza cap consulta.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Modificació de dades (Nota)</strong></td>
@@ -7768,6 +7876,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Intenta modificar la dada però comet errors en l'assignació.</td>
 <td>La modificació de la nota és totalment incorrecta.</td>
 <td>No modifica cap dada.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Escriptura i emmagatzematge en disc</strong></td>
@@ -7776,6 +7885,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta problemes en l'escriptura o en la creació del nou fitxer en disc.</td>
 <td>L'emmagatzematge del nou fitxer és erroni.</td>
 <td>No desa el fitxer resultant.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Qualitat i neteja del codi</strong></td>
@@ -7784,6 +7894,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>El codi té problemes d'estructura o gestió deficient d'excepcions.</td>
 <td>El programa presenta errors greus de compilació.</td>
 <td>No presenta un codi funcional.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>
@@ -7840,12 +7951,13 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <table>
 <thead>
 <tr>
-<th>Ítem d'avaluació</th>
-<th>4 - Excel·lent</th>
-<th>3 - Correcte</th>
-<th>2 - Parcial</th>
-<th>1 - Incorrecte</th>
-<th>0 - Inexistent o incoherent</th>
+<th>Criteri</th>
+<th>4 (Excel·lent)</th>
+<th>3 (Millorat)</th>
+<th>2 (Bàsic)</th>
+<th>1 (Insuficient)</th>
+<th>0 (No assolit)</th>
+<th>Pes</th>
 </tr>
 </thead>
 <tbody>
@@ -7856,6 +7968,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>L'estructura XML és parcialment correcta però presenta inconsistències en els camps o dades.</td>
 <td>L'estructura XML és errònia o no s'ajusta al model demanat.</td>
 <td>No crea ni utilitza cap document XML.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Càrrega i mapeig bidireccional (XML <span class="arithmatex">\(\leftrightarrow\)</span> DOM <span class="arithmatex">\(\leftrightarrow\)</span> Dades)</strong></td>
@@ -7864,6 +7977,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta dificultats en la conversió o en la sincronització entre l'arbre DOM i les estructures de dades.</td>
 <td>El mapeig i la càrrega de dades són majoritàriament erronis.</td>
 <td>No realitza la càrrega ni la conversió de dades.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Operacions CRUD completes sobre el DOM</strong></td>
@@ -7872,6 +7986,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Té dificultats en operacions complexes com l'eliminació o la creació de nous elements fills al DOM.</td>
 <td>Les operacions de gestió són molt incompletes o errònies.</td>
 <td>No implementa les operacions CRUD.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Càlcul d'estadístiques</strong></td>
@@ -7880,6 +7995,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Intenta calcular les estadístiques però comet errors de tipus o aritmètics durant el processament.</td>
 <td>Els càlculs estadístics són totalment erronis.</td>
 <td>No calcula cap estadística.</td>
+<td>20%</td>
 </tr>
 <tr>
 <td><strong>Persistència i escriptura final del document XML</strong></td>
@@ -7888,6 +8004,7 @@ Una acadèmia vol gestionar les dades i les notes dels seus alumnes. Crea un pro
 <td>Presenta problemes en l'escriptura o en la persistència final dels canvis en disc.</td>
 <td>L'emmagatzematge del fitxer resultant és erroni o inexistent.</td>
 <td>No desa els canvis al document XML.</td>
+<td>20%</td>
 </tr>
 </tbody>
 </table>

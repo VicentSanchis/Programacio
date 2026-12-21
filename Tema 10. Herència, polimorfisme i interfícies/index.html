@@ -507,7 +507,7 @@
 </code></pre></div></td></tr></table></div>
 <details class="question">
 <summary>Activitat 1001. Disseny UML d'una jerarquia per a un joc d'estratègia medieval</summary>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"/><input id="__tabbed_1_2" name="__tabbed_1" type="radio"/><div class="tabbed-labels"><label for="__tabbed_1_1">Enunciat</label><label for="__tabbed_1_2">Rúbrica</label></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio"/><input id="__tabbed_1_2" name="__tabbed_1" type="radio"/><input id="__tabbed_1_3" name="__tabbed_1" type="radio"/><div class="tabbed-labels"><label for="__tabbed_1_1">Enunciat</label><label for="__tabbed_1_2">Rúbrica</label><label for="__tabbed_1_3">Solució</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <p>Dissenya en paper o mitjançant un diagrama UML (Mermaid) una jerarquia de classes per gestionar les tropes d'un joc d'estratègia medieval amb almenys:</p>
@@ -533,7 +533,7 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Identificació de superclasse i subclasses (RA7.1)</strong></td>
+<td style="text-align: left;"><strong>Identificació de superclasse i subclasses</strong></td>
 <td style="text-align: left;">Relació <em>is-a</em> impecable i jerarquia coherent sense redundàncies</td>
 <td style="text-align: left;">Jerarquia correcta amb algun detall menor</td>
 <td style="text-align: left;">Jerarquia funcional però amb atributs mal ubicats</td>
@@ -542,7 +542,7 @@
 <td style="text-align: center;">35%</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Disseny UML i visibilitat (RA7.5)</strong></td>
+<td style="text-align: left;"><strong>Disseny UML i visibilitat</strong></td>
 <td style="text-align: left;">Diagrama clar, complet, amb modificadors <code>#</code>, <code>-</code>, <code>+</code> ben aplicats</td>
 <td style="text-align: left;">Diagrama complet amb alguna imprecisió de visibilitat</td>
 <td style="text-align: left;">Diagrama incomplet o amb visibilitats incoherents</td>
@@ -561,6 +561,94 @@
 </tr>
 </tbody>
 </table>
+</div>
+<div class="tabbed-block">
+<p><center>
+<div class="mermaid">    classDiagram
+    
+    class Tropa {
+        #PVector posicio
+        #float salut
+        #float salutMaxima
+        #int cost
+        #float velocitat
+        #int atac
+        #boolean viva
+        -String nom
+        +Tropa(PVector posicio, float salutMaxima, int cost, float velocitat, int atac, String nom)
+        +moure(PVector desti)
+        +atacar(Tropa objectiu)
+        +rebreDany(float quantitat)
+        +estaViva() boolean
+        +getNom() String
+        +getCost() int
+        +getPosicio() PVector
+        +getEstat() String
+        +dibuixa()
+    }
+
+    class Infanteria {
+        -int nivellEscut
+        -boolean formacioTortuga
+        +Infanteria(PVector posicio, String nom)
+        +Infanteria(PVector posicio, float salutMaxima, int cost, String nom, int nivellEscut, boolean formacioTortuga)
+        +activarTortuga()
+        +rebreDany(float quantitat)
+        +getNivellEscut() int
+        +isFormacioTortuga() boolean
+        +dibuixa()
+    }
+
+    class Arquer {
+        -int fletxes
+        -float radiAbast
+        +Arquer(PVector posicio, String nom)
+        +Arquer(PVector posicio, float salutMaxima, int cost, String nom, int fletxes, float radiAbast)
+        +dispararFletxa(Tropa objectiu)
+        +recarregarFletxes(int quantitat)
+        +atacar(Tropa objectiu)
+        +getFletxes() int
+        +getRadiAbast() float
+        +dibuixa()
+    }
+
+    class Cavalleria {
+        -float velocitatCarrega
+        -float bonusImpacte
+        +Cavalleria(PVector posicio, String nom)
+        +Cavalleria(PVector posicio, float salutMaxima, int cost, String nom, float velocitatCarrega, float bonusImpacte)
+        +carregar(PVector desti)
+        +atacar(Tropa objectiu)
+        +getVelocitatCarrega() float
+        +getBonusImpacte() float
+        +dibuixa()
+    }
+
+    class Exercit {
+        -ArrayList tropes
+        -int orDisponible
+        -String nomExercit
+        +Exercit(String nomExercit, int orInicial)
+        +afegirTropa(Tropa t) boolean
+        +eliminarBaixes()
+        +actualitza()
+        +dibuixa()
+        +getOrDisponible() int
+        +getTotalTropes() int
+        +llistarTropes()
+    }
+
+    Tropa &lt;|-- Infanteria
+    Tropa &lt;|-- Arquer
+    Tropa &lt;|-- Cavalleria
+    Exercit --&gt; Tropa : gestiona
+
+    
+</div></center></p>
+<p><center>
+<a class="md-button md-button--primary" download="JocMedieval.svg" href="../assets/Tema10/JocMedieval.svg">Descarrega l'esquema UML (SVG)</a>
+</center>
+</p>
 </div>
 </div>
 </div>
@@ -737,7 +825,7 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Ús correcte de <code>super(...)</code> (RA7.3)</strong></td>
+<td style="text-align: left;"><strong>Ús correcte de <code>super(...)</code></strong></td>
 <td style="text-align: left;">Tots els constructors inicialitzen correctament la superclasse sense errors ni duplicitats</td>
 <td style="text-align: left;">Ús correcte de <code>super</code> amb algun detall millorable</td>
 <td style="text-align: left;">Errors puntuals en el pas de paràmetres o ordre</td>
@@ -755,7 +843,7 @@
 <td style="text-align: center;">25%</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Upcasting i <code>instanceof</code> (RA7.7)</strong></td>
+<td style="text-align: left;"><strong>Upcasting i <code>instanceof</code></strong></td>
 <td style="text-align: left;">Emmagatzema subclasses en <code>ArrayList&lt;Tropa&gt;</code> i fa <em>downcasting</em> segur amb <code>instanceof</code></td>
 <td style="text-align: left;">Ús correcte de la llista i comprovació de tipus</td>
 <td style="text-align: left;">Comprovació incompleta o sense controlar el tipus</td>
@@ -1243,7 +1331,7 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Modificadors <code>abstract</code> i <code>final</code> (RA7.2)</strong></td>
+<td style="text-align: left;"><strong>Modificadors <code>abstract</code> i <code>final</code></strong></td>
 <td style="text-align: left;">Aplica <code>abstract</code> i <code>final</code> a classes i mètodes amb criteri tècnic justificat</td>
 <td style="text-align: left;">Ús correcte dels modificadors</td>
 <td style="text-align: left;">Ús parcial o incomplet</td>
@@ -1252,7 +1340,7 @@
 <td style="text-align: center;">30%</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Sobreescriptura amb <code>@Override</code> i <code>super</code> (RA7.4)</strong></td>
+<td style="text-align: left;"><strong>Sobreescriptura amb <code>@Override</code> i <code>super</code></strong></td>
 <td style="text-align: left;">Sobreescriu tots els mètodes amb <code>@Override</code> i aprofita <code>super</code> on convé</td>
 <td style="text-align: left;">Sobreescriptura correcta</td>
 <td style="text-align: left;">Omet <code>@Override</code> o repeteix codi del pare</td>
@@ -1261,7 +1349,7 @@
 <td style="text-align: center;">35%</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Execució polimòrfica (RA7.7)</strong></td>
+<td style="text-align: left;"><strong>Execució polimòrfica</strong></td>
 <td style="text-align: left;">Un sol bucle polimòrfic gestiona tota la col·lecció sense <code>instanceof</code> innecessaris</td>
 <td style="text-align: left;">Polimorfisme funcional</td>
 <td style="text-align: left;">Barreja polimorfisme amb comprovacions de tipus</td>
@@ -1477,7 +1565,7 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Disseny d'interfícies (RA7.5)</strong></td>
+<td style="text-align: left;"><strong>Disseny d'interfícies</strong></td>
 <td style="text-align: left;">Interfícies cohesionades, ben anomenades i amb contractes clars</td>
 <td style="text-align: left;">Interfícies correctes</td>
 <td style="text-align: left;">Interfícies massa genèriques o amb mètodes innecessaris</td>
@@ -1495,7 +1583,7 @@
 <td style="text-align: center;">35%</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Ús polimòrfic de les interfícies (RA7.7)</strong></td>
+<td style="text-align: left;"><strong>Ús polimòrfic de les interfícies</strong></td>
 <td style="text-align: left;">Gestiona la selecció i acció usant referències de tipus interfície</td>
 <td style="text-align: left;">Funciona correctament</td>
 <td style="text-align: left;">Barreja accés per interfície amb lògica acoblada</td>
@@ -1518,7 +1606,7 @@
 <li><strong>RA7.8.</strong> S'ha comentat i documentat el codi.</li>
 </ul>
 </div>
-<h3 id="proves-i-depuracio-de-jerarquies-de-classes-ra76">Proves i depuració de jerarquies de classes (RA7.6)</h3>
+<h3 id="proves-i-depuracio-de-jerarquies-de-classes">Proves i depuració de jerarquies de classes</h3>
 <p>Quan treballes amb herència, polimorfisme i interfícies, el flux d'execució deixa de ser lineal: una mateixa línia com <code>u.actualitza()</code> pot saltar a tres classes diferents segons quin objecte hi haja en memòria. Això fa que apareguen <strong>errors subtils</strong> que cal saber detectar i depurar:</p>
 <ol>
 <li><strong>Ocultació accidental d'atributs (<em>Shadowing</em>):</strong> tornar a declarar a la subclasse un atribut amb el mateix nom que ja existia a la superclasse (<code>protected int vida;</code> a la superclasse i <code>private int vida;</code> a la subclasse). Això provoca que la superclasse i la subclasse modifiquen variables diferents!</li>
@@ -1544,7 +1632,7 @@
 <a id="__codelineno-19-5" name="__codelineno-19-5"></a><span class="w">           </span><span class="s">"), vida="</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">vida</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">"/"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">vidaMaxima</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">", operativa="</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">estaOperativa</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">"]"</span><span class="p">;</span>
 <a id="__codelineno-19-6" name="__codelineno-19-6"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<h3 id="comentari-i-documentacio-del-codi-ra78">Comentari i documentació del codi (RA7.8)</h3>
+<h3 id="comentari-i-documentacio-del-codi">Comentari i documentació del codi</h3>
 <p>Una jerarquia de classes ben dissenyada ha de ser comprensible per a qualsevol desenvolupador que l'haja d'estendre o mantenir en el futur. En Java, l'estàndard de documentació és <strong>Javadoc</strong> (<code>/** ... */</code>), complementat amb comentaris interns breus (<code>//</code>) només allà on la lògica no siga evident.</p>
 <h4 id="que-sha-de-documentar-en-una-jerarquia-poo">Què s'ha de documentar en una jerarquia POO?</h4>
 <ol>
@@ -1701,7 +1789,7 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Detecció i depuració d'errors (RA7.6)</strong></td>
+<td style="text-align: left;"><strong>Detecció i depuració d'errors</strong></td>
 <td style="text-align: left;">Identifica els 5 errors, n'explica la causa tècnica i els corregeix tots</td>
 <td style="text-align: left;">Identifica i corregeix 4 errors</td>
 <td style="text-align: left;">Identifica 2-3 errors</td>
@@ -1719,7 +1807,7 @@
 <td style="text-align: center;">20%</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Documentació Javadoc (RA7.8)</strong></td>
+<td style="text-align: left;"><strong>Documentació Javadoc</strong></td>
 <td style="text-align: left;">Documenta classes, constructors i mètodes ambJavadoc complet (<code>@param</code>, <code>@return</code>) i clar</td>
 <td style="text-align: left;">Bona documentació amb algun detall menor</td>
 <td style="text-align: left;">Comentaris incomplets o sense format Javadoc</td>
@@ -1774,7 +1862,7 @@ Amb aquest tema completes les eines avançades de la Programació Orientada a Ob
 <div class="md-dialog" data-md-component="dialog">
 <div class="md-dialog__inner md-typeset"></div>
 </div>
-<script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.expand", "toc.integrate", "content.code.copy", "content.code.annotate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.hash", "navigation.expand", "toc.integrate", "content.code.copy", "content.code.annotate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
 <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
 <script type="module">import mermaid from "https://unpkg.com/mermaid@10.4.0/dist/mermaid.esm.min.mjs";
 mermaid.initialize({
